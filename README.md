@@ -2,7 +2,7 @@
 
 > Automated daily **8:00 AM Pacific** webcheck for **2025 Nissan Z Performance (RZ34 • 9-Speed Automatic)** aftermarket parts — categorized by type (including **Carbon Fiber** and **3" Cat-Back Exhausts only**), filtered to exclude intakes, downpipes, non-3"/non-catback exhausts, and 6MT-only parts, with **sales, discounts, and price drops called out**.
 
-**Last Updated:** `2026-12-23 07:06 PM PST` · [📜 Full Change Log](CHANGES.md) · [📊 Download CSV](data/catalog.csv) · [⚙️ Tracked Vendors](sources.json)
+**Last Updated:** `2026-12-23 07:08 PM PST` · [📜 Full Change Log](CHANGES.md) · [📊 Download CSV](data/catalog.csv) · [⚙️ Tracked Vendors](sources.json)
 
 | Total Tracked Parts | 🔥 Active Sales / Discounts | 🆕 New (Last 7d) | ⬇️ Price Drops | Best Discount | Top Savings |
 | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -31,94 +31,133 @@ _[View full history in CHANGES.md →](CHANGES.md)_
 
 ## 🔥 Active Sales, Discounts & Price Drops
 
-| Category | Status | Product | Vendor | Sale Price | Regular | Savings | Callout |
-| :--- | :---: | :--- | :--- | ---: | ---: | :---: | :--- |
-| Cooling & Fueling | 🔥 ON SALE | [B6A Nissan Z CANBUS Flex Fuel Kit + Fuel Filter (RZ34)](https://boosted6auto.com/products/nissan-z-flex-fuel-kit) | Boosted 6 Autowerks | **$120.00** | $399.00 | **-70%** ($279.00) | 70% OFF (-$279.00) |
-| Carbon Fiber | 🔥 ON SALE | [B6A Carbon Fiber "OG Duckbill" Spoiler (RZ34)](https://boosted6auto.com/products/nissanzduckbill) | Boosted 6 Autowerks | **$199.00** | $599.00 | **-67%** ($400.00) | 67% OFF (-$400.00) |
-| Carbon Fiber | 🔥 ON SALE | [Nissan Z Carbon Fiber AC Switch Cover - Nissan 2023+ Z RZ34](https://boosted6auto.com/products/nissan-z-carbon-fiber-ac-switch-cover-nissan-2023-z-rz34) | Boosted 6 Autowerks | **$149.00** | $399.00 | **-63%** ($250.00) | 63% OFF (-$250.00) |
-| Exterior & Aero | 🔥 ON SALE | [B6A Nissan Z Grill Garnish](https://boosted6auto.com/products/b6a-nissan-z-grill-garnish) | Boosted 6 Autowerks | **$275.00** | $599.00 | **-54%** ($324.00) | 54% OFF (-$324.00) |
-| Carbon Fiber | 🔥 ON SALE | [Nissan Z RZ34 Carbon Fiber Interior Trim Piece Cover Set (Auto)](https://boosted6auto.com/products/b6a-rz34-interior-trim-piece-covers) | Boosted 6 Autowerks | **$775.00** | $1,399.00 | **-45%** ($624.00) | 45% OFF (-$624.00) |
-| Carbon Fiber | 🔥 ON SALE | [Nissan Z RZ34 Carbon Fiber Interior Trim Piece Cover Set (Manual)](https://boosted6auto.com/products/nissan-z-rz34-carbon-fiber-interior-trim-piece-cover-set-manual) | Boosted 6 Autowerks | **$775.00** | $1,399.00 | **-45%** ($624.00) | 45% OFF (-$624.00) |
-| Carbon Fiber | 🔥 ON SALE | [B6A 2023+ Nissan Z Carbon Fiber Radiator Cover Air Guide (Dry Carbon)](https://boosted6auto.com/products/z1-2023-nissan-z-carbon-fiber-radiator-cover-air-guide-dry-carbon) | Boosted 6 Autowerks | **$449.00** | $799.00 | **-44%** ($350.00) | 44% OFF (-$350.00) |
-| Carbon Fiber | 🔥 ON SALE | [Nissan Z Carbon Fiber Gauge Cluster Cover Nissan 2023+ Z RZ34](https://boosted6auto.com/products/nissan-z-carbon-fiber-gauge-cluster-cover-nissan-2023-z-rz34) | Boosted 6 Autowerks | **$225.00** | $399.00 | **-44%** ($174.00) | 44% OFF (-$174.00) |
-| Exhaust (3" Cat-Back) | 🔥 ON SALE | [B6A 2023+ Nissan Z (RZ34) 3" Dual Exhaust System](https://boosted6auto.com/products/b6a-2023-nissan-z-rz34-3-dual-exhaust) | Boosted 6 Autowerks | **$1,367.88** | $1,899.00 | **-28%** ($531.12) | 28% OFF (-$531.12) |
-| Carbon Fiber | 🔥 ON SALE | [B6A 2023+ Nissan Z Carbon Fiber Front Lip](https://boosted6auto.com/products/b6a-2023-nissan-z-carbon-fiber-front-lip) | Boosted 6 Autowerks | **$649.00** | $899.00 | **-28%** ($250.00) | 28% OFF (-$250.00) |
-| Exhaust (3" Cat-Back) | ⬇️ PRICE DROP | [MBRP 3-Inch Cat-Back, Street Profile, Dual Rear Exit Exhaust, S44083CF \| 2023-2027 Nissan Z](https://www.blackopsautoworks.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | Black Ops Auto Works | **$1,374.99** | $1,840.58 | **-25%** ($465.59) | PRICE DROP -$115.00 (was $1,489.99) • 25% OFF |
-| Carbon Fiber | 🔥 ON SALE | [Z1 2023+ Nissan Z Carbon Fiber Strut Tower Brace](https://www.z1motorsports.com/all-sale-items/z1-motorsports/z1-2023-nissan-carbon-fiber-strut-tower-brace-p-46331.html) | Z1 Motorsports | **$999.99** | $1,299.99 | **-23%** ($300.00) | 23% OFF (-$300.00) |
-| Tuning & Drivetrain | 🔥 ON SALE | [Z1 2023+ Nissan Z VRX70B Bolt-On Ball Bearing Turbochargers](https://www.z1motorsports.com/all-sale-items/z1-motorsports/z1-2023-nissan-vrx70b-bolt-on-ball-bearing-turbochargers-p-52288.html) | Z1 Motorsports | **$3,999.99** | $4,999.99 | **-20%** ($1,000.00) | 20% OFF (-$1,000.00) |
-| Exhaust (3" Cat-Back) | 🔥 ON SALE | [MBRP 23-24 Nissan Z 3.0L Armor Pro T304 Stainless Steel 3in Cat-Back Dual Rear Exit w/ 5in OD Tips](https://boosted6auto.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-cf-tip) | Boosted 6 Autowerks | **$1,489.99** | $1,840.58 | **-19%** ($350.59) | 19% OFF (-$350.59) |
-| Exterior & Aero | 🔥 ON SALE | [2023-2025 Nissan Z Duraflex Staplen Front Fenders - 2 Pieces](https://royalperformanceusa.com/products/2023-2025-nissan-z-duraflex-staplen-front-fenders-2-pieces) | Royal Performance | **$429.00** | $529.00 | **-19%** ($100.00) | 19% OFF (-$100.00) |
-| Exterior & Aero | 🔥 ON SALE | [2023-2025 Nissan Z Seishun Duraflex Front Spoiler Air Dam - 1 Piece](https://royalperformanceusa.com/products/2023-2025-nissan-z-seishun-duraflex-front-spoiler-air-dam-1-piece) | Royal Performance | **$389.00** | $479.00 | **-19%** ($90.00) | 19% OFF (-$90.00) |
-| Cooling & Fueling | 🔥 ON SALE | [B6A Nissan Z Port Injection Kit (Plug and Play) backorder](https://boosted6auto.com/products/nissan-z-port-injection-kit-plug-and-play) | Boosted 6 Autowerks | **$4,499.00** | $5,500.00 | **-18%** ($1,001.00) | 18% OFF (-$1,001.00) |
-| Visual & Lighting | 🔥 ON SALE | [AlphaRex 880494 NOVA Alpha-Black LED Projector Headlights for 2023-2026 Nissan Z](https://www.blackopsautoworks.com/products/alpharex-23-24-nissan-z-nova-series-led-projector-headlights-alpha-blk-w-activation-light-seq-sig-880494) | Black Ops Auto Works | **$1,485.00** | $1,815.00 | **-18%** ($330.00) | 18% OFF (-$330.00) |
-| Cooling & Fueling | 🔥 ON SALE | [XDI Infiniti Q50/Q60/ Nissan Z (VR30DDTT) Injectors.](https://boosted6auto.com/products/xdi-infiniti-q50-q60-vr30-injectors) | Boosted 6 Autowerks | **$1,395.00** | $1,699.00 | **-18%** ($304.00) | 18% OFF (-$304.00) |
-| Exterior & Aero | 🔥 ON SALE | [Turbo XS 2023+ Nissan Z Towtag License Plate Relocation Kit](https://www.blackopsautoworks.com/products/turbo-xs-2023-nissan-z-towtag-license-plate-relocation-kit) | Black Ops Auto Works | **$85.75** | $104.40 | **-18%** ($18.65) | 18% OFF (-$18.65) |
-| Cooling & Fueling | 🔥 ON SALE | [B6A VR30DDTT MAXFLOW Direct Injectors (BACKORDER)](https://boosted6auto.com/products/b6a-injectors) | Boosted 6 Autowerks | **$1,399.00** | $1,699.00 | **-18%** ($300.00) | 18% OFF (-$300.00) |
-| Cooling & Fueling | 🔥 ON SALE | [B6A VR30DDTT Stage 2 High Pressure Fuel Pump](https://boosted6auto.com/products/b6a-vr30ddtt-stage-2-high-pressure-fuel-pump) | Boosted 6 Autowerks | **$1,399.00** | $1,699.00 | **-18%** ($300.00) | 18% OFF (-$300.00) |
-| Exterior & Aero | 🔥 ON SALE | [2023-2025 Nissan Z Duraflex Seishun Rear Wing Spoiler - 1 Piece](https://royalperformanceusa.com/products/2023-2025-nissan-z-duraflex-seishun-rear-wing-spoiler-1-piece) | Royal Performance | **$669.00** | $809.00 | **-17%** ($140.00) | 17% OFF (-$140.00) |
-| Cooling & Fueling | 🔥 ON SALE | [B6A VR30DDTT Stage 3 High Pressure Fuel Pump](https://boosted6auto.com/products/b6a-vr30ddtt-stage-3-high-pressure-fuel-pump) | Boosted 6 Autowerks | **$2,175.00** | $2,600.00 | **-16%** ($425.00) | 16% OFF (-$425.00) |
-| Exterior & Aero | 🔥 ON SALE | [2023-2025 Nissan Z Duraflex Noctura Rear Wing Spoiler - 1 Piece](https://royalperformanceusa.com/products/2023-2025-nissan-z-duraflex-noctura-rear-wing-spoiler-1-piece) | Royal Performance | **$209.00** | $249.00 | **-16%** ($40.00) | 16% OFF (-$40.00) |
-| Tuning & Drivetrain | 🔥 ON SALE | [Garrett PowerMax Twin Turbocharger Kit for 2023-2026 Nissan Z 3.0L](https://www.blackopsautoworks.com/products/garrett-2022-nissan-400z-3-0l-mgt1446z-powermax-turbocharger-left-right-side) | Black Ops Auto Works | **$2,949.95** | $3,511.85 | **-16%** ($561.90) | 16% OFF (-$561.90) |
-| Exterior & Aero | 🔥 ON SALE | [2023-2025 Nissan Z Duraflex Energon Hood - 1 Piece](https://royalperformanceusa.com/products/2023-2025-nissan-z-duraflex-energon-hood-1-piece) | Royal Performance | **$109.00** | $129.00 | **-16%** ($20.00) | 16% OFF (-$20.00) |
-| Exterior & Aero | 🔥 ON SALE | [2023-2025 Nissan Z Duraflex Odora Hood - 1 Piece](https://royalperformanceusa.com/products/2023-2025-nissan-z-duraflex-odora-hood-1-piece) | Royal Performance | **$109.00** | $129.00 | **-16%** ($20.00) | 16% OFF (-$20.00) |
-| Suspension & Brakes | 🔥 ON SALE | [DBA 2023+ Nissan Z (Z34) RP Performance Front Brake Pads](https://www.blackopsautoworks.com/products/dba-2023-nissan-z-z34-rp-performance-front-brake-pads) | Black Ops Auto Works | **$261.16** | $308.64 | **-15%** ($47.48) | 15% OFF (-$47.48) |
-| Suspension & Brakes | 🔥 ON SALE | [H&R Sport Lowering Springs for 2023-2026 Nissan Z](https://www.blackopsautoworks.com/products/h-r-2023-nissan-z-3-0l-rz34-2wd-sport-springs) | Black Ops Auto Works | **$483.65** | $569.00 | **-15%** ($85.35) | 15% OFF (-$85.35) |
-| Suspension & Brakes | 🔥 ON SALE | [Godspeed Camber Kit Rear Upper Arms w/ Spherical Bearings](https://shop.redline360.com/collections/all/nissan-z-parts) | Redline360 | **$297.50** | $350.00 | **-15%** ($52.50) | 15% OFF (-$52.50) |
-| Suspension & Brakes | 🔥 ON SALE | [Godspeed Camber Kit Front Upper Arms (Pair)](https://shop.redline360.com/collections/all/nissan-z-parts) | Redline360 | **$238.00** | $280.00 | **-15%** ($42.00) | 15% OFF (-$42.00) |
-| Exterior & Aero | 🔥 ON SALE | [Vertical Doors Nissan Z 2023-2025](https://www.blackopsautoworks.com/products/vertical-doors-nissan-z-2023-2025) | Black Ops Auto Works | **$1,883.91** | $2,199.00 | **-14%** ($315.09) | 14% OFF (-$315.09) |
-| Carbon Fiber | 🔥 ON SALE | [2023-2025 Nissan Z Carbon Creations Staplen Front Fenders - 2 Pieces](https://royalperformanceusa.com/products/2023-2025-nissan-z-carbon-creations-staplen-front-fenders-2-pieces) | Royal Performance | **$1,699.00** | $1,949.00 | **-13%** ($250.00) | 13% OFF (-$250.00) |
-| Exterior & Aero | 🔥 ON SALE | [2023-2024 Nissan Z Gralix Ichigo Rear Wing Spoiler - 3 Pieces](https://royalperformanceusa.com/products/2023-2024-nissan-z-gralix-ichigo-rear-wing-spoiler-3-pieces) | Royal Performance | **$419.00** | $479.00 | **-13%** ($60.00) | 13% OFF (-$60.00) |
-| Carbon Fiber | 🔥 ON SALE | [Z1 2023+ Nissan Z Carbon Fiber Duckbill Spoiler - Type 2](https://www.z1motorsports.com/exterior-and-body/z1-motorsports/z1-2023-nissan-carbon-fiber-duckbill-spoiler-p-51645.html) | Z1 Motorsports | **$440.00** | $499.99 | **-12%** ($59.99) | 12% OFF (-$59.99) • Marked SALE on Z1 |
-| Carbon Fiber | 🔥 ON SALE | [2023-2025 Nissan Z Carbon Creations Noctura Rear Wing Spoiler - 1 Piece](https://royalperformanceusa.com/products/2023-2025-nissan-z-carbon-creations-noctura-rear-wing-spoiler-1-piece) | Royal Performance | **$149.00** | $169.00 | **-12%** ($20.00) | 12% OFF (-$20.00) |
-| Carbon Fiber | 🔥 ON SALE | [2023-2025 Nissan Z Carbon Creations OEM Look Front Fenders - 2 Pieces](https://royalperformanceusa.com/products/2023-2025-nissan-z-carbon-creations-oem-look-front-fenders-2-pieces) | Royal Performance | **$1,199.00** | $1,349.00 | **-11%** ($150.00) | 11% OFF (-$150.00) |
-| Carbon Fiber | 🔥 ON SALE | [2023-2025 Nissan Z Carbon Creations Odora Hood - 1 Piece](https://royalperformanceusa.com/products/2023-2025-nissan-z-carbon-creations-odora-hood-1-piece) | Royal Performance | **$1,299.00** | $1,449.00 | **-10%** ($150.00) | 10% OFF (-$150.00) |
-| Suspension & Brakes | 🔥 ON SALE | [Eibach 23-24 Nissan Z 3.0L / 6 Cyl. Twin Turbo RWD RZ34 - Pro-Kit -(Set of 4)](https://www.blackopsautoworks.com/products/eibach-23-24-nissan-z-3-0l-6-cyl-twin-turbo-rwd-rz34-pro-kit-set-of-4) | Black Ops Auto Works | **$395.00** | $438.89 | **-10%** ($43.89) | 10% OFF (-$43.89) |
-| Tuning & Drivetrain | 🔥 ON SALE | [Turbosmart BOV Kompact EM Plumb Back VR25 - 2022+ Nissan 400Z Twin Turbo V6](https://www.blackopsautoworks.com/products/turbosmart-bov-kompact-em-plumb-back-vr25-2022-nissan-400z-twin-turbo-v6) | Black Ops Auto Works | **$535.49** | $594.99 | **-10%** ($59.50) | 10% OFF (-$59.50) |
-| Tuning & Drivetrain | 🔥 ON SALE | [Turbosmart BOV Kompact Dual Port VR25 - 2022+ Nissan 400Z Twin Turbo V6](https://www.blackopsautoworks.com/products/turbosmart-bov-kompact-dual-port-vr25-2022-nissan-400z-twin-turbo-v6) | Black Ops Auto Works | **$593.99** | $659.99 | **-10%** ($66.00) | 10% OFF (-$66.00) |
-| Carbon Fiber | 🔥 ON SALE | [Seibon 2023 Nissan Z OEM-Style Carbon Fiber Doors (Pair)](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-oem-style-carbon-fiber-doors-pair) | Black Ops Auto Works | **$3,420.00** | $3,800.00 | **-10%** ($380.00) | 10% OFF (-$380.00) |
-| Carbon Fiber | 🔥 ON SALE | [Seibon 2023 Nissan Z OEM Style Dry Carbon Fiber Hood](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-oem-style-dry-carbon-fiber-hood) | Black Ops Auto Works | **$2,880.00** | $3,200.00 | **-10%** ($320.00) | 10% OFF (-$320.00) |
-| Carbon Fiber | 🔥 ON SALE | [Seibon 2023 Nissan Z Dry Carbon Fiber Roof](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-dry-carbon-fiber-roof) | Black Ops Auto Works | **$2,340.00** | $2,600.00 | **-10%** ($260.00) | 10% OFF (-$260.00) |
-| Carbon Fiber | 🔥 ON SALE | [Seibon 2023 Nissan Z GT-Style Carbon Fiber Hood](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-gt-style-carbon-fiber-hood) | Black Ops Auto Works | **$1,530.00** | $1,700.00 | **-10%** ($170.00) | 10% OFF (-$170.00) |
-| Carbon Fiber | 🔥 ON SALE | [Seibon 2023 Nissan Z TS-Style Carbon Fiber Hood](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-ts-style-carbon-fiber-hood) | Black Ops Auto Works | **$1,530.00** | $1,700.00 | **-10%** ($170.00) | 10% OFF (-$170.00) |
-| Carbon Fiber | 🔥 ON SALE | [Seibon 2023 Nissan Z VS-Style Carbon Fiber Hood](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-vs-style-carbon-fiber-hood) | Black Ops Auto Works | **$1,530.00** | $1,700.00 | **-10%** ($170.00) | 10% OFF (-$170.00) |
-| Carbon Fiber | 🔥 ON SALE | [Seibon OEM-Style Carbon Fiber Trunk Lid for 2023 Nissan Z](https://www.blackopsautoworks.com/products/seibon-oem-style-carbon-fiber-trunk-lid-for-2023-nissan-z) | Black Ops Auto Works | **$1,440.00** | $1,600.00 | **-10%** ($160.00) | 10% OFF (-$160.00) |
-| Carbon Fiber | 🔥 ON SALE | [Seibon 2023 Nissan Z OEM-Style Carbon Fiber Hood](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-oem-style-carbon-fiber-hood) | Black Ops Auto Works | **$1,395.00** | $1,550.00 | **-10%** ($155.00) | 10% OFF (-$155.00) |
-| Carbon Fiber | 🔥 ON SALE | [Seibon 2023-2024 Nissan Z Carbon Fiber Pillar Bar](https://www.blackopsautoworks.com/products/seibon-2023-2024-nissan-z-carbon-fiber-pillar-bar) | Black Ops Auto Works | **$1,350.00** | $1,500.00 | **-10%** ($150.00) | 10% OFF (-$150.00) |
-| Carbon Fiber | 🔥 ON SALE | [Seibon 2023+ Nissan Z MB-Style Carbon Fiber Rear Diffuser](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-mb-style-carbon-fiber-rear-diffuser) | Black Ops Auto Works | **$1,305.00** | $1,450.00 | **-10%** ($145.00) | 10% OFF (-$145.00) |
-| Carbon Fiber | 🔥 ON SALE | [Seibon 2023+ Nissan Z MB-Style Carbon Fiber Side Skirt](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-mb-style-carbon-fiber-side-skirt) | Black Ops Auto Works | **$1,215.00** | $1,350.00 | **-10%** ($135.00) | 10% OFF (-$135.00) |
-| Suspension & Brakes | 🔥 ON SALE | [Godspeed MAXX Coilovers (True Rear or OEM Style)](https://shop.redline360.com/collections/all/nissan-z-parts) | Redline360 | **$891.00** | $990.00 | **-10%** ($99.00) | 10% OFF (-$99.00) |
-| Carbon Fiber | 🔥 ON SALE | [Seibon 2023 Nissan Z DA-Style Carbon Fiber Rear Spoiler](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-da-style-carbon-fiber-rear-spoiler) | Black Ops Auto Works | **$765.00** | $850.00 | **-10%** ($85.00) | 10% OFF (-$85.00) |
-| Suspension & Brakes | 🔥 ON SALE | [Godspeed MonoRS Coilovers True Rear (RZ34)](https://shop.redline360.com/collections/all/nissan-z-parts) | Redline360 | **$765.00** | $850.00 | **-10%** ($85.00) | 10% OFF (-$85.00) |
-| Carbon Fiber | 🔥 ON SALE | [Seibon 2023+ Nissan Z Carbon fiber Rear Strut Brace](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-carbon-fiber-rear-strut-brace) | Black Ops Auto Works | **$630.00** | $700.00 | **-10%** ($70.00) | 10% OFF (-$70.00) |
-| Carbon Fiber | 🔥 ON SALE | [Seibon 2023 Nissan Z Carbon Fiber Brake Cooling Duct](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-carbon-fiber-brake-cooling-duct) | Black Ops Auto Works | **$585.00** | $650.00 | **-10%** ($65.00) | 10% OFF (-$65.00) |
-| Carbon Fiber | 🔥 ON SALE | [Seibon 2023+ Nissan Z Carbon Fiber Engine Cover](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-carbon-fiber-engine-cover) | Black Ops Auto Works | **$585.00** | $650.00 | **-10%** ($65.00) | 10% OFF (-$65.00) |
-| Carbon Fiber | 🔥 ON SALE | [Seibon 2023+ Nissan Z Carbon Fiber Engine Cover - Mate Finish](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-carbon-fiber-engine-cover-mate-finish) | Black Ops Auto Works | **$585.00** | $650.00 | **-10%** ($65.00) | 10% OFF (-$65.00) |
-| Carbon Fiber | 🔥 ON SALE | [Seibon 2023 Nissan Z OEM-Style Carbon Fiber Rear Top Spoiler](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-oem-style-carbon-fiber-rear-top-spoiler) | Black Ops Auto Works | **$540.00** | $600.00 | **-10%** ($60.00) | 10% OFF (-$60.00) |
-| Carbon Fiber | 🔥 ON SALE | [Seibon 2023+ Nissan Z Carbon fiber Front Strut Brace](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-carbon-fiber-front-strut-brace) | Black Ops Auto Works | **$540.00** | $600.00 | **-10%** ($60.00) | 10% OFF (-$60.00) |
-| Carbon Fiber | 🔥 ON SALE | [Seibon 2023+ Nissan Z Carbon Fiber Cooling Plate](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-carbon-fiber-cooling-plate) | Black Ops Auto Works | **$450.00** | $500.00 | **-10%** ($50.00) | 10% OFF (-$50.00) |
-| Carbon Fiber | 🔥 ON SALE | [Seibon 2023+ Nissan Z Carbon Fiber Cooling Plate - Matte Finish](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-carbon-fiber-cooling-plate-matte-finish) | Black Ops Auto Works | **$450.00** | $500.00 | **-10%** ($50.00) | 10% OFF (-$50.00) |
-| Interior | 🔥 ON SALE | [NISMO 23+ Nissan Z Front Carpeted Floor Mats](https://www.z1motorsports.com/oem-parts/genuine-accessories-c-4_83320.html?m=NEWZ) | Z1 Motorsports | **$150.93** | $167.70 | **-10%** ($16.77) | 10% OFF (-$16.77) |
-| Exterior & Aero | 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Skid Plate Engine - Wrinkle Black](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-skid-plate-engine-wrinkle-black) | Black Ops Auto Works | **$446.95** | $492.00 | **-9%** ($45.05) | 9% OFF (-$45.05) |
-| Cooling & Fueling | 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Performance Aluminum Radiator](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-performance-aluminum-radiator) | Black Ops Auto Works | **$685.95** | $755.00 | **-9%** ($69.05) | 9% OFF (-$69.05) |
-| Cooling & Fueling | 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Baffled Oil Catch Can - PCV Side](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-baffled-oil-catch-can-pcv-side) | Black Ops Auto Works | **$229.95** | $253.00 | **-9%** ($23.05) | 9% OFF (-$23.05) |
-| Cooling & Fueling | 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Air-to-Water Intercooler Kit](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-air-to-water-intercooler-kit) | Black Ops Auto Works | **$1,807.95** | $1,989.00 | **-9%** ($181.05) | 9% OFF (-$181.05) |
-| Cooling & Fueling | 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Heat Exchanger](https://boosted6auto.com/products/mishimoto-2023-nissan-z-heat-exchanger) | Boosted 6 Autowerks | **$649.95** | $715.00 | **-9%** ($65.05) | 9% OFF (-$65.05) |
-| Exterior & Aero | 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Tow Hook (Front) Red](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-tow-hook-front-red) | Black Ops Auto Works | **$171.95** | $189.00 | **-9%** ($17.05) | 9% OFF (-$17.05) |
-| Exterior & Aero | 🔥 ON SALE | [Mishimoto 2023+ Nissan Z License Plate Relocation Kit](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-license-plate-relocation-kit) | Black Ops Auto Works | **$82.95** | $91.00 | **-9%** ($8.05) | 9% OFF (-$8.05) |
-| Cooling & Fueling | 🔥 ON SALE | [B6A VR30DDTT Stage 1 High Pressure Fuel Pump](https://boosted6auto.com/products/b6a-vr30ddtt-high-pressure-fuel-pump) | Boosted 6 Autowerks | **$1,199.00** | $1,299.00 | **-8%** ($100.00) | 8% OFF (-$100.00) |
-| Cooling & Fueling | 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Air-to-Water Intercooler Kit](https://boosted6auto.com/products/mishimoto-2016-infiniti-q50-60-2023-nissan-z-3-0t-performance-air-to-water-intercooler-kit) | Boosted 6 Autowerks | **$1,807.95** | $1,937.44 | **-7%** ($129.49) | 7% OFF (-$129.49) |
-| Interior | 🔥 ON SALE | [3D MAXpider All-Weather Kagu Floor Mats (L1NS14011509)](https://shop.redline360.com/collections/all/nissan-z-parts) | Redline360 | **$124.99** | $131.94 | **-5%** ($6.95) | 5% OFF (-$6.95) |
-| Cooling & Fueling | 🔥 ON SALE | [AMS Performance Nissan Z Heat Exchanger](https://boosted6auto.com/products/ams-performance-nissan-z-heat-exchanger) | Boosted 6 Autowerks | **$949.00** | $999.00 | **-5%** ($50.00) | 5% OFF (-$50.00) |
-| Exhaust (3" Cat-Back) | 🔥 ON SALE | [ISR Performance GT Single Exhaust - Nissan Z RZ34](https://www.blackopsautoworks.com/products/isr-performance-gt-single-exhaust-nissan-z-rz34) | Black Ops Auto Works | **$522.50** | $550.00 | **-5%** ($27.50) | 5% OFF (-$27.50) |
-| Tuning & Drivetrain | 🔥 ON SALE | [Z1 2023+ Nissan Z EcuTek Level 2 Tune Upgrade](https://www.z1motorsports.com/z1-products/z1-motorsports/z1-2023-nissan-ecutek-performance-tuning-package-level-upgrade-p-43663.html) | Z1 Motorsports | **$190.00** | $200.00 | **-5%** ($10.00) | 5% OFF (-$10.00) |
-| Exhaust (3" Cat-Back) | 🔥 ON SALE | [AWE Tuning 2023 Nissan Z RZ34 RWD Touring Edition Cat-Back Exhaust System w/ Diamond Black Tips](https://boosted6auto.com/products/awe-2023-nissan-z-rz34-rwd-touring-edition-catback-exhaust-system-w-chrome-silver-tips) | Boosted 6 Autowerks | **$1,695.00** | $1,784.21 | **-5%** ($89.21) | 5% OFF (-$89.21) |
-| Exhaust (3" Cat-Back) | 🔥 ON SALE | [AWE Tuning 2023 Nissan Z RZ34 RWD Track Edition Cat-Back Exhaust System w/ Diamond Black Tips](https://boosted6auto.com/products/awe-2023-nissan-z-rz34-rwd-track-edition-catback-exhaust-system-w-chrome-silver-tips) | Boosted 6 Autowerks | **$1,395.00** | $1,468.42 | **-5%** ($73.42) | 5% OFF (-$73.42) |
-| Cooling & Fueling | 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Heat Exchanger](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-heat-exchanger) | Black Ops Auto Works | **$699.95** | $715.00 | **-2%** ($15.05) | 2% OFF (-$15.05) |
-| Suspension & Brakes | 🔥 ON SALE | [Silver's NEOMAX Coilovers Nissan Z (RZ34) True Rear 2023+](https://www.blackopsautoworks.com/products/silvers-neomax-coilover-kit-nissan-z-2023) | Black Ops Auto Works | **$1,398.00** | $1,399.00 | **-0%** ($1.00) | 0% OFF (-$1.00) |
-| Cooling & Fueling | 🔥 ON SALE | [AMS PERFORMANCE VR30DDTT STAGE 3 DIRECT INJECTORS](https://boosted6auto.com/products/ams-performance-vr30ddtt-stage-3-direct-injectors) | Boosted 6 Autowerks | **$1,999.00** | $1,999.99 | **-0%** ($0.99) | 0% OFF (-$0.99) |
-| Carbon Fiber | 🔥 ON SALE | [Z1 2023+ Nissan Z Carbon Fiber Rear Diffuser](https://www.z1motorsports.com/all-sale-items/z1-motorsports/z1-2023-nissan-carbon-fiber-diffuser-p-54128.html) | Z1 Motorsports | **$809.99** | $809.99 | On Sale | Listed in Z1 All-Sale Items |
-| Suspension & Brakes | 🔥 ON SALE | [Z1 2023+ Nissan Z 2-Piece Akebono Front & Rear Rotor Kit](https://www.z1motorsports.com/performance-parts-c-6.html?m=NEWZ) | Z1 Motorsports | **$1,299.98** | $1,299.98 | On Sale | Marked SALE on Z1 |
-| Cooling & Fueling | 🔥 ON SALE | [Z1 2023+ Nissan Z Performance Heat Exchanger](https://www.z1motorsports.com/performance-parts-c-6.html?m=NEWZ) | Z1 Motorsports | **$424.99** | $424.99 | On Sale | Marked SALE on Z1 |
+**Jump to Deals:** [🖤 Carbon Fiber (34)](#-carbon-fiber-deals-34) · [🔊 Exhaust (3" Cat-Back) (6)](#-exhaust-3-cat-back-deals-6) · [🏎️ Exterior & Aero (13)](#-exterior--aero-deals-13) · [✨ Visual & Lighting (1)](#-visual--lighting-deals-1) · [🪑 Interior (2)](#-interior-deals-2) · [🛞 Suspension & Brakes (9)](#-suspension--brakes-deals-9) · [❄️ Cooling & Fueling (16)](#-cooling--fueling-deals-16) · [⚡ Tuning & Drivetrain (5)](#-tuning--drivetrain-deals-5)
+
+### 🖤 Carbon Fiber Deals (34)
+
+| Status | Product | Vendor | Sale Price | Regular | Savings | Callout |
+| :---: | :--- | :--- | ---: | ---: | :---: | :--- |
+| 🔥 ON SALE | [B6A Carbon Fiber "OG Duckbill" Spoiler (RZ34)](https://boosted6auto.com/products/nissanzduckbill) | Boosted 6 Autowerks | **$199.00** | $599.00 | **-67%** ($400.00) | 67% OFF (-$400.00) |
+| 🔥 ON SALE | [Nissan Z Carbon Fiber AC Switch Cover - Nissan 2023+ Z RZ34](https://boosted6auto.com/products/nissan-z-carbon-fiber-ac-switch-cover-nissan-2023-z-rz34) | Boosted 6 Autowerks | **$149.00** | $399.00 | **-63%** ($250.00) | 63% OFF (-$250.00) |
+| 🔥 ON SALE | [Nissan Z RZ34 Carbon Fiber Interior Trim Piece Cover Set (Auto)](https://boosted6auto.com/products/b6a-rz34-interior-trim-piece-covers) | Boosted 6 Autowerks | **$775.00** | $1,399.00 | **-45%** ($624.00) | 45% OFF (-$624.00) |
+| 🔥 ON SALE | [Nissan Z RZ34 Carbon Fiber Interior Trim Piece Cover Set (Manual)](https://boosted6auto.com/products/nissan-z-rz34-carbon-fiber-interior-trim-piece-cover-set-manual) | Boosted 6 Autowerks | **$775.00** | $1,399.00 | **-45%** ($624.00) | 45% OFF (-$624.00) |
+| 🔥 ON SALE | [B6A 2023+ Nissan Z Carbon Fiber Radiator Cover Air Guide (Dry Carbon)](https://boosted6auto.com/products/z1-2023-nissan-z-carbon-fiber-radiator-cover-air-guide-dry-carbon) | Boosted 6 Autowerks | **$449.00** | $799.00 | **-44%** ($350.00) | 44% OFF (-$350.00) |
+| 🔥 ON SALE | [Nissan Z Carbon Fiber Gauge Cluster Cover Nissan 2023+ Z RZ34](https://boosted6auto.com/products/nissan-z-carbon-fiber-gauge-cluster-cover-nissan-2023-z-rz34) | Boosted 6 Autowerks | **$225.00** | $399.00 | **-44%** ($174.00) | 44% OFF (-$174.00) |
+| 🔥 ON SALE | [B6A 2023+ Nissan Z Carbon Fiber Front Lip](https://boosted6auto.com/products/b6a-2023-nissan-z-carbon-fiber-front-lip) | Boosted 6 Autowerks | **$649.00** | $899.00 | **-28%** ($250.00) | 28% OFF (-$250.00) |
+| 🔥 ON SALE | [Z1 2023+ Nissan Z Carbon Fiber Strut Tower Brace](https://www.z1motorsports.com/all-sale-items/z1-motorsports/z1-2023-nissan-carbon-fiber-strut-tower-brace-p-46331.html) | Z1 Motorsports | **$999.99** | $1,299.99 | **-23%** ($300.00) | 23% OFF (-$300.00) |
+| 🔥 ON SALE | [2023-2025 Nissan Z Carbon Creations Staplen Front Fenders - 2 Pieces](https://royalperformanceusa.com/products/2023-2025-nissan-z-carbon-creations-staplen-front-fenders-2-pieces) | Royal Performance | **$1,699.00** | $1,949.00 | **-13%** ($250.00) | 13% OFF (-$250.00) |
+| 🔥 ON SALE | [Z1 2023+ Nissan Z Carbon Fiber Duckbill Spoiler - Type 2](https://www.z1motorsports.com/exterior-and-body/z1-motorsports/z1-2023-nissan-carbon-fiber-duckbill-spoiler-p-51645.html) | Z1 Motorsports | **$440.00** | $499.99 | **-12%** ($59.99) | 12% OFF (-$59.99) • Marked SALE on Z1 |
+| 🔥 ON SALE | [2023-2025 Nissan Z Carbon Creations Noctura Rear Wing Spoiler - 1 Piece](https://royalperformanceusa.com/products/2023-2025-nissan-z-carbon-creations-noctura-rear-wing-spoiler-1-piece) | Royal Performance | **$149.00** | $169.00 | **-12%** ($20.00) | 12% OFF (-$20.00) |
+| 🔥 ON SALE | [2023-2025 Nissan Z Carbon Creations OEM Look Front Fenders - 2 Pieces](https://royalperformanceusa.com/products/2023-2025-nissan-z-carbon-creations-oem-look-front-fenders-2-pieces) | Royal Performance | **$1,199.00** | $1,349.00 | **-11%** ($150.00) | 11% OFF (-$150.00) |
+| 🔥 ON SALE | [2023-2025 Nissan Z Carbon Creations Odora Hood - 1 Piece](https://royalperformanceusa.com/products/2023-2025-nissan-z-carbon-creations-odora-hood-1-piece) | Royal Performance | **$1,299.00** | $1,449.00 | **-10%** ($150.00) | 10% OFF (-$150.00) |
+| 🔥 ON SALE | [Seibon 2023 Nissan Z OEM-Style Carbon Fiber Doors (Pair)](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-oem-style-carbon-fiber-doors-pair) | Black Ops Auto Works | **$3,420.00** | $3,800.00 | **-10%** ($380.00) | 10% OFF (-$380.00) |
+| 🔥 ON SALE | [Seibon 2023 Nissan Z OEM Style Dry Carbon Fiber Hood](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-oem-style-dry-carbon-fiber-hood) | Black Ops Auto Works | **$2,880.00** | $3,200.00 | **-10%** ($320.00) | 10% OFF (-$320.00) |
+| 🔥 ON SALE | [Seibon 2023 Nissan Z Dry Carbon Fiber Roof](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-dry-carbon-fiber-roof) | Black Ops Auto Works | **$2,340.00** | $2,600.00 | **-10%** ($260.00) | 10% OFF (-$260.00) |
+| 🔥 ON SALE | [Seibon 2023 Nissan Z GT-Style Carbon Fiber Hood](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-gt-style-carbon-fiber-hood) | Black Ops Auto Works | **$1,530.00** | $1,700.00 | **-10%** ($170.00) | 10% OFF (-$170.00) |
+| 🔥 ON SALE | [Seibon 2023 Nissan Z TS-Style Carbon Fiber Hood](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-ts-style-carbon-fiber-hood) | Black Ops Auto Works | **$1,530.00** | $1,700.00 | **-10%** ($170.00) | 10% OFF (-$170.00) |
+| 🔥 ON SALE | [Seibon 2023 Nissan Z VS-Style Carbon Fiber Hood](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-vs-style-carbon-fiber-hood) | Black Ops Auto Works | **$1,530.00** | $1,700.00 | **-10%** ($170.00) | 10% OFF (-$170.00) |
+| 🔥 ON SALE | [Seibon OEM-Style Carbon Fiber Trunk Lid for 2023 Nissan Z](https://www.blackopsautoworks.com/products/seibon-oem-style-carbon-fiber-trunk-lid-for-2023-nissan-z) | Black Ops Auto Works | **$1,440.00** | $1,600.00 | **-10%** ($160.00) | 10% OFF (-$160.00) |
+| 🔥 ON SALE | [Seibon 2023 Nissan Z OEM-Style Carbon Fiber Hood](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-oem-style-carbon-fiber-hood) | Black Ops Auto Works | **$1,395.00** | $1,550.00 | **-10%** ($155.00) | 10% OFF (-$155.00) |
+| 🔥 ON SALE | [Seibon 2023-2024 Nissan Z Carbon Fiber Pillar Bar](https://www.blackopsautoworks.com/products/seibon-2023-2024-nissan-z-carbon-fiber-pillar-bar) | Black Ops Auto Works | **$1,350.00** | $1,500.00 | **-10%** ($150.00) | 10% OFF (-$150.00) |
+| 🔥 ON SALE | [Seibon 2023+ Nissan Z MB-Style Carbon Fiber Rear Diffuser](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-mb-style-carbon-fiber-rear-diffuser) | Black Ops Auto Works | **$1,305.00** | $1,450.00 | **-10%** ($145.00) | 10% OFF (-$145.00) |
+| 🔥 ON SALE | [Seibon 2023+ Nissan Z MB-Style Carbon Fiber Side Skirt](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-mb-style-carbon-fiber-side-skirt) | Black Ops Auto Works | **$1,215.00** | $1,350.00 | **-10%** ($135.00) | 10% OFF (-$135.00) |
+| 🔥 ON SALE | [Seibon 2023 Nissan Z DA-Style Carbon Fiber Rear Spoiler](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-da-style-carbon-fiber-rear-spoiler) | Black Ops Auto Works | **$765.00** | $850.00 | **-10%** ($85.00) | 10% OFF (-$85.00) |
+| 🔥 ON SALE | [Seibon 2023+ Nissan Z Carbon fiber Rear Strut Brace](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-carbon-fiber-rear-strut-brace) | Black Ops Auto Works | **$630.00** | $700.00 | **-10%** ($70.00) | 10% OFF (-$70.00) |
+| 🔥 ON SALE | [Seibon 2023 Nissan Z Carbon Fiber Brake Cooling Duct](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-carbon-fiber-brake-cooling-duct) | Black Ops Auto Works | **$585.00** | $650.00 | **-10%** ($65.00) | 10% OFF (-$65.00) |
+| 🔥 ON SALE | [Seibon 2023+ Nissan Z Carbon Fiber Engine Cover](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-carbon-fiber-engine-cover) | Black Ops Auto Works | **$585.00** | $650.00 | **-10%** ($65.00) | 10% OFF (-$65.00) |
+| 🔥 ON SALE | [Seibon 2023+ Nissan Z Carbon Fiber Engine Cover - Mate Finish](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-carbon-fiber-engine-cover-mate-finish) | Black Ops Auto Works | **$585.00** | $650.00 | **-10%** ($65.00) | 10% OFF (-$65.00) |
+| 🔥 ON SALE | [Seibon 2023 Nissan Z OEM-Style Carbon Fiber Rear Top Spoiler](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-oem-style-carbon-fiber-rear-top-spoiler) | Black Ops Auto Works | **$540.00** | $600.00 | **-10%** ($60.00) | 10% OFF (-$60.00) |
+| 🔥 ON SALE | [Seibon 2023+ Nissan Z Carbon fiber Front Strut Brace](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-carbon-fiber-front-strut-brace) | Black Ops Auto Works | **$540.00** | $600.00 | **-10%** ($60.00) | 10% OFF (-$60.00) |
+| 🔥 ON SALE | [Seibon 2023+ Nissan Z Carbon Fiber Cooling Plate](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-carbon-fiber-cooling-plate) | Black Ops Auto Works | **$450.00** | $500.00 | **-10%** ($50.00) | 10% OFF (-$50.00) |
+| 🔥 ON SALE | [Seibon 2023+ Nissan Z Carbon Fiber Cooling Plate - Matte Finish](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-carbon-fiber-cooling-plate-matte-finish) | Black Ops Auto Works | **$450.00** | $500.00 | **-10%** ($50.00) | 10% OFF (-$50.00) |
+| 🔥 ON SALE | [Z1 2023+ Nissan Z Carbon Fiber Rear Diffuser](https://www.z1motorsports.com/all-sale-items/z1-motorsports/z1-2023-nissan-carbon-fiber-diffuser-p-54128.html) | Z1 Motorsports | **$809.99** | $809.99 | On Sale | Listed in Z1 All-Sale Items |
+
+### 🔊 Exhaust (3" Cat-Back) Deals (6)
+
+| Status | Product | Vendor | Sale Price | Regular | Savings | Callout |
+| :---: | :--- | :--- | ---: | ---: | :---: | :--- |
+| ⬇️ PRICE DROP | [MBRP 3-Inch Cat-Back, Street Profile, Dual Rear Exit Exhaust, S44083CF \| 2023-2027 Nissan Z](https://www.blackopsautoworks.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | Black Ops Auto Works | **$1,374.99** | $1,840.58 | **-25%** ($465.59) | PRICE DROP -$115.00 (was $1,489.99) • 25% OFF |
+| 🔥 ON SALE | [B6A 2023+ Nissan Z (RZ34) 3" Dual Exhaust System](https://boosted6auto.com/products/b6a-2023-nissan-z-rz34-3-dual-exhaust) | Boosted 6 Autowerks | **$1,367.88** | $1,899.00 | **-28%** ($531.12) | 28% OFF (-$531.12) |
+| 🔥 ON SALE | [MBRP 23-24 Nissan Z 3.0L Armor Pro T304 Stainless Steel 3in Cat-Back Dual Rear Exit w/ 5in OD Tips](https://boosted6auto.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-cf-tip) | Boosted 6 Autowerks | **$1,489.99** | $1,840.58 | **-19%** ($350.59) | 19% OFF (-$350.59) |
+| 🔥 ON SALE | [ISR Performance GT Single Exhaust - Nissan Z RZ34](https://www.blackopsautoworks.com/products/isr-performance-gt-single-exhaust-nissan-z-rz34) | Black Ops Auto Works | **$522.50** | $550.00 | **-5%** ($27.50) | 5% OFF (-$27.50) |
+| 🔥 ON SALE | [AWE Tuning 2023 Nissan Z RZ34 RWD Touring Edition Cat-Back Exhaust System w/ Diamond Black Tips](https://boosted6auto.com/products/awe-2023-nissan-z-rz34-rwd-touring-edition-catback-exhaust-system-w-chrome-silver-tips) | Boosted 6 Autowerks | **$1,695.00** | $1,784.21 | **-5%** ($89.21) | 5% OFF (-$89.21) |
+| 🔥 ON SALE | [AWE Tuning 2023 Nissan Z RZ34 RWD Track Edition Cat-Back Exhaust System w/ Diamond Black Tips](https://boosted6auto.com/products/awe-2023-nissan-z-rz34-rwd-track-edition-catback-exhaust-system-w-chrome-silver-tips) | Boosted 6 Autowerks | **$1,395.00** | $1,468.42 | **-5%** ($73.42) | 5% OFF (-$73.42) |
+
+### 🏎️ Exterior & Aero Deals (13)
+
+| Status | Product | Vendor | Sale Price | Regular | Savings | Callout |
+| :---: | :--- | :--- | ---: | ---: | :---: | :--- |
+| 🔥 ON SALE | [B6A Nissan Z Grill Garnish](https://boosted6auto.com/products/b6a-nissan-z-grill-garnish) | Boosted 6 Autowerks | **$275.00** | $599.00 | **-54%** ($324.00) | 54% OFF (-$324.00) |
+| 🔥 ON SALE | [2023-2025 Nissan Z Duraflex Staplen Front Fenders - 2 Pieces](https://royalperformanceusa.com/products/2023-2025-nissan-z-duraflex-staplen-front-fenders-2-pieces) | Royal Performance | **$429.00** | $529.00 | **-19%** ($100.00) | 19% OFF (-$100.00) |
+| 🔥 ON SALE | [2023-2025 Nissan Z Seishun Duraflex Front Spoiler Air Dam - 1 Piece](https://royalperformanceusa.com/products/2023-2025-nissan-z-seishun-duraflex-front-spoiler-air-dam-1-piece) | Royal Performance | **$389.00** | $479.00 | **-19%** ($90.00) | 19% OFF (-$90.00) |
+| 🔥 ON SALE | [Turbo XS 2023+ Nissan Z Towtag License Plate Relocation Kit](https://www.blackopsautoworks.com/products/turbo-xs-2023-nissan-z-towtag-license-plate-relocation-kit) | Black Ops Auto Works | **$85.75** | $104.40 | **-18%** ($18.65) | 18% OFF (-$18.65) |
+| 🔥 ON SALE | [2023-2025 Nissan Z Duraflex Seishun Rear Wing Spoiler - 1 Piece](https://royalperformanceusa.com/products/2023-2025-nissan-z-duraflex-seishun-rear-wing-spoiler-1-piece) | Royal Performance | **$669.00** | $809.00 | **-17%** ($140.00) | 17% OFF (-$140.00) |
+| 🔥 ON SALE | [2023-2025 Nissan Z Duraflex Noctura Rear Wing Spoiler - 1 Piece](https://royalperformanceusa.com/products/2023-2025-nissan-z-duraflex-noctura-rear-wing-spoiler-1-piece) | Royal Performance | **$209.00** | $249.00 | **-16%** ($40.00) | 16% OFF (-$40.00) |
+| 🔥 ON SALE | [2023-2025 Nissan Z Duraflex Energon Hood - 1 Piece](https://royalperformanceusa.com/products/2023-2025-nissan-z-duraflex-energon-hood-1-piece) | Royal Performance | **$109.00** | $129.00 | **-16%** ($20.00) | 16% OFF (-$20.00) |
+| 🔥 ON SALE | [2023-2025 Nissan Z Duraflex Odora Hood - 1 Piece](https://royalperformanceusa.com/products/2023-2025-nissan-z-duraflex-odora-hood-1-piece) | Royal Performance | **$109.00** | $129.00 | **-16%** ($20.00) | 16% OFF (-$20.00) |
+| 🔥 ON SALE | [Vertical Doors Nissan Z 2023-2025](https://www.blackopsautoworks.com/products/vertical-doors-nissan-z-2023-2025) | Black Ops Auto Works | **$1,883.91** | $2,199.00 | **-14%** ($315.09) | 14% OFF (-$315.09) |
+| 🔥 ON SALE | [2023-2024 Nissan Z Gralix Ichigo Rear Wing Spoiler - 3 Pieces](https://royalperformanceusa.com/products/2023-2024-nissan-z-gralix-ichigo-rear-wing-spoiler-3-pieces) | Royal Performance | **$419.00** | $479.00 | **-13%** ($60.00) | 13% OFF (-$60.00) |
+| 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Skid Plate Engine - Wrinkle Black](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-skid-plate-engine-wrinkle-black) | Black Ops Auto Works | **$446.95** | $492.00 | **-9%** ($45.05) | 9% OFF (-$45.05) |
+| 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Tow Hook (Front) Red](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-tow-hook-front-red) | Black Ops Auto Works | **$171.95** | $189.00 | **-9%** ($17.05) | 9% OFF (-$17.05) |
+| 🔥 ON SALE | [Mishimoto 2023+ Nissan Z License Plate Relocation Kit](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-license-plate-relocation-kit) | Black Ops Auto Works | **$82.95** | $91.00 | **-9%** ($8.05) | 9% OFF (-$8.05) |
+
+### ✨ Visual & Lighting Deals (1)
+
+| Status | Product | Vendor | Sale Price | Regular | Savings | Callout |
+| :---: | :--- | :--- | ---: | ---: | :---: | :--- |
+| 🔥 ON SALE | [AlphaRex 880494 NOVA Alpha-Black LED Projector Headlights for 2023-2026 Nissan Z](https://www.blackopsautoworks.com/products/alpharex-23-24-nissan-z-nova-series-led-projector-headlights-alpha-blk-w-activation-light-seq-sig-880494) | Black Ops Auto Works | **$1,485.00** | $1,815.00 | **-18%** ($330.00) | 18% OFF (-$330.00) |
+
+### 🪑 Interior Deals (2)
+
+| Status | Product | Vendor | Sale Price | Regular | Savings | Callout |
+| :---: | :--- | :--- | ---: | ---: | :---: | :--- |
+| 🔥 ON SALE | [NISMO 23+ Nissan Z Front Carpeted Floor Mats](https://www.z1motorsports.com/oem-parts/genuine-accessories-c-4_83320.html?m=NEWZ) | Z1 Motorsports | **$150.93** | $167.70 | **-10%** ($16.77) | 10% OFF (-$16.77) |
+| 🔥 ON SALE | [3D MAXpider All-Weather Kagu Floor Mats (L1NS14011509)](https://shop.redline360.com/collections/all/nissan-z-parts) | Redline360 | **$124.99** | $131.94 | **-5%** ($6.95) | 5% OFF (-$6.95) |
+
+### 🛞 Suspension & Brakes Deals (9)
+
+| Status | Product | Vendor | Sale Price | Regular | Savings | Callout |
+| :---: | :--- | :--- | ---: | ---: | :---: | :--- |
+| 🔥 ON SALE | [DBA 2023+ Nissan Z (Z34) RP Performance Front Brake Pads](https://www.blackopsautoworks.com/products/dba-2023-nissan-z-z34-rp-performance-front-brake-pads) | Black Ops Auto Works | **$261.16** | $308.64 | **-15%** ($47.48) | 15% OFF (-$47.48) |
+| 🔥 ON SALE | [H&R Sport Lowering Springs for 2023-2026 Nissan Z](https://www.blackopsautoworks.com/products/h-r-2023-nissan-z-3-0l-rz34-2wd-sport-springs) | Black Ops Auto Works | **$483.65** | $569.00 | **-15%** ($85.35) | 15% OFF (-$85.35) |
+| 🔥 ON SALE | [Godspeed Camber Kit Rear Upper Arms w/ Spherical Bearings](https://shop.redline360.com/collections/all/nissan-z-parts) | Redline360 | **$297.50** | $350.00 | **-15%** ($52.50) | 15% OFF (-$52.50) |
+| 🔥 ON SALE | [Godspeed Camber Kit Front Upper Arms (Pair)](https://shop.redline360.com/collections/all/nissan-z-parts) | Redline360 | **$238.00** | $280.00 | **-15%** ($42.00) | 15% OFF (-$42.00) |
+| 🔥 ON SALE | [Eibach 23-24 Nissan Z 3.0L / 6 Cyl. Twin Turbo RWD RZ34 - Pro-Kit -(Set of 4)](https://www.blackopsautoworks.com/products/eibach-23-24-nissan-z-3-0l-6-cyl-twin-turbo-rwd-rz34-pro-kit-set-of-4) | Black Ops Auto Works | **$395.00** | $438.89 | **-10%** ($43.89) | 10% OFF (-$43.89) |
+| 🔥 ON SALE | [Godspeed MAXX Coilovers (True Rear or OEM Style)](https://shop.redline360.com/collections/all/nissan-z-parts) | Redline360 | **$891.00** | $990.00 | **-10%** ($99.00) | 10% OFF (-$99.00) |
+| 🔥 ON SALE | [Godspeed MonoRS Coilovers True Rear (RZ34)](https://shop.redline360.com/collections/all/nissan-z-parts) | Redline360 | **$765.00** | $850.00 | **-10%** ($85.00) | 10% OFF (-$85.00) |
+| 🔥 ON SALE | [Silver's NEOMAX Coilovers Nissan Z (RZ34) True Rear 2023+](https://www.blackopsautoworks.com/products/silvers-neomax-coilover-kit-nissan-z-2023) | Black Ops Auto Works | **$1,398.00** | $1,399.00 | **-0%** ($1.00) | 0% OFF (-$1.00) |
+| 🔥 ON SALE | [Z1 2023+ Nissan Z 2-Piece Akebono Front & Rear Rotor Kit](https://www.z1motorsports.com/performance-parts-c-6.html?m=NEWZ) | Z1 Motorsports | **$1,299.98** | $1,299.98 | On Sale | Marked SALE on Z1 |
+
+### ❄️ Cooling & Fueling Deals (16)
+
+| Status | Product | Vendor | Sale Price | Regular | Savings | Callout |
+| :---: | :--- | :--- | ---: | ---: | :---: | :--- |
+| 🔥 ON SALE | [B6A Nissan Z CANBUS Flex Fuel Kit + Fuel Filter (RZ34)](https://boosted6auto.com/products/nissan-z-flex-fuel-kit) | Boosted 6 Autowerks | **$120.00** | $399.00 | **-70%** ($279.00) | 70% OFF (-$279.00) |
+| 🔥 ON SALE | [B6A Nissan Z Port Injection Kit (Plug and Play) backorder](https://boosted6auto.com/products/nissan-z-port-injection-kit-plug-and-play) | Boosted 6 Autowerks | **$4,499.00** | $5,500.00 | **-18%** ($1,001.00) | 18% OFF (-$1,001.00) |
+| 🔥 ON SALE | [XDI Infiniti Q50/Q60/ Nissan Z (VR30DDTT) Injectors.](https://boosted6auto.com/products/xdi-infiniti-q50-q60-vr30-injectors) | Boosted 6 Autowerks | **$1,395.00** | $1,699.00 | **-18%** ($304.00) | 18% OFF (-$304.00) |
+| 🔥 ON SALE | [B6A VR30DDTT MAXFLOW Direct Injectors (BACKORDER)](https://boosted6auto.com/products/b6a-injectors) | Boosted 6 Autowerks | **$1,399.00** | $1,699.00 | **-18%** ($300.00) | 18% OFF (-$300.00) |
+| 🔥 ON SALE | [B6A VR30DDTT Stage 2 High Pressure Fuel Pump](https://boosted6auto.com/products/b6a-vr30ddtt-stage-2-high-pressure-fuel-pump) | Boosted 6 Autowerks | **$1,399.00** | $1,699.00 | **-18%** ($300.00) | 18% OFF (-$300.00) |
+| 🔥 ON SALE | [B6A VR30DDTT Stage 3 High Pressure Fuel Pump](https://boosted6auto.com/products/b6a-vr30ddtt-stage-3-high-pressure-fuel-pump) | Boosted 6 Autowerks | **$2,175.00** | $2,600.00 | **-16%** ($425.00) | 16% OFF (-$425.00) |
+| 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Performance Aluminum Radiator](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-performance-aluminum-radiator) | Black Ops Auto Works | **$685.95** | $755.00 | **-9%** ($69.05) | 9% OFF (-$69.05) |
+| 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Baffled Oil Catch Can - PCV Side](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-baffled-oil-catch-can-pcv-side) | Black Ops Auto Works | **$229.95** | $253.00 | **-9%** ($23.05) | 9% OFF (-$23.05) |
+| 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Air-to-Water Intercooler Kit](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-air-to-water-intercooler-kit) | Black Ops Auto Works | **$1,807.95** | $1,989.00 | **-9%** ($181.05) | 9% OFF (-$181.05) |
+| 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Heat Exchanger](https://boosted6auto.com/products/mishimoto-2023-nissan-z-heat-exchanger) | Boosted 6 Autowerks | **$649.95** | $715.00 | **-9%** ($65.05) | 9% OFF (-$65.05) |
+| 🔥 ON SALE | [B6A VR30DDTT Stage 1 High Pressure Fuel Pump](https://boosted6auto.com/products/b6a-vr30ddtt-high-pressure-fuel-pump) | Boosted 6 Autowerks | **$1,199.00** | $1,299.00 | **-8%** ($100.00) | 8% OFF (-$100.00) |
+| 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Air-to-Water Intercooler Kit](https://boosted6auto.com/products/mishimoto-2016-infiniti-q50-60-2023-nissan-z-3-0t-performance-air-to-water-intercooler-kit) | Boosted 6 Autowerks | **$1,807.95** | $1,937.44 | **-7%** ($129.49) | 7% OFF (-$129.49) |
+| 🔥 ON SALE | [AMS Performance Nissan Z Heat Exchanger](https://boosted6auto.com/products/ams-performance-nissan-z-heat-exchanger) | Boosted 6 Autowerks | **$949.00** | $999.00 | **-5%** ($50.00) | 5% OFF (-$50.00) |
+| 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Heat Exchanger](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-heat-exchanger) | Black Ops Auto Works | **$699.95** | $715.00 | **-2%** ($15.05) | 2% OFF (-$15.05) |
+| 🔥 ON SALE | [AMS PERFORMANCE VR30DDTT STAGE 3 DIRECT INJECTORS](https://boosted6auto.com/products/ams-performance-vr30ddtt-stage-3-direct-injectors) | Boosted 6 Autowerks | **$1,999.00** | $1,999.99 | **-0%** ($0.99) | 0% OFF (-$0.99) |
+| 🔥 ON SALE | [Z1 2023+ Nissan Z Performance Heat Exchanger](https://www.z1motorsports.com/performance-parts-c-6.html?m=NEWZ) | Z1 Motorsports | **$424.99** | $424.99 | On Sale | Marked SALE on Z1 |
+
+### ⚡ Tuning & Drivetrain Deals (5)
+
+| Status | Product | Vendor | Sale Price | Regular | Savings | Callout |
+| :---: | :--- | :--- | ---: | ---: | :---: | :--- |
+| 🔥 ON SALE | [Z1 2023+ Nissan Z VRX70B Bolt-On Ball Bearing Turbochargers](https://www.z1motorsports.com/all-sale-items/z1-motorsports/z1-2023-nissan-vrx70b-bolt-on-ball-bearing-turbochargers-p-52288.html) | Z1 Motorsports | **$3,999.99** | $4,999.99 | **-20%** ($1,000.00) | 20% OFF (-$1,000.00) |
+| 🔥 ON SALE | [Garrett PowerMax Twin Turbocharger Kit for 2023-2026 Nissan Z 3.0L](https://www.blackopsautoworks.com/products/garrett-2022-nissan-400z-3-0l-mgt1446z-powermax-turbocharger-left-right-side) | Black Ops Auto Works | **$2,949.95** | $3,511.85 | **-16%** ($561.90) | 16% OFF (-$561.90) |
+| 🔥 ON SALE | [Turbosmart BOV Kompact EM Plumb Back VR25 - 2022+ Nissan 400Z Twin Turbo V6](https://www.blackopsautoworks.com/products/turbosmart-bov-kompact-em-plumb-back-vr25-2022-nissan-400z-twin-turbo-v6) | Black Ops Auto Works | **$535.49** | $594.99 | **-10%** ($59.50) | 10% OFF (-$59.50) |
+| 🔥 ON SALE | [Turbosmart BOV Kompact Dual Port VR25 - 2022+ Nissan 400Z Twin Turbo V6](https://www.blackopsautoworks.com/products/turbosmart-bov-kompact-dual-port-vr25-2022-nissan-400z-twin-turbo-v6) | Black Ops Auto Works | **$593.99** | $659.99 | **-10%** ($66.00) | 10% OFF (-$66.00) |
+| 🔥 ON SALE | [Z1 2023+ Nissan Z EcuTek Level 2 Tune Upgrade](https://www.z1motorsports.com/z1-products/z1-motorsports/z1-2023-nissan-ecutek-performance-tuning-package-level-upgrade-p-43663.html) | Z1 Motorsports | **$190.00** | $200.00 | **-5%** ($10.00) | 5% OFF (-$10.00) |
 
 ---
 
@@ -352,15 +391,15 @@ _[View full history in CHANGES.md →](CHANGES.md)_
 
 | Vendor | Feed Type | Default Category | Status | Items Checked |
 | :--- | :--- | :--- | :--- | :---: |
-| Boosted 6 Autowerks | `shopify_json` | Exhaust | ✅ OK (2026-12-23) | 7 |
-| Boosted 6 Autowerks | `shopify_json` | Auto-Detect | ✅ OK (2026-12-23) | 11 |
-| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-23) | 5 |
-| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-23) | 23 |
-| Royal Performance | `shopify_json` | Auto-Detect | ✅ OK (2026-12-23) | 35 |
-| SOHO Motorsports | `shopify_json` | Auto-Detect | ✅ OK (2026-12-23) | 2 |
-| Kustom Interior | `shopify_json` | Interior | ✅ OK (2026-12-23) | 4 |
-| Black Ops Auto Works | `shopify_json` | Auto-Detect | ✅ OK (2026-12-23) | 67 |
-| Redline360 | `json_ld_watch` | Auto-Detect | ✅ OK (1/1 live) | 1 |
-| Z1 Motorsports | `json_ld_watch` | Auto-Detect | 📌 Kept saved prices | 5 |
+| Boosted 6 Autowerks | `shopify_json` | Exhaust | 📌 Baseline Seeded (Awaiting Live Run) | 43 |
+| Boosted 6 Autowerks | `shopify_json` | Auto-Detect | 📌 Baseline Seeded (Awaiting Live Run) | 43 |
+| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | 📌 Baseline Seeded (Awaiting Live Run) | 43 |
+| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | 📌 Baseline Seeded (Awaiting Live Run) | 43 |
+| Royal Performance | `shopify_json` | Auto-Detect | 📌 Baseline Seeded (Awaiting Live Run) | 35 |
+| SOHO Motorsports | `shopify_json` | Auto-Detect | 📌 Baseline Seeded (Awaiting Live Run) | 2 |
+| Kustom Interior | `shopify_json` | Interior | 📌 Baseline Seeded (Awaiting Live Run) | 4 |
+| Black Ops Auto Works | `shopify_json` | Auto-Detect | 📌 Baseline Seeded (Awaiting Live Run) | 65 |
+| Redline360 | `json_ld_watch` | Auto-Detect | 📌 Baseline Seeded (Awaiting Live Run) | 15 |
+| Z1 Motorsports | `json_ld_watch` | Auto-Detect | 📌 Baseline Seeded (Awaiting Live Run) | 13 |
 
 </details>
