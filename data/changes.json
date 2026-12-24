@@ -45,6 +45,28 @@
   },
   {
     "date": "2026-12-23",
+    "event_type": "⬇️ PRICE DROP",
+    "category": "Exhaust (3\" Cat-Back)",
+    "name": "MBRP 23-24 Nissan Z 3.0L Armor Pro T304 Stainless Steel 3in Cat-Back Dual Rear Exit w/ 5in OD Tips",
+    "vendor": "Boosted 6 Autowerks",
+    "old_price": 1489.99,
+    "new_price": 1374.99,
+    "details": "PRICE DROP -$115.00 (was $1,489.99) • 25% OFF",
+    "url": "https://boosted6auto.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips"
+  },
+  {
+    "date": "2026-12-23",
+    "event_type": "⬇️ PRICE DROP",
+    "category": "Exhaust (3\" Cat-Back)",
+    "name": "MBRP 3-Inch Cat-Back, Street Profile, Dual Rear Exit Exhaust, S44083CF | 2023-2027 Nissan Z",
+    "vendor": "Black Ops Auto Works",
+    "old_price": 1489.99,
+    "new_price": 1374.99,
+    "details": "PRICE DROP -$115.00 (was $1,489.99) • 25% OFF",
+    "url": "https://www.blackopsautoworks.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips"
+  },
+  {
+    "date": "2026-12-23",
     "event_type": "🔥 ACTIVE SALE",
     "category": "Cooling & Fueling",
     "name": "B6A Nissan Z CANBUS Flex Fuel Kit + Fuel Filter (RZ34)",
