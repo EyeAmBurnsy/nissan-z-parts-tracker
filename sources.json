@@ -49,14 +49,6 @@
   },
   {
     "enabled": true,
-    "vendor": "REMARK USA",
-    "feed_type": "shopify_json",
-    "default_category": "Exhaust",
-    "url": "https://www.remark-usa.com/collections/nissan-z-rz34-2023/products.json?limit=250",
-    "filter_mode": "collection"
-  },
-  {
-    "enabled": true,
     "vendor": "Kustom Interior",
     "feed_type": "shopify_json",
     "default_category": "Interior",

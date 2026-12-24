@@ -2,7 +2,7 @@
   {
     "date": "2026-12-23",
     "event_type": "⬇️ PRICE DROP",
-    "category": "Exhaust",
+    "category": "Exhaust (3\" Cat-Back)",
     "name": "MBRP 23-24 Nissan Z 3.0L Armor Pro T304 Stainless Steel 3in Cat-Back Dual Rear Exit w/ 5in OD Tips",
     "vendor": "Boosted 6 Autowerks",
     "old_price": 1489.99,
@@ -13,7 +13,7 @@
   {
     "date": "2026-12-23",
     "event_type": "⬇️ PRICE DROP",
-    "category": "Exhaust",
+    "category": "Exhaust (3\" Cat-Back)",
     "name": "MBRP 3-Inch Cat-Back, Street Profile, Dual Rear Exit Exhaust, S44083CF | 2023-2027 Nissan Z",
     "vendor": "Black Ops Auto Works",
     "old_price": 1489.99,
@@ -24,7 +24,7 @@
   {
     "date": "2026-12-23",
     "event_type": "⬇️ PRICE DROP",
-    "category": "Exhaust",
+    "category": "Exhaust (3\" Cat-Back)",
     "name": "MBRP 23-24 Nissan Z 3.0L Armor Pro T304 Stainless Steel 3in Cat-Back Dual Rear Exit w/ 5in OD Tips",
     "vendor": "Boosted 6 Autowerks",
     "old_price": 1489.99,
@@ -35,7 +35,7 @@
   {
     "date": "2026-12-23",
     "event_type": "⬇️ PRICE DROP",
-    "category": "Exhaust",
+    "category": "Exhaust (3\" Cat-Back)",
     "name": "MBRP 3-Inch Cat-Back, Street Profile, Dual Rear Exit Exhaust, S44083CF | 2023-2027 Nissan Z",
     "vendor": "Black Ops Auto Works",
     "old_price": 1489.99,
@@ -90,17 +90,6 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Exhaust",
-    "name": "B6A Q50 Q60 RZ34 VR30 Exhaust Turn Downs / Dumps",
-    "vendor": "Boosted 6 Autowerks",
-    "old_price": 275.0,
-    "new_price": 149.0,
-    "details": "46% OFF (-$126.00) • New Discovery",
-    "url": "https://boosted6auto.com/products/vr30turndown"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW + SALE",
     "category": "Carbon Fiber",
     "name": "Nissan Z RZ34 Carbon Fiber Interior Trim Piece Cover Set (Manual)",
     "vendor": "Boosted 6 Autowerks",
@@ -145,18 +134,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🔥 ACTIVE SALE",
-    "category": "Exhaust",
-    "name": "B6A Nissan Z Axleback Helmholtz Exhaust (RZ34)",
-    "vendor": "Boosted 6 Autowerks",
-    "old_price": 899.0,
-    "new_price": 524.99,
-    "details": "42% OFF (-$374.01)",
-    "url": "https://boosted6auto.com/products/b6a-nissan-z-helmholtz-axleback-exhaust-rz34"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🔥 ACTIVE SALE",
-    "category": "Exhaust",
+    "category": "Exhaust (3\" Cat-Back)",
     "name": "B6A 2023+ Nissan Z (RZ34) 3\" Dual Exhaust System",
     "vendor": "Boosted 6 Autowerks",
     "old_price": 1899.0,
@@ -178,24 +156,13 @@
   {
     "date": "2026-12-23",
     "event_type": "⬇️ PRICE DROP",
-    "category": "Exhaust",
+    "category": "Exhaust (3\" Cat-Back)",
     "name": "MBRP 3-Inch Cat-Back, Street Profile, Dual Rear Exit Exhaust, S44083CF | 2023-2027 Nissan Z",
     "vendor": "Black Ops Auto Works",
     "old_price": 1840.58,
     "new_price": 1374.99,
     "details": "PRICE DROP -$115.00 (was $1,489.99) • 25% OFF",
     "url": "https://www.blackopsautoworks.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🔥 ACTIVE SALE",
-    "category": "Exhaust",
-    "name": "B6A 23+ Nissan Z (RZ34) 4\" Super Single Exhaust System",
-    "vendor": "Boosted 6 Autowerks",
-    "old_price": 1899.0,
-    "new_price": 1437.88,
-    "details": "24% OFF (-$461.12)",
-    "url": "https://boosted6auto.com/products/b6a-4-nissan-z-super-single-exhaust-rz34"
   },
   {
     "date": "2026-12-23",
@@ -211,17 +178,6 @@
   {
     "date": "2026-12-23",
     "event_type": "🔥 ACTIVE SALE",
-    "category": "Exhaust",
-    "name": "Megan Racing Y-Pipe VR30 Turbo (2.5\" Mandrel Stainless)",
-    "vendor": "Redline360",
-    "old_price": 313.0,
-    "new_price": 249.95,
-    "details": "20% OFF (-$63.05)",
-    "url": "https://shop.redline360.com/collections/all/nissan-z-parts"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🔥 ACTIVE SALE",
     "category": "Tuning & Drivetrain",
     "name": "Z1 2023+ Nissan Z VRX70B Bolt-On Ball Bearing Turbochargers",
     "vendor": "Z1 Motorsports",
@@ -232,19 +188,8 @@
   },
   {
     "date": "2026-12-23",
-    "event_type": "🆕 NEW + SALE",
-    "category": "Exhaust",
-    "name": "aFe 2023 Nissan Z V6-3.0L (tt) Takeda Stainless Steel Axle-Back Exhaust System w/ Blue Flame Tip",
-    "vendor": "Boosted 6 Autowerks",
-    "old_price": 741.25,
-    "new_price": 593.0,
-    "details": "20% OFF (-$148.25) • New Discovery",
-    "url": "https://boosted6auto.com/products/afe-2023-nissan-z-v6-3-0l-tt-takeda-stainless-steel-axle-back-exhaust-system-w-blue-flame-tip"
-  },
-  {
-    "date": "2026-12-23",
     "event_type": "🔥 ACTIVE SALE",
-    "category": "Exhaust",
+    "category": "Exhaust (3\" Cat-Back)",
     "name": "MBRP 23-24 Nissan Z 3.0L Armor Pro T304 Stainless Steel 3in Cat-Back Dual Rear Exit w/ 5in OD Tips",
     "vendor": "Boosted 6 Autowerks",
     "old_price": 1840.58,
@@ -508,17 +453,6 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Exhaust",
-    "name": "PLM Infiniti Q50/ Q60 Y-Pipe Kit - Infiniti Q50 2017+ & Nissan 370Z 2009+",
-    "vendor": "Boosted 6 Autowerks",
-    "old_price": 395.0,
-    "new_price": 350.0,
-    "details": "11% OFF (-$45.00) • New Discovery",
-    "url": "https://boosted6auto.com/products/plm-infiniti-q50-q60-y-pipe-kit-infiniti-q50-2017-nissan-370z-2009"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW + SALE",
     "category": "Carbon Fiber",
     "name": "2023-2025 Nissan Z Carbon Creations OEM Look Front Fenders - 2 Pieces",
     "vendor": "Royal Performance",
@@ -526,28 +460,6 @@
     "new_price": 1199.0,
     "details": "11% OFF (-$150.00) • New Discovery",
     "url": "https://royalperformanceusa.com/products/2023-2025-nissan-z-carbon-creations-oem-look-front-fenders-2-pieces"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW + SALE",
-    "category": "Exhaust",
-    "name": "Borla 22-24 Nissan Z 2.5in ATAK Cat Back Exhaust 4.5in Tip - Carbon Fiber Black Anodized",
-    "vendor": "Boosted 6 Autowerks",
-    "old_price": 2598.99,
-    "new_price": 2319.99,
-    "details": "11% OFF (-$279.00) • New Discovery",
-    "url": "https://boosted6auto.com/products/borla-22-24-nissan-z-2-5in-atak-cat-back-exhaust-4-5in-tip-carbon-fiber-black-anodized"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW + SALE",
-    "category": "Exhaust",
-    "name": "Borla 23-24 Nissan Z 2.5in S-Type Cat Back Exhaust 4.5in Tip - Stainless Steel Tips",
-    "vendor": "Boosted 6 Autowerks",
-    "old_price": 2239.99,
-    "new_price": 1999.99,
-    "details": "11% OFF (-$240.00) • New Discovery",
-    "url": "https://boosted6auto.com/products/borla-23-24-nissan-z-2-5in-s-type-cat-back-exhaust-4-5in-tip-stainless-steel-tips"
   },
   {
     "date": "2026-12-23",
@@ -970,7 +882,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Exhaust",
+    "category": "Exhaust (3\" Cat-Back)",
     "name": "ISR Performance GT Single Exhaust - Nissan Z RZ34",
     "vendor": "Black Ops Auto Works",
     "old_price": 550.0,
@@ -992,7 +904,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🔥 ACTIVE SALE",
-    "category": "Exhaust",
+    "category": "Exhaust (3\" Cat-Back)",
     "name": "AWE Tuning 2023 Nissan Z RZ34 RWD Touring Edition Cat-Back Exhaust System w/ Diamond Black Tips",
     "vendor": "Boosted 6 Autowerks",
     "old_price": 1784.21,
@@ -1003,24 +915,13 @@
   {
     "date": "2026-12-23",
     "event_type": "🔥 ACTIVE SALE",
-    "category": "Exhaust",
+    "category": "Exhaust (3\" Cat-Back)",
     "name": "AWE Tuning 2023 Nissan Z RZ34 RWD Track Edition Cat-Back Exhaust System w/ Diamond Black Tips",
     "vendor": "Boosted 6 Autowerks",
     "old_price": 1468.42,
     "new_price": 1395.0,
     "details": "5% OFF (-$73.42)",
     "url": "https://boosted6auto.com/products/awe-2023-nissan-z-rz34-rwd-track-edition-catback-exhaust-system-w-chrome-silver-tips"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW + SALE",
-    "category": "Exhaust",
-    "name": "AWE Tuning 2023 Nissan Z RZ34 RWD Track-to-Touring Edition Conversion Kit",
-    "vendor": "Boosted 6 Autowerks",
-    "old_price": 468.42,
-    "new_price": 445.0,
-    "details": "5% OFF (-$23.42) • New Discovery",
-    "url": "https://boosted6auto.com/products/awe-2023-nissan-z-rz34-rwd-track-to-touring-edition-conversion-kit"
   },
   {
     "date": "2026-12-23",
@@ -1058,7 +959,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW ARRIVAL",
-    "category": "Exhaust",
+    "category": "Exhaust (3\" Cat-Back)",
     "name": "2023-2025 Valvetronic Designs SHUTO™ Valved Exhaust for Nissan Z (RZ34)",
     "vendor": "Royal Performance",
     "old_price": 2499.99,
@@ -1069,112 +970,13 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW ARRIVAL",
-    "category": "Exhaust",
-    "name": "2023-Present Nissan 400Z RZ34 Stainless Steel Muffler Delete Axle Back Dual Tips Exhaust",
-    "vendor": "Royal Performance",
-    "old_price": 309.98,
-    "new_price": 309.98,
-    "details": "New Discovery (2026-12-23)",
-    "url": "https://royalperformanceusa.com/products/2023-present-nissan-400z-rz34-stainless-steel-muffler-delete-axle-back-dual-tips-exhaust"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW ARRIVAL",
-    "category": "Exhaust",
-    "name": "Axleback - Nissan Z [RZ34] 2023+",
-    "vendor": "REMARK USA",
-    "old_price": 595.0,
-    "new_price": 595.0,
-    "details": "New Discovery (2026-12-23)",
-    "url": "https://www.remark-usa.com/products/axleback-nissan-z-rz34-2023"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW ARRIVAL",
-    "category": "Exhaust",
-    "name": "HKS Super Turbo Muffler RZ34 VR30DDTT",
-    "vendor": "Black Ops Auto Works",
-    "old_price": 3800.0,
-    "new_price": 3800.0,
-    "details": "New Discovery (2026-12-23)",
-    "url": "https://www.blackopsautoworks.com/products/hks-super-turbo-muffler-rz34-vr30ddtt"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW ARRIVAL",
-    "category": "Exhaust",
-    "name": "Midpipe kit - Nissan Z [RZ34] 2023+",
-    "vendor": "REMARK USA",
-    "old_price": 775.0,
-    "new_price": 775.0,
-    "details": "New Discovery (2026-12-23)",
-    "url": "https://www.remark-usa.com/products/midpipe-kit-nissan-z-rz34-2023"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW ARRIVAL",
-    "category": "Exhaust",
-    "name": "R1-Spec Y-Back Exhaust - Nissan Z [RZ34] 2023+",
-    "vendor": "REMARK USA",
-    "old_price": 995.0,
-    "new_price": 995.0,
-    "details": "New Discovery (2026-12-23)",
-    "url": "https://www.remark-usa.com/products/r1-spec-y-back-exhaust-nissan-z-rz34-2023"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW ARRIVAL",
-    "category": "Exhaust",
-    "name": "REMARK 2023+ Nissan Z Burnt Stainless Double Wall Tip Axle Back Exhaust",
-    "vendor": "Black Ops Auto Works",
-    "old_price": 613.77,
-    "new_price": 613.77,
-    "details": "New Discovery (2026-12-23)",
-    "url": "https://www.blackopsautoworks.com/products/remark-2023-nissan-z-burnt-stainless-double-wall-tip-axle-back-exhaust"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW ARRIVAL",
-    "category": "Exhaust",
-    "name": "REMARK 2023+ Nissan Z Resonated Midpipe Kit",
-    "vendor": "Black Ops Auto Works",
-    "old_price": 893.77,
-    "new_price": 893.77,
-    "details": "New Discovery (2026-12-23)",
-    "url": "https://www.blackopsautoworks.com/products/remark-2023-nissan-z-resonated-midpipe-kit"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW ARRIVAL",
-    "category": "Exhaust",
-    "name": "REMARK 2023+ Nissan Z Stainless Double Wall Tip Axle Back Exhaust",
-    "vendor": "Black Ops Auto Works",
-    "old_price": 593.77,
-    "new_price": 593.77,
-    "details": "New Discovery (2026-12-23)",
-    "url": "https://www.blackopsautoworks.com/products/remark-2023-nissan-z-stainless-double-wall-tip-axle-back-exhaust"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW ARRIVAL",
-    "category": "Exhaust",
+    "category": "Exhaust (3\" Cat-Back)",
     "name": "SOHO Motorsports Nissan Z, Q50, and Q60  3\" Dual Exit Exhaust System",
     "vendor": "SOHO Motorsports",
     "old_price": 3299.99,
     "new_price": 3299.99,
     "details": "New Discovery (2026-12-23)",
     "url": "https://sohomotorsports.com/products/soho-motorsports-nissan-z-3-true-dual-exit-exhaust-system"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW ARRIVAL",
-    "category": "Exhaust",
-    "name": "Y-Pipe Kit - Nissan Z - RZ34 (2023+)",
-    "vendor": "REMARK USA",
-    "old_price": 595.0,
-    "new_price": 595.0,
-    "details": "New Discovery (2026-12-23)",
-    "url": "https://www.remark-usa.com/products/y-pipe-kit-nissan-z-rz34-2023"
   },
   {
     "date": "2026-12-23",

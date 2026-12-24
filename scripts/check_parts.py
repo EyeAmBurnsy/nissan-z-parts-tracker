@@ -45,7 +45,7 @@ FETCH_DELAY_SEC = 0.35
 
 CATEGORIES = [
     "Carbon Fiber",
-    "Exhaust",
+    "Exhaust (3\" Cat-Back)",
     "Exterior & Aero",
     "Visual & Lighting",
     "Interior",
@@ -56,7 +56,7 @@ CATEGORIES = [
 
 CATEGORY_EMOJI = {
     "Carbon Fiber": "🖤",
-    "Exhaust": "🔊",
+    "Exhaust (3\" Cat-Back)": "🔊",
     "Exterior & Aero": "🏎️",
     "Visual & Lighting": "✨",
     "Interior": "🪑",
@@ -95,7 +95,33 @@ EXCLUDE_MERCH_RE = re.compile(
 
 EXHAUST_RE = re.compile(
     r"(exhaust|catback|cat-back|axleback|axle-back|midpipe|mid-pipe|"
-    r"y-pipe|muffler|resonator|turn down)",
+    r"y-pipe|y-back|muffler|resonator|turn down|turndown)",
+    re.IGNORECASE,
+)
+
+NON_CATBACK_EXHAUST_RE = re.compile(
+    r"\b(axleback|axle-back|axle back|midpipe|mid-pipe|mid pipe|y-pipe|y pipe|"
+    r"y-back|y back|muffler delete|turn down|turndown|dumps?\b|conversion kit|"
+    r"exhaust tip|exhaust hanger|exhaust gasket|exhaust clamp)\b",
+    re.IGNORECASE,
+)
+
+# Non-3" piping diameters (explicitly avoiding tip sizes like "5in OD tips" or "4.5in tip")
+NON_3IN_PIPING_RE = re.compile(
+    r"(?:(?<!\d)(?:2\.25|2\.5|2-1/2|3\.5|4(?:\.0)?)\s*(?:\"|\u201d|\u2033|in\.?\b|-?inch\b)(?!\s*(?:od\s*)?(?:dual\s*)?(?:slash|rolled|burnt|carbon|stainless|black|chrome|titanium|exhaust)?\s*tips?\b))"
+    r"|\b(?:60(?:\.5)?|63(?:\.5)?|65|70|80|89|102)\s*mm\b",
+    re.IGNORECASE,
+)
+
+THREE_INCH_PIPING_RE = re.compile(
+    r"(?:(?<!\d)(?<!\.)3(?:\.0)?\s*(?:\"|\u201d|\u2033|in\.?\b|-?inch\b)(?!\s*(?:l\b|liter|od\s*tip|tip|tips))|\b76(?:\.2)?\s*mm\b)",
+    re.IGNORECASE,
+)
+
+VERIFIED_3IN_CATBACK_RE = re.compile(
+    r"(awe\s+(?:tuning\s+)?.*(?:touring|track)\s+edition\s+cat-?back|"
+    r"valvetronic\s+designs\s+shuto|"
+    r"isr\s+(?:performance\s+)?(?:exhaust\s+.*)?gt\s+single)",
     re.IGNORECASE,
 )
 
@@ -125,6 +151,10 @@ USER_AGENT = (
 )
 
 
+def strip_html(html: str) -> str:
+    return re.sub(r"<[^>]+>", " ", str(html or "")).strip()
+
+
 def slugify(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", str(text or "").lower()).strip("-")
 
@@ -152,7 +182,47 @@ def days_between(date_a: str, date_b: str) -> int:
         return 999
 
 
-def is_compatible_9at(title: str, product_type: str, tags: list[str], filter_mode: str) -> bool:
+def is_valid_3in_catback(title: str, product_type: str, tags: list[str], body_html: str = "") -> bool:
+    tags_str = " ".join(str(t) for t in (tags or []))
+    header = f"{title} {product_type} {tags_str}"
+    body_text = strip_html(body_html)
+
+    # Reject axle-backs, midpipes, y-pipes, conversion kits, muffler deletes, turn downs, etc.
+    if NON_CATBACK_EXHAUST_RE.search(title) or NON_CATBACK_EXHAUST_RE.search(product_type):
+        return False
+
+    # Reject any non-3" piping explicitly stated in the title (e.g., 2.5", 4", 70mm, 3.5")
+    if NON_3IN_PIPING_RE.search(title):
+        return False
+
+    # Verified known 3" RZ34 cat-back systems whose titles omit "3 inch"
+    if VERIFIED_3IN_CATBACK_RE.search(title):
+        return True
+
+    # Reject if body explicitly specifies 2.5" / 70mm / 3.5" / 4" piping without 3"
+    if re.search(r"\b(2\.5|2-1/2|3\.5|4\.0?)\s*(?:\"|\u201d|in\.?|inch)\s*(?:mandrel[- ]bent\s*)?(?:main\s*)?(?:piping|tubing|pipe|diameter)", body_text, re.I):
+        return False
+    if re.search(r"\b(60\.5|65|70|80)\s*mm\b", body_text, re.I) and not THREE_INCH_PIPING_RE.search(title):
+        return False
+
+    # Must be a cat-back / full exhaust system AND explicitly confirm 3-inch piping in title or description
+    is_catback_or_full = bool(
+        re.search(r"(cat-?back|dual\s+(?:exit\s+)?exhaust|single\s+(?:exit\s+)?exhaust|exhaust\s+system)", header, re.I)
+    )
+    has_3in = bool(THREE_INCH_PIPING_RE.search(title)) or bool(
+        re.search(r"\b3(?:\.0)?\s*(?:\"|\u201d|in\.?|inch|-inch)\s*(?:mandrel[- ]bent\s*)?(?:t-?304\s*)?(?:stainless\s*)?(?:dual\s*)?(?:main\s*)?(?:piping|tubing|pipe|cat-?back|exhaust|diameter)", body_text, re.I)
+    )
+    return is_catback_or_full and has_3in
+
+
+def is_compatible_9at(
+    title: str,
+    product_type: str,
+    tags: list[str],
+    filter_mode: str,
+    default_category: str = "Auto-Detect",
+    body_html: str = "",
+) -> bool:
     tags_str = " ".join(str(t) for t in (tags or []))
     combined = f"{title} {product_type} {tags_str}"
 
@@ -163,6 +233,15 @@ def is_compatible_9at(title: str, product_type: str, tags: list[str], filter_mod
     if EXCLUDE_DOWNPIPES_RE.search(combined):
         return False
     if EXCLUDE_MERCH_RE.search(title):
+        return False
+
+    # For any exhaust product, ONLY allow 3-inch cat-back exhausts
+    is_exhaust = (
+        default_category in ("Exhaust", "Exhaust (3\" Cat-Back)")
+        or bool(EXHAUST_RE.search(title))
+        or bool(EXHAUST_RE.search(product_type))
+    )
+    if is_exhaust and not is_valid_3in_catback(title, product_type, tags, body_html):
         return False
 
     if filter_mode == "keyword":
@@ -183,11 +262,14 @@ def resolve_category(default_category: str, title: str, product_type: str, tags:
     if CARBON_FIBER_RE.search(title) and not EXHAUST_RE.search(title):
         return "Carbon Fiber"
 
+    if default_category in ("Exhaust", "Exhaust (3\" Cat-Back)"):
+        return "Exhaust (3\" Cat-Back)"
+
     if default_category and default_category != "Auto-Detect" and default_category in CATEGORIES:
         return default_category
 
     if EXHAUST_RE.search(text):
-        return "Exhaust"
+        return "Exhaust (3\" Cat-Back)"
     if re.search(
         r"(paddle shifter|steering wheel|floor mat|dash pad|gauge cluster|"
         r"ac switch|interior|seat bracket|seat cover|harness bar|door sill|"
@@ -434,7 +516,7 @@ def render_readme(
     lines.append("")
     lines.append(
         "> Automated daily **8:00 AM Pacific** webcheck for **2025 Nissan Z Performance (RZ34 • 9-Speed Automatic)** "
-        "aftermarket parts — categorized by type (including **Carbon Fiber**), filtered to exclude intakes, downpipes, and 6MT-only parts, with **sales, discounts, and price drops called out**."
+        "aftermarket parts — categorized by type (including **Carbon Fiber** and **3\" Cat-Back Exhausts only**), filtered to exclude intakes, downpipes, non-3\"/non-catback exhausts, and 6MT-only parts, with **sales, discounts, and price drops called out**."
     )
     lines.append("")
     lines.append(
@@ -674,7 +756,8 @@ def main() -> int:
                             tags = [t.strip() for t in tags.split(",")]
                         brand = str(prod.get("vendor") or vendor).strip()
 
-                        if not title or not is_compatible_9at(title, ptype, tags, filter_mode):
+                        body_html = str(prod.get("body_html") or "")
+                        if not title or not is_compatible_9at(title, ptype, tags, filter_mode, default_cat, body_html):
                             continue
 
                         price_info = extract_shopify_prices(prod)
