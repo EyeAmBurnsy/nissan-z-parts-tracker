@@ -66,9 +66,9 @@ CATEGORY_EMOJI = {
 }
 
 EXCLUDE_6MT_RE = re.compile(
-    r"\b(clutch|flywheel|slave cylinder|csc delete|throwout|short shifter|"
-    r"manual only|6mt only|6-speed manual|\(manual\)|manual trans|"
-    r"carbon fiber driveshaft|carbon driveshaft|shift boot|shift knob)\b",
+    r"(?:\b(?:clutch|flywheel|slave cylinder|csc delete|throwout|short shifter|"
+    r"manual only|6mt only|6-speed manual|manual trans|"
+    r"carbon fiber driveshaft|carbon driveshaft|shift boot|shift knob)\b|\(manual\))",
     re.IGNORECASE,
 )
 

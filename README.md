@@ -6,9 +6,9 @@
 
 | Total Tracked Parts | 🔥 Active Sales / Discounts | 🆕 New (Last 7d) | ⬇️ Price Drops | Best Discount | Top Savings |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **181** | **86** | **61** | **1** | **70% OFF** | **$1,001.00** |
+| **180** | **85** | **61** | **1** | **70% OFF** | **$1,001.00** |
 
-**Jump to Category:** [🖤 Carbon Fiber (51 · 🔥34)](#-carbon-fiber) · [🔊 Exhaust (3" Cat-Back) (9 · 🔥6)](#-exhaust-3-cat-back) · [🏎️ Exterior & Aero (35 · 🔥13)](#-exterior--aero) · [✨ Visual & Lighting (8 · 🔥1)](#-visual--lighting) · [🪑 Interior (7 · 🔥2)](#-interior) · [🛞 Suspension & Brakes (22 · 🔥9)](#-suspension--brakes) · [❄️ Cooling & Fueling (39 · 🔥16)](#-cooling--fueling) · [⚡ Tuning & Drivetrain (10 · 🔥5)](#-tuning--drivetrain)
+**Jump to Category:** [🖤 Carbon Fiber (50 · 🔥33)](#-carbon-fiber) · [🔊 Exhaust (3" Cat-Back) (9 · 🔥6)](#-exhaust-3-cat-back) · [🏎️ Exterior & Aero (35 · 🔥13)](#-exterior--aero) · [✨ Visual & Lighting (8 · 🔥1)](#-visual--lighting) · [🪑 Interior (7 · 🔥2)](#-interior) · [🛞 Suspension & Brakes (22 · 🔥9)](#-suspension--brakes) · [❄️ Cooling & Fueling (39 · 🔥16)](#-cooling--fueling) · [⚡ Tuning & Drivetrain (10 · 🔥5)](#-tuning--drivetrain)
 
 ## 🚨 Latest New Arrivals, Sales & Price Drops
 
@@ -24,23 +24,22 @@
 | 2026-12-23 | 🔥 ACTIVE SALE | Carbon Fiber | [B6A Carbon Fiber "OG Duckbill" Spoiler (RZ34)](https://boosted6auto.com/products/nissanzduckbill) | Boosted 6 Autowerks | **$199.00** ~~$599.00~~ | 67% OFF (-$400.00) |
 | 2026-12-23 | 🆕 NEW + SALE | Carbon Fiber | [Nissan Z Carbon Fiber AC Switch Cover - Nissan 2023+ Z RZ34](https://boosted6auto.com/products/nissan-z-carbon-fiber-ac-switch-cover-nissan-2023-z-rz34) | Boosted 6 Autowerks | **$149.00** ~~$399.00~~ | 63% OFF (-$250.00) • New Discovery |
 | 2026-12-23 | 🆕 NEW + SALE | Exterior & Aero | [B6A Nissan Z Grill Garnish](https://boosted6auto.com/products/b6a-nissan-z-grill-garnish) | Boosted 6 Autowerks | **$275.00** ~~$599.00~~ | 54% OFF (-$324.00) • New Discovery |
-| 2026-12-23 | 🆕 NEW + SALE | Carbon Fiber | [Nissan Z RZ34 Carbon Fiber Interior Trim Piece Cover Set (Manual)](https://boosted6auto.com/products/nissan-z-rz34-carbon-fiber-interior-trim-piece-cover-set-manual) | Boosted 6 Autowerks | **$775.00** ~~$1,399.00~~ | 45% OFF (-$624.00) • New Discovery |
 | 2026-12-23 | 🔥 ACTIVE SALE | Carbon Fiber | [Nissan Z RZ34 Carbon Fiber Interior Trim Piece Cover Set (Auto)](https://boosted6auto.com/products/b6a-rz34-interior-trim-piece-covers) | Boosted 6 Autowerks | **$775.00** ~~$1,399.00~~ | 45% OFF (-$624.00) |
+| 2026-12-23 | 🆕 NEW + SALE | Carbon Fiber | [B6A 2023+ Nissan Z Carbon Fiber Radiator Cover Air Guide (Dry Carbon)](https://boosted6auto.com/products/z1-2023-nissan-z-carbon-fiber-radiator-cover-air-guide-dry-carbon) | Boosted 6 Autowerks | **$449.00** ~~$799.00~~ | 44% OFF (-$350.00) • New Discovery |
 
 _[View full history in CHANGES.md →](CHANGES.md)_
 
 ## 🔥 Active Sales, Discounts & Price Drops
 
-**Jump to Deals:** [🖤 Carbon Fiber (34)](#-carbon-fiber-deals-34) · [🔊 Exhaust (3" Cat-Back) (6)](#-exhaust-3-cat-back-deals-6) · [🏎️ Exterior & Aero (13)](#-exterior--aero-deals-13) · [✨ Visual & Lighting (1)](#-visual--lighting-deals-1) · [🪑 Interior (2)](#-interior-deals-2) · [🛞 Suspension & Brakes (9)](#-suspension--brakes-deals-9) · [❄️ Cooling & Fueling (16)](#-cooling--fueling-deals-16) · [⚡ Tuning & Drivetrain (5)](#-tuning--drivetrain-deals-5)
+**Jump to Deals:** [🖤 Carbon Fiber (33)](#-carbon-fiber-deals-33) · [🔊 Exhaust (3" Cat-Back) (6)](#-exhaust-3-cat-back-deals-6) · [🏎️ Exterior & Aero (13)](#-exterior--aero-deals-13) · [✨ Visual & Lighting (1)](#-visual--lighting-deals-1) · [🪑 Interior (2)](#-interior-deals-2) · [🛞 Suspension & Brakes (9)](#-suspension--brakes-deals-9) · [❄️ Cooling & Fueling (16)](#-cooling--fueling-deals-16) · [⚡ Tuning & Drivetrain (5)](#-tuning--drivetrain-deals-5)
 
-### 🖤 Carbon Fiber Deals (34)
+### 🖤 Carbon Fiber Deals (33)
 
 | Status | Product | Vendor | Sale Price | Regular | Savings | Callout |
 | :---: | :--- | :--- | ---: | ---: | :---: | :--- |
 | 🔥 ON SALE | [B6A Carbon Fiber "OG Duckbill" Spoiler (RZ34)](https://boosted6auto.com/products/nissanzduckbill) | Boosted 6 Autowerks | **$199.00** | $599.00 | **-67%** ($400.00) | 67% OFF (-$400.00) |
 | 🔥 ON SALE | [Nissan Z Carbon Fiber AC Switch Cover - Nissan 2023+ Z RZ34](https://boosted6auto.com/products/nissan-z-carbon-fiber-ac-switch-cover-nissan-2023-z-rz34) | Boosted 6 Autowerks | **$149.00** | $399.00 | **-63%** ($250.00) | 63% OFF (-$250.00) |
 | 🔥 ON SALE | [Nissan Z RZ34 Carbon Fiber Interior Trim Piece Cover Set (Auto)](https://boosted6auto.com/products/b6a-rz34-interior-trim-piece-covers) | Boosted 6 Autowerks | **$775.00** | $1,399.00 | **-45%** ($624.00) | 45% OFF (-$624.00) |
-| 🔥 ON SALE | [Nissan Z RZ34 Carbon Fiber Interior Trim Piece Cover Set (Manual)](https://boosted6auto.com/products/nissan-z-rz34-carbon-fiber-interior-trim-piece-cover-set-manual) | Boosted 6 Autowerks | **$775.00** | $1,399.00 | **-45%** ($624.00) | 45% OFF (-$624.00) |
 | 🔥 ON SALE | [B6A 2023+ Nissan Z Carbon Fiber Radiator Cover Air Guide (Dry Carbon)](https://boosted6auto.com/products/z1-2023-nissan-z-carbon-fiber-radiator-cover-air-guide-dry-carbon) | Boosted 6 Autowerks | **$449.00** | $799.00 | **-44%** ($350.00) | 44% OFF (-$350.00) |
 | 🔥 ON SALE | [Nissan Z Carbon Fiber Gauge Cluster Cover Nissan 2023+ Z RZ34](https://boosted6auto.com/products/nissan-z-carbon-fiber-gauge-cluster-cover-nissan-2023-z-rz34) | Boosted 6 Autowerks | **$225.00** | $399.00 | **-44%** ($174.00) | 44% OFF (-$174.00) |
 | 🔥 ON SALE | [B6A 2023+ Nissan Z Carbon Fiber Front Lip](https://boosted6auto.com/products/b6a-2023-nissan-z-carbon-fiber-front-lip) | Boosted 6 Autowerks | **$649.00** | $899.00 | **-28%** ($250.00) | 28% OFF (-$250.00) |
@@ -170,7 +169,6 @@ _[View full history in CHANGES.md →](CHANGES.md)_
 | 🔥 ON SALE | [B6A Carbon Fiber "OG Duckbill" Spoiler (RZ34)](https://boosted6auto.com/products/nissanzduckbill) | Boosted 6 Autowerks | **$199.00** | ~~$599.00~~ | 67% OFF (-$400.00) | 2023-2025 RZ34 | 2026-12-23 |
 | 🔥 ON SALE | [Nissan Z Carbon Fiber AC Switch Cover - Nissan 2023+ Z RZ34](https://boosted6auto.com/products/nissan-z-carbon-fiber-ac-switch-cover-nissan-2023-z-rz34) | Boosted 6 Autowerks | **$149.00** | ~~$399.00~~ | 63% OFF (-$250.00) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
 | 🔥 ON SALE | [Nissan Z RZ34 Carbon Fiber Interior Trim Piece Cover Set (Auto)](https://boosted6auto.com/products/b6a-rz34-interior-trim-piece-covers) | Boosted 6 Autowerks | **$775.00** | ~~$1,399.00~~ | 45% OFF (-$624.00) | 2023-2025 RZ34 • 9AT Automatic Specific! | 2026-12-23 |
-| 🔥 ON SALE | [Nissan Z RZ34 Carbon Fiber Interior Trim Piece Cover Set (Manual)](https://boosted6auto.com/products/nissan-z-rz34-carbon-fiber-interior-trim-piece-cover-set-manual) | Boosted 6 Autowerks | **$775.00** | ~~$1,399.00~~ | 45% OFF (-$624.00) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
 | 🔥 ON SALE | [B6A 2023+ Nissan Z Carbon Fiber Radiator Cover Air Guide (Dry Carbon)](https://boosted6auto.com/products/z1-2023-nissan-z-carbon-fiber-radiator-cover-air-guide-dry-carbon) | Boosted 6 Autowerks | **$449.00** | ~~$799.00~~ | 44% OFF (-$350.00) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
 | 🔥 ON SALE | [Nissan Z Carbon Fiber Gauge Cluster Cover Nissan 2023+ Z RZ34](https://boosted6auto.com/products/nissan-z-carbon-fiber-gauge-cluster-cover-nissan-2023-z-rz34) | Boosted 6 Autowerks | **$225.00** | ~~$399.00~~ | 44% OFF (-$174.00) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
 | 🔥 ON SALE | [B6A 2023+ Nissan Z Carbon Fiber Front Lip](https://boosted6auto.com/products/b6a-2023-nissan-z-carbon-fiber-front-lip) | Boosted 6 Autowerks | **$649.00** | ~~$899.00~~ | 28% OFF (-$250.00) | 2023-2025 RZ34 Performance/Sport Bumper | 2026-12-23 |
@@ -391,10 +389,10 @@ _[View full history in CHANGES.md →](CHANGES.md)_
 
 | Vendor | Feed Type | Default Category | Status | Items Checked |
 | :--- | :--- | :--- | :--- | :---: |
-| Boosted 6 Autowerks | `shopify_json` | Exhaust | 📌 Baseline Seeded (Awaiting Live Run) | 43 |
-| Boosted 6 Autowerks | `shopify_json` | Auto-Detect | 📌 Baseline Seeded (Awaiting Live Run) | 43 |
-| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | 📌 Baseline Seeded (Awaiting Live Run) | 43 |
-| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | 📌 Baseline Seeded (Awaiting Live Run) | 43 |
+| Boosted 6 Autowerks | `shopify_json` | Exhaust | 📌 Baseline Seeded (Awaiting Live Run) | 42 |
+| Boosted 6 Autowerks | `shopify_json` | Auto-Detect | 📌 Baseline Seeded (Awaiting Live Run) | 42 |
+| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | 📌 Baseline Seeded (Awaiting Live Run) | 42 |
+| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | 📌 Baseline Seeded (Awaiting Live Run) | 42 |
 | Royal Performance | `shopify_json` | Auto-Detect | 📌 Baseline Seeded (Awaiting Live Run) | 35 |
 | SOHO Motorsports | `shopify_json` | Auto-Detect | 📌 Baseline Seeded (Awaiting Live Run) | 2 |
 | Kustom Interior | `shopify_json` | Interior | 📌 Baseline Seeded (Awaiting Live Run) | 4 |
