@@ -66,9 +66,9 @@ CATEGORY_EMOJI = {
 }
 
 EXCLUDE_6MT_RE = re.compile(
-    r"\b(clutch|flywheel|slave cylinder|csc delete|throwout|short shifter|"
-    r"manual only|6mt only|6-speed manual|\(manual\)|manual trans|"
-    r"carbon fiber driveshaft|carbon driveshaft|shift boot|shift knob)\b",
+    r"(?:\b(?:clutch|flywheel|slave cylinder|csc delete|throwout|short shifter|"
+    r"manual only|6mt only|6-speed manual|manual trans|"
+    r"carbon fiber driveshaft|carbon driveshaft|shift boot|shift knob)\b|\(manual\))",
     re.IGNORECASE,
 )
 
@@ -567,24 +567,51 @@ def render_readme(
         lines.append("_[View full history in CHANGES.md →](CHANGES.md)_")
         lines.append("")
 
-    # Active Sales & Discounts Callout
+    # Active Sales & Discounts Callout (Grouped by Category)
     lines.append("## 🔥 Active Sales, Discounts & Price Drops")
     lines.append("")
     if active_sales:
-        lines.append("| Category | Status | Product | Vendor | Sale Price | Regular | Savings | Callout |")
-        lines.append("| :--- | :---: | :--- | :--- | ---: | ---: | :---: | :--- |")
-        for it in active_sales:
-            amt, pct = discount_metrics(it)
-            savings_str = f"**-{pct:.0f}%** ({fmt_money(amt)})" if amt > 0 else "On Sale"
-            name_link = f"[{md_escape(it['name'])}]({it['url']})"
-            lines.append(
-                f"| {md_escape(it['category'])} | {it['status']} | {name_link} | "
-                f"{md_escape(it['vendor'])} | **{fmt_money(it['current_price'])}** | "
-                f"{fmt_money(it['regular_price'])} | {savings_str} | {md_escape(it['callout'])} |"
+        deal_nav = []
+        sales_by_cat: list[tuple[str, list[dict[str, Any]]]] = []
+        for cat in CATEGORIES:
+            cat_sales = [it for it in active_sales if it["category"] == cat]
+            if not cat_sales:
+                continue
+            cat_sales.sort(
+                key=lambda x: (
+                    0 if "DROP" in x["status"] else 1,
+                    -discount_metrics(x)[1],
+                    -discount_metrics(x)[0],
+                    x["name"].lower(),
+                )
             )
+            sales_by_cat.append((cat, cat_sales))
+            emoji = CATEGORY_EMOJI.get(cat, "")
+            heading_text = f"{emoji} {cat} Deals ({len(cat_sales)})"
+            deal_nav.append(f"[{emoji} {cat} ({len(cat_sales)})](#{anchor_slug(heading_text)})")
+
+        lines.append("**Jump to Deals:** " + " · ".join(deal_nav))
+        lines.append("")
+
+        for cat, cat_sales in sales_by_cat:
+            emoji = CATEGORY_EMOJI.get(cat, "")
+            lines.append(f"### {emoji} {cat} Deals ({len(cat_sales)})")
+            lines.append("")
+            lines.append("| Status | Product | Vendor | Sale Price | Regular | Savings | Callout |")
+            lines.append("| :---: | :--- | :--- | ---: | ---: | :---: | :--- |")
+            for it in cat_sales:
+                amt, pct = discount_metrics(it)
+                savings_str = f"**-{pct:.0f}%** ({fmt_money(amt)})" if amt > 0 else "On Sale"
+                name_link = f"[{md_escape(it['name'])}]({it['url']})"
+                lines.append(
+                    f"| {it['status']} | {name_link} | "
+                    f"{md_escape(it['vendor'])} | **{fmt_money(it['current_price'])}** | "
+                    f"{fmt_money(it['regular_price'])} | {savings_str} | {md_escape(it['callout'])} |"
+                )
+            lines.append("")
     else:
         lines.append("_No active discounts detected on the latest check._")
-    lines.append("")
+        lines.append("")
 
     # Categorized Full Catalog
     lines.append("---")
