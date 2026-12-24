@@ -77,15 +77,15 @@
     "feed_type": "shopify_json",
     "default_category": "Auto-Detect",
     "url": "https://www.blackopsautoworks.com/collections/nissan-z-parts-and-accessories/products.json?limit=250",
-    "filter_mode": "collection"
+    "filter_mode": "keyword"
   },
   {
     "enabled": true,
     "vendor": "Redline360",
-    "feed_type": "shopify_json",
+    "feed_type": "json_ld_watch",
     "default_category": "Auto-Detect",
-    "url": "https://shop.redline360.com/collections/nissan-z-parts/products.json?limit=250",
-    "filter_mode": "collection"
+    "url": "https://shop.redline360.com/collections/all/nissan-z-parts",
+    "filter_mode": "tracked_urls"
   },
   {
     "enabled": true,
