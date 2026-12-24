@@ -4,6 +4,8 @@ _Last updated: `2026-12-23 06:12 PM PST` · [← Back to Main Catalog](README.md
 
 | Date | Event | Category | Product | Vendor | Old / Regular | New / Sale | Details |
 | :--- | :---: | :--- | :--- | :--- | ---: | ---: | :--- |
+| 2026-12-23 | ⬇️ PRICE DROP | Exhaust | [MBRP 23-24 Nissan Z 3.0L Armor Pro T304 Stainless Steel 3in Cat-Back Dual Rear Exit w/ 5in OD Tips](https://boosted6auto.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | Boosted 6 Autowerks | $1,489.99 | **$1,374.99** | PRICE DROP -$115.00 (was $1,489.99) • 25% OFF |
+| 2026-12-23 | ⬇️ PRICE DROP | Exhaust | [MBRP 3-Inch Cat-Back, Street Profile, Dual Rear Exit Exhaust, S44083CF \| 2023-2027 Nissan Z](https://www.blackopsautoworks.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | Black Ops Auto Works | $1,489.99 | **$1,374.99** | PRICE DROP -$115.00 (was $1,489.99) • 25% OFF |
 | 2026-12-23 | 🔥 ACTIVE SALE | Cooling & Fueling | [B6A Nissan Z CANBUS Flex Fuel Kit + Fuel Filter (RZ34)](https://boosted6auto.com/products/nissan-z-flex-fuel-kit) | Boosted 6 Autowerks | $399.00 | **$120.00** | 70% OFF (-$279.00) |
 | 2026-12-23 | 🔥 ACTIVE SALE | Exterior & Aero | [B6A Carbon Fiber "OG Duckbill" Spoiler (RZ34)](https://boosted6auto.com/products/nissanzduckbill) | Boosted 6 Autowerks | $599.00 | **$199.00** | 67% OFF (-$400.00) |
 | 2026-12-23 | 🆕 NEW + SALE | Interior | [Nissan Z Carbon Fiber AC Switch Cover - Nissan 2023+ Z RZ34](https://boosted6auto.com/products/nissan-z-carbon-fiber-ac-switch-cover-nissan-2023-z-rz34) | Boosted 6 Autowerks | $399.00 | **$149.00** | 63% OFF (-$250.00) • New Discovery |
