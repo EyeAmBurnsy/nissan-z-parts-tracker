@@ -44,7 +44,7 @@ MAX_SHOPIFY_PAGES = 3
 FETCH_DELAY_SEC = 0.35
 
 CATEGORIES = [
-    "Intake",
+    "Carbon Fiber",
     "Exhaust",
     "Exterior & Aero",
     "Visual & Lighting",
@@ -55,7 +55,7 @@ CATEGORIES = [
 ]
 
 CATEGORY_EMOJI = {
-    "Intake": "🌬️",
+    "Carbon Fiber": "🖤",
     "Exhaust": "🔊",
     "Exterior & Aero": "🏎️",
     "Visual & Lighting": "✨",
@@ -72,10 +72,38 @@ EXCLUDE_6MT_RE = re.compile(
     re.IGNORECASE,
 )
 
+EXCLUDE_INTAKES_RE = re.compile(
+    r"\b(cold air intake|cold air|air intake|air intakes|short ram|ram air|"
+    r"air cleaner|air filter|air filters|oe filter|drop-in filter|panel filter|"
+    r"pro 5r|pro dry s|modular intake|modular intakes|performance intake|"
+    r"intake conversion|intake kit|intake system|intake tube|intake pipe|"
+    r"inlet duct|16576rzcai)\b",
+    re.IGNORECASE,
+)
+
+EXCLUDE_DOWNPIPES_RE = re.compile(
+    r"\b(downpipe|downpipes|down pipe|down pipes|upper dp|lower dp)\b",
+    re.IGNORECASE,
+)
+
 EXCLUDE_MERCH_RE = re.compile(
     r"\b(t-shirt|t shirt|hoodie|sweatshirt|hat\b|beanie|key chain|keychain|"
     r"decal|sticker|gift card|license plate frame|care package|apparel|"
     r"poster|lanyard|tumbler|mug)\b",
+    re.IGNORECASE,
+)
+
+EXHAUST_RE = re.compile(
+    r"(exhaust|catback|cat-back|axleback|axle-back|midpipe|mid-pipe|"
+    r"y-pipe|muffler|resonator|turn down)",
+    re.IGNORECASE,
+)
+
+CARBON_FIBER_RE = re.compile(
+    r"(carbon fiber|dry carbon|forged carbon|carbon creations|seibon|"
+    r"carbon\s+(hood|trunk|wing|spoiler|duckbill|lip|diffuser|skirt|fender|"
+    r"mirror|steering|paddle|trim|cover|brace|grill|grille|air guide|engine|"
+    r"radiator|inlet|panel|dash|door|shift|gauge|ac switch|pillar|roof))",
     re.IGNORECASE,
 )
 
@@ -130,6 +158,10 @@ def is_compatible_9at(title: str, product_type: str, tags: list[str], filter_mod
 
     if EXCLUDE_6MT_RE.search(combined):
         return False
+    if EXCLUDE_INTAKES_RE.search(combined):
+        return False
+    if EXCLUDE_DOWNPIPES_RE.search(combined):
+        return False
     if EXCLUDE_MERCH_RE.search(title):
         return False
 
@@ -145,17 +177,16 @@ def is_compatible_9at(title: str, product_type: str, tags: list[str], filter_mod
 
 
 def resolve_category(default_category: str, title: str, product_type: str, tags: list[str]) -> str:
-    if default_category and default_category != "Auto-Detect" and default_category in CATEGORIES:
-        return default_category
     text = f"{title} {product_type} {' '.join(str(t) for t in (tags or []))}".lower()
 
-    if re.search(r"(cold air|intake|air filter|air cleaner|ram air|inlet duct)", text):
-        return "Intake"
-    if re.search(
-        r"(exhaust|catback|cat-back|axleback|axle-back|downpipe|midpipe|mid-pipe|"
-        r"y-pipe|muffler|resonator|turn down)",
-        text,
-    ):
+    # Route carbon fiber parts into Carbon Fiber (except exhausts that only have CF tips)
+    if CARBON_FIBER_RE.search(title) and not EXHAUST_RE.search(title):
+        return "Carbon Fiber"
+
+    if default_category and default_category != "Auto-Detect" and default_category in CATEGORIES:
+        return default_category
+
+    if EXHAUST_RE.search(text):
         return "Exhaust"
     if re.search(
         r"(paddle shifter|steering wheel|floor mat|dash pad|gauge cluster|"
@@ -403,7 +434,7 @@ def render_readme(
     lines.append("")
     lines.append(
         "> Automated daily **8:00 AM Pacific** webcheck for **2025 Nissan Z Performance (RZ34 • 9-Speed Automatic)** "
-        "aftermarket parts — categorized by type, filtered to exclude 6MT-only parts, with **sales, discounts, and price drops called out**."
+        "aftermarket parts — categorized by type (including **Carbon Fiber**), filtered to exclude intakes, downpipes, and 6MT-only parts, with **sales, discounts, and price drops called out**."
     )
     lines.append("")
     lines.append(

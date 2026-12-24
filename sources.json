@@ -3,14 +3,6 @@
     "enabled": true,
     "vendor": "Boosted 6 Autowerks",
     "feed_type": "shopify_json",
-    "default_category": "Intake",
-    "url": "https://boosted6auto.com/collections/nissan-z-intakes/products.json?limit=250",
-    "filter_mode": "collection"
-  },
-  {
-    "enabled": true,
-    "vendor": "Boosted 6 Autowerks",
-    "feed_type": "shopify_json",
     "default_category": "Exhaust",
     "url": "https://boosted6auto.com/collections/nissan-z-exhaust/products.json?limit=250",
     "filter_mode": "collection"
@@ -93,14 +85,6 @@
     "feed_type": "json_ld_watch",
     "default_category": "Auto-Detect",
     "url": "https://www.z1motorsports.com/performance-parts-c-6.html?m=NEWZ",
-    "filter_mode": "tracked_urls"
-  },
-  {
-    "enabled": true,
-    "vendor": "NISMO Parts",
-    "feed_type": "json_ld_watch",
-    "default_category": "Intake",
-    "url": "https://nismoparts.nissanusa.com/parts/nismo-nismo-rz34-cold-air-intake-16576rzcai",
     "filter_mode": "tracked_urls"
   }
 ]

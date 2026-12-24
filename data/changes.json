@@ -35,7 +35,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🔥 ACTIVE SALE",
-    "category": "Exterior & Aero",
+    "category": "Carbon Fiber",
     "name": "B6A Carbon Fiber \"OG Duckbill\" Spoiler (RZ34)",
     "vendor": "Boosted 6 Autowerks",
     "old_price": 599.0,
@@ -46,7 +46,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Interior",
+    "category": "Carbon Fiber",
     "name": "Nissan Z Carbon Fiber AC Switch Cover - Nissan 2023+ Z RZ34",
     "vendor": "Boosted 6 Autowerks",
     "old_price": 399.0,
@@ -79,7 +79,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Interior",
+    "category": "Carbon Fiber",
     "name": "Nissan Z RZ34 Carbon Fiber Interior Trim Piece Cover Set (Manual)",
     "vendor": "Boosted 6 Autowerks",
     "old_price": 1399.0,
@@ -90,7 +90,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🔥 ACTIVE SALE",
-    "category": "Interior",
+    "category": "Carbon Fiber",
     "name": "Nissan Z RZ34 Carbon Fiber Interior Trim Piece Cover Set (Auto)",
     "vendor": "Boosted 6 Autowerks",
     "old_price": 1399.0,
@@ -101,7 +101,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Visual & Lighting",
+    "category": "Carbon Fiber",
     "name": "B6A 2023+ Nissan Z Carbon Fiber Radiator Cover Air Guide (Dry Carbon)",
     "vendor": "Boosted 6 Autowerks",
     "old_price": 799.0,
@@ -112,7 +112,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Interior",
+    "category": "Carbon Fiber",
     "name": "Nissan Z Carbon Fiber Gauge Cluster Cover Nissan 2023+ Z RZ34",
     "vendor": "Boosted 6 Autowerks",
     "old_price": 399.0,
@@ -133,50 +133,6 @@
   },
   {
     "date": "2026-12-23",
-    "event_type": "🆕 NEW + SALE",
-    "category": "Exhaust",
-    "name": "B6A VR30DDTT Race Full Downpipes 3.5\" FATTY NISSAN Z 23+",
-    "vendor": "Boosted 6 Autowerks",
-    "old_price": 999.0,
-    "new_price": 599.0,
-    "details": "40% OFF (-$400.00) • New Discovery",
-    "url": "https://boosted6auto.com/products/b6a-vr30ddtt-race-full-downpipes-nissanz-3-5"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW + SALE",
-    "category": "Exhaust",
-    "name": "B6A Catted Full Downpipes 3\" VR30DDTT NISSAN Z 23+",
-    "vendor": "Boosted 6 Autowerks",
-    "old_price": 1499.0,
-    "new_price": 899.0,
-    "details": "40% OFF (-$600.00) • New Discovery",
-    "url": "https://boosted6auto.com/products/b6a-catted-full-downpipes-3-vr30ddtt-q50-q60-copy"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW + SALE",
-    "category": "Exhaust",
-    "name": "B6A VR30DDTT 3\" Non-Res Lower Down Pipes Q50 Q60 2023 Z",
-    "vendor": "Boosted 6 Autowerks",
-    "old_price": 499.0,
-    "new_price": 324.0,
-    "details": "35% OFF (-$175.00) • New Discovery",
-    "url": "https://boosted6auto.com/products/b6a-vr30ddtt-3-non-resonated-lower-down-pipes-q50-q60-2023-z"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW + SALE",
-    "category": "Intake",
-    "name": "B6A Nissan Z Ram Air Intake Conversion (backorder)",
-    "vendor": "Boosted 6 Autowerks",
-    "old_price": 250.0,
-    "new_price": 175.0,
-    "details": "30% OFF (-$75.00) • New Discovery",
-    "url": "https://boosted6auto.com/products/b6a-nissan-z-ram-air-intake"
-  },
-  {
-    "date": "2026-12-23",
     "event_type": "🔥 ACTIVE SALE",
     "category": "Exhaust",
     "name": "B6A 2023+ Nissan Z (RZ34) 3\" Dual Exhaust System",
@@ -189,24 +145,13 @@
   {
     "date": "2026-12-23",
     "event_type": "🔥 ACTIVE SALE",
-    "category": "Exterior & Aero",
+    "category": "Carbon Fiber",
     "name": "B6A 2023+ Nissan Z Carbon Fiber Front Lip",
     "vendor": "Boosted 6 Autowerks",
     "old_price": 899.0,
     "new_price": 649.0,
     "details": "28% OFF (-$250.00)",
     "url": "https://boosted6auto.com/products/b6a-2023-nissan-z-carbon-fiber-front-lip"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW + SALE",
-    "category": "Exhaust",
-    "name": "B6A VR30DDTT MEGAPHONE 4\" Race Full Downpipes NISSAN Z",
-    "vendor": "Boosted 6 Autowerks",
-    "old_price": 750.0,
-    "new_price": 549.0,
-    "details": "27% OFF (-$201.00) • New Discovery",
-    "url": "https://boosted6auto.com/products/b6a-vr30ddtt-megaphone-race-full-downpipes-nissan-z-preorder"
   },
   {
     "date": "2026-12-23",
@@ -233,7 +178,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🔥 ACTIVE SALE",
-    "category": "Suspension & Brakes",
+    "category": "Carbon Fiber",
     "name": "Z1 2023+ Nissan Z Carbon Fiber Strut Tower Brace",
     "vendor": "Z1 Motorsports",
     "old_price": 1299.99,
@@ -273,17 +218,6 @@
     "new_price": 593.0,
     "details": "20% OFF (-$148.25) • New Discovery",
     "url": "https://boosted6auto.com/products/afe-2023-nissan-z-v6-3-0l-tt-takeda-stainless-steel-axle-back-exhaust-system-w-blue-flame-tip"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW + SALE",
-    "category": "Intake",
-    "name": "B6A VR30 3\" Modular Intakes (V3 Shorty) Nissan Z - backorder",
-    "vendor": "Boosted 6 Autowerks",
-    "old_price": 499.0,
-    "new_price": 399.99,
-    "details": "20% OFF (-$99.01) • New Discovery",
-    "url": "https://boosted6auto.com/products/b6a-vr30-3-modular-intakes-v3-shorty-nissan-z"
   },
   {
     "date": "2026-12-23",
@@ -464,17 +398,6 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Exhaust",
-    "name": "B6A VR30DDTT 3\" Resonated Lower Down Pipes Q50 Q60 2023+ Z",
-    "vendor": "Boosted 6 Autowerks",
-    "old_price": 499.0,
-    "new_price": 424.0,
-    "details": "15% OFF (-$75.00) • New Discovery",
-    "url": "https://boosted6auto.com/products/boosted-6-auto-resonated-downpipes-vr30ddtt"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW + SALE",
     "category": "Suspension & Brakes",
     "name": "H&R Sport Lowering Springs for 2023-2026 Nissan Z",
     "vendor": "Black Ops Auto Works",
@@ -519,18 +442,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Exhaust",
-    "name": "B6A VR30DDTT Race Full Downpipes (RESONATED) NISSAN Z 23+",
-    "vendor": "Boosted 6 Autowerks",
-    "old_price": 750.0,
-    "new_price": 649.0,
-    "details": "13% OFF (-$101.00) • New Discovery",
-    "url": "https://boosted6auto.com/products/b6a-vr30ddtt-race-full-downpipes-resonated-q50-q60-copy"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW + SALE",
-    "category": "Exterior & Aero",
+    "category": "Carbon Fiber",
     "name": "2023-2025 Nissan Z Carbon Creations Staplen Front Fenders - 2 Pieces",
     "vendor": "Royal Performance",
     "old_price": 1949.0,
@@ -552,7 +464,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🔥 ACTIVE SALE",
-    "category": "Exterior & Aero",
+    "category": "Carbon Fiber",
     "name": "Z1 2023+ Nissan Z Carbon Fiber Duckbill Spoiler - Type 2",
     "vendor": "Z1 Motorsports",
     "old_price": 499.99,
@@ -563,7 +475,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Exterior & Aero",
+    "category": "Carbon Fiber",
     "name": "2023-2025 Nissan Z Carbon Creations Noctura Rear Wing Spoiler - 1 Piece",
     "vendor": "Royal Performance",
     "old_price": 169.0,
@@ -585,7 +497,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Exterior & Aero",
+    "category": "Carbon Fiber",
     "name": "2023-2025 Nissan Z Carbon Creations OEM Look Front Fenders - 2 Pieces",
     "vendor": "Royal Performance",
     "old_price": 1349.0,
@@ -618,7 +530,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Exterior & Aero",
+    "category": "Carbon Fiber",
     "name": "2023-2025 Nissan Z Carbon Creations Odora Hood - 1 Piece",
     "vendor": "Royal Performance",
     "old_price": 1449.0,
@@ -662,7 +574,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Exterior & Aero",
+    "category": "Carbon Fiber",
     "name": "Seibon 2023 Nissan Z DA-Style Carbon Fiber Rear Spoiler",
     "vendor": "Black Ops Auto Works",
     "old_price": 850.0,
@@ -673,7 +585,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Exterior & Aero",
+    "category": "Carbon Fiber",
     "name": "Seibon 2023 Nissan Z Dry Carbon Fiber Roof",
     "vendor": "Black Ops Auto Works",
     "old_price": 2600.0,
@@ -684,7 +596,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Exterior & Aero",
+    "category": "Carbon Fiber",
     "name": "Seibon 2023 Nissan Z GT-Style Carbon Fiber Hood",
     "vendor": "Black Ops Auto Works",
     "old_price": 1700.0,
@@ -695,7 +607,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Exterior & Aero",
+    "category": "Carbon Fiber",
     "name": "Seibon 2023 Nissan Z OEM Style Dry Carbon Fiber Hood",
     "vendor": "Black Ops Auto Works",
     "old_price": 3200.0,
@@ -706,7 +618,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Exterior & Aero",
+    "category": "Carbon Fiber",
     "name": "Seibon 2023 Nissan Z OEM-Style Carbon Fiber Doors (Pair)",
     "vendor": "Black Ops Auto Works",
     "old_price": 3800.0,
@@ -717,7 +629,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Exterior & Aero",
+    "category": "Carbon Fiber",
     "name": "Seibon 2023 Nissan Z OEM-Style Carbon Fiber Hood",
     "vendor": "Black Ops Auto Works",
     "old_price": 1550.0,
@@ -728,7 +640,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Exterior & Aero",
+    "category": "Carbon Fiber",
     "name": "Seibon 2023 Nissan Z OEM-Style Carbon Fiber Rear Top Spoiler",
     "vendor": "Black Ops Auto Works",
     "old_price": 600.0,
@@ -739,7 +651,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Exterior & Aero",
+    "category": "Carbon Fiber",
     "name": "Seibon 2023 Nissan Z TS-Style Carbon Fiber Hood",
     "vendor": "Black Ops Auto Works",
     "old_price": 1700.0,
@@ -750,7 +662,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Exterior & Aero",
+    "category": "Carbon Fiber",
     "name": "Seibon 2023 Nissan Z VS-Style Carbon Fiber Hood",
     "vendor": "Black Ops Auto Works",
     "old_price": 1700.0,
@@ -761,7 +673,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Exterior & Aero",
+    "category": "Carbon Fiber",
     "name": "Seibon 2023+ Nissan Z MB-Style Carbon Fiber Rear Diffuser",
     "vendor": "Black Ops Auto Works",
     "old_price": 1450.0,
@@ -772,7 +684,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Exterior & Aero",
+    "category": "Carbon Fiber",
     "name": "Seibon 2023+ Nissan Z MB-Style Carbon Fiber Side Skirt",
     "vendor": "Black Ops Auto Works",
     "old_price": 1350.0,
@@ -783,7 +695,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Exterior & Aero",
+    "category": "Carbon Fiber",
     "name": "Seibon 2023-2024 Nissan Z Carbon Fiber Pillar Bar",
     "vendor": "Black Ops Auto Works",
     "old_price": 1500.0,
@@ -794,7 +706,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Exterior & Aero",
+    "category": "Carbon Fiber",
     "name": "Seibon OEM-Style Carbon Fiber Trunk Lid for 2023 Nissan Z",
     "vendor": "Black Ops Auto Works",
     "old_price": 1600.0,
@@ -805,7 +717,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Visual & Lighting",
+    "category": "Carbon Fiber",
     "name": "Seibon 2023+ Nissan Z Carbon Fiber Engine Cover",
     "vendor": "Black Ops Auto Works",
     "old_price": 650.0,
@@ -816,7 +728,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Visual & Lighting",
+    "category": "Carbon Fiber",
     "name": "Seibon 2023+ Nissan Z Carbon Fiber Engine Cover - Mate Finish",
     "vendor": "Black Ops Auto Works",
     "old_price": 650.0,
@@ -827,7 +739,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Suspension & Brakes",
+    "category": "Carbon Fiber",
     "name": "Seibon 2023 Nissan Z Carbon Fiber Brake Cooling Duct",
     "vendor": "Black Ops Auto Works",
     "old_price": 650.0,
@@ -838,7 +750,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Suspension & Brakes",
+    "category": "Carbon Fiber",
     "name": "Seibon 2023+ Nissan Z Carbon fiber Front Strut Brace",
     "vendor": "Black Ops Auto Works",
     "old_price": 600.0,
@@ -849,7 +761,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Suspension & Brakes",
+    "category": "Carbon Fiber",
     "name": "Seibon 2023+ Nissan Z Carbon fiber Rear Strut Brace",
     "vendor": "Black Ops Auto Works",
     "old_price": 700.0,
@@ -860,7 +772,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Cooling & Fueling",
+    "category": "Carbon Fiber",
     "name": "Seibon 2023+ Nissan Z Carbon Fiber Cooling Plate",
     "vendor": "Black Ops Auto Works",
     "old_price": 500.0,
@@ -871,24 +783,13 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW + SALE",
-    "category": "Cooling & Fueling",
+    "category": "Carbon Fiber",
     "name": "Seibon 2023+ Nissan Z Carbon Fiber Cooling Plate - Matte Finish",
     "vendor": "Black Ops Auto Works",
     "old_price": 500.0,
     "new_price": 450.0,
     "details": "10% OFF (-$50.00) • New Discovery",
     "url": "https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-carbon-fiber-cooling-plate-matte-finish"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🔥 ACTIVE SALE",
-    "category": "Intake",
-    "name": "NISMO RZ34 Cold Air Intake (16576RZCAI)",
-    "vendor": "NISMO Parts",
-    "old_price": 695.0,
-    "new_price": 625.5,
-    "details": "10% OFF (-$69.50) • Code HOLIDAY26 thru 12/31",
-    "url": "https://nismoparts.nissanusa.com/parts/nismo-nismo-rz34-cold-air-intake-16576rzcai"
   },
   {
     "date": "2026-12-23",
@@ -977,28 +878,6 @@
     "new_price": 649.95,
     "details": "9% OFF (-$65.05)",
     "url": "https://boosted6auto.com/products/mishimoto-2023-nissan-z-heat-exchanger"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW + SALE",
-    "category": "Intake",
-    "name": "Mishimoto 2023+ Nissan Z Performance Intake (Modular Rotomold)",
-    "vendor": "Black Ops Auto Works",
-    "old_price": 629.0,
-    "new_price": 571.95,
-    "details": "9% OFF (-$57.05) • New Discovery",
-    "url": "https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-performance-intake-modular-rotomold"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🔥 ACTIVE SALE",
-    "category": "Intake",
-    "name": "Mishimoto 2023+ Nissan Z Performance Intake (Modular Rotomold)",
-    "vendor": "Boosted 6 Autowerks",
-    "old_price": 629.0,
-    "new_price": 571.95,
-    "details": "9% OFF (-$57.05)",
-    "url": "https://boosted6auto.com/products/mishimoto-2023-nissan-z-performance-intake-modular-rotomold"
   },
   {
     "date": "2026-12-23",
@@ -1157,61 +1036,6 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW ARRIVAL",
-    "category": "Intake",
-    "name": "AMS Performance 2023+ Nissan Z Cold Air Intakes",
-    "vendor": "Boosted 6 Autowerks",
-    "old_price": 599.95,
-    "new_price": 599.95,
-    "details": "Added 2026-12-23",
-    "url": "https://boosted6auto.com/products/ams-performance-2023-nissan-z-cold-air-intakes"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW ARRIVAL",
-    "category": "Intake",
-    "name": "AMS Performance 2023+ Nissan Z Cold Air Intakes",
-    "vendor": "Black Ops Auto Works",
-    "old_price": 599.95,
-    "new_price": 599.95,
-    "details": "New Discovery (2026-12-23)",
-    "url": "https://www.blackopsautoworks.com/products/ams-performance-2023-nissan-z-cold-air-intakes"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW ARRIVAL",
-    "category": "Intake",
-    "name": "K&N 2023 Nissan Z 3.0L V6 Replacement Air Filter (Includes 2 Filters)",
-    "vendor": "Black Ops Auto Works",
-    "old_price": 125.99,
-    "new_price": 125.99,
-    "details": "New Discovery (2026-12-23)",
-    "url": "https://www.blackopsautoworks.com/products/k-n-2023-nissan-z-3-0l-v6-replacement-air-filter-includes-2-filters"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW ARRIVAL",
-    "category": "Intake",
-    "name": "K&N 2023+ Nissan Z 3.0L V6 69 Series Typhoon Cold Air Intakes",
-    "vendor": "Boosted 6 Autowerks",
-    "old_price": 524.99,
-    "new_price": 524.99,
-    "details": "New Discovery (2026-12-23)",
-    "url": "https://boosted6auto.com/products/k-n-2023-nissan-z-3-0l-v6-69-series-typhoon-cold-air-intakes"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW ARRIVAL",
-    "category": "Intake",
-    "name": "K&N 2023+ Nissan Z 3.0L V6 69 Series Typhoon Cold Air Intakes",
-    "vendor": "Black Ops Auto Works",
-    "old_price": 524.99,
-    "new_price": 524.99,
-    "details": "New Discovery (2026-12-23)",
-    "url": "https://www.blackopsautoworks.com/products/k-n-2023-nissan-z-3-0l-v6-69-series-typhoon-cold-air-intakes"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW ARRIVAL",
     "category": "Exhaust",
     "name": "2023-2025 Valvetronic Designs SHUTO™ Valved Exhaust for Nissan Z (RZ34)",
     "vendor": "Royal Performance",
@@ -1230,28 +1054,6 @@
     "new_price": 309.98,
     "details": "New Discovery (2026-12-23)",
     "url": "https://royalperformanceusa.com/products/2023-present-nissan-400z-rz34-stainless-steel-muffler-delete-axle-back-dual-tips-exhaust"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW ARRIVAL",
-    "category": "Exhaust",
-    "name": "AMS PERFORMANCE VR30DDTT RACE LOWER DOWNPIPES",
-    "vendor": "Boosted 6 Autowerks",
-    "old_price": 549.95,
-    "new_price": 549.95,
-    "details": "New Discovery (2026-12-23)",
-    "url": "https://boosted6auto.com/products/ams-performance-vr30ddtt-race-lower-downpipes"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🆕 NEW ARRIVAL",
-    "category": "Exhaust",
-    "name": "AMS PERFORMANCE VR30DDTT STREET FULL DOWNPIPES",
-    "vendor": "Boosted 6 Autowerks",
-    "old_price": 1999.95,
-    "new_price": 1999.95,
-    "details": "New Discovery (2026-12-23)",
-    "url": "https://boosted6auto.com/products/ams-performance-vr30ddtt-street-full-downpipes"
   },
   {
     "date": "2026-12-23",
@@ -1641,7 +1443,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW ARRIVAL",
-    "category": "Visual & Lighting",
+    "category": "Carbon Fiber",
     "name": "HKS 2023 Nissan Z Dry Carbon Fuse Box Cover",
     "vendor": "Black Ops Auto Works",
     "old_price": 220.0,
@@ -1652,7 +1454,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW ARRIVAL",
-    "category": "Visual & Lighting",
+    "category": "Carbon Fiber",
     "name": "HKS 2023 Nissan Z Dry Carbon Radiator Cover",
     "vendor": "Black Ops Auto Works",
     "old_price": 550.0,
@@ -1663,7 +1465,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW ARRIVAL",
-    "category": "Visual & Lighting",
+    "category": "Carbon Fiber",
     "name": "HKS Dry Carbon Engine Cover for Nissan Z RZ34 | 70026-AN001",
     "vendor": "Black Ops Auto Works",
     "old_price": 1320.0,
@@ -1674,7 +1476,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW ARRIVAL",
-    "category": "Interior",
+    "category": "Carbon Fiber",
     "name": "2023+ Nissan Z Magnetic Carbon Fiber Paddle Shifters",
     "vendor": "Kustom Interior",
     "old_price": 159.99,
@@ -1729,7 +1531,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW ARRIVAL",
-    "category": "Interior",
+    "category": "Carbon Fiber",
     "name": "B6A Nissan Z (RZ34) Carbon Fiber Alcantara Steering Wheel",
     "vendor": "Boosted 6 Autowerks",
     "old_price": 649.0,
@@ -1740,7 +1542,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW ARRIVAL",
-    "category": "Interior",
+    "category": "Carbon Fiber",
     "name": "B6A Nissan Z (RZ34) Carbon Fiber Leather Steering Wheel",
     "vendor": "Boosted 6 Autowerks",
     "old_price": 599.0,
@@ -1762,7 +1564,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🆕 NEW ARRIVAL",
-    "category": "Interior",
+    "category": "Carbon Fiber",
     "name": "Nissan Z Carbon Fiber Steering Wheel",
     "vendor": "Kustom Interior",
     "old_price": 599.99,
@@ -2004,18 +1806,7 @@
   {
     "date": "2026-12-23",
     "event_type": "🔥 ACTIVE SALE",
-    "category": "Intake",
-    "name": "Z1 2023+ Nissan Z Carbon Fiber Cold Air Intake System",
-    "vendor": "Z1 Motorsports",
-    "old_price": 669.99,
-    "new_price": 669.99,
-    "details": "Marked SALE on Z1 (Non-CARB)",
-    "url": "https://www.z1motorsports.com/z1-products/z1-motorsports/z1-2023-nissan-carbon-fiber-cold-air-intake-system-p-43133.html"
-  },
-  {
-    "date": "2026-12-23",
-    "event_type": "🔥 ACTIVE SALE",
-    "category": "Exterior & Aero",
+    "category": "Carbon Fiber",
     "name": "Z1 2023+ Nissan Z Carbon Fiber Rear Diffuser",
     "vendor": "Z1 Motorsports",
     "old_price": 809.99,
