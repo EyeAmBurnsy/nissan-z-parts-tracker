@@ -80,14 +80,14 @@ EXCLUDE_MERCH_RE = re.compile(
 )
 
 MENTIONS_RZ34_RE = re.compile(
-    r"(202[3-7]\+?\s*nissan\s*z|\brz34\b|\b400z\b|nissan\s*z\s*\(?202[3-7]|"
-    r"nissan\s*z\s*magnetic|nissan\s*z\s*carbon|nissan\s*z\s*steering|"
-    r"nissan\s*z\s*floor|nissan\s*z\s*seat)",
+    r"(202[2-7]\+?\s*(?:-|\s*to\s*)?\s*(?:202[3-7]\s*)?nissan\s*(?:400)?z|\brz34\b|\b400z\b|\bvr30ddtt\b|"
+    r"nissan\s*z\s*\(?202[2-7]|23\+\s*nissan\s*z|nissan\s*z\s*magnetic|nissan\s*z\s*carbon|"
+    r"nissan\s*z\s*steering|nissan\s*z\s*floor|nissan\s*z\s*seat|fairlady\s*z\s*rz34)",
     re.IGNORECASE,
 )
 
 OLD_NISSAN_ONLY_RE = re.compile(
-    r"\b(370z|350z|300zx|gt-r|r35|frontier|altima|sentra|maxima|titan|rogue|pathfinder)\b",
+    r"\b(370z|350z|300zx|gt-r|r35|frontier|altima|sentra|maxima|titan|rogue|pathfinder|qx50|qx55|qx60|qx80|q70|g37|g35|fx35|fx45)\b",
     re.IGNORECASE,
 )
 
@@ -134,9 +134,9 @@ def is_compatible_9at(title: str, product_type: str, tags: list[str], filter_mod
         return False
 
     if filter_mode == "keyword":
-        mentions_new_z = bool(MENTIONS_RZ34_RE.search(combined))
+        mentions_new_z = bool(MENTIONS_RZ34_RE.search(title))
         old_only = bool(OLD_NISSAN_ONLY_RE.search(title)) and not bool(
-            re.search(r"\b(rz34|400z|202[3-7])\b", title, re.IGNORECASE)
+            re.search(r"(\brz34\b|\b400z\b|\bvr30ddtt\b|202[3-7]\+?\s*nissan\s*z|23\+\s*nissan\s*z)", title, re.IGNORECASE)
         )
         if not mentions_new_z or old_only:
             return False
