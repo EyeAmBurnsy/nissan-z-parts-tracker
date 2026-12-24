@@ -1156,6 +1156,14 @@
       {
         "date": "2026-12-23",
         "price": 1374.99
+      },
+      {
+        "date": "2026-12-23",
+        "price": 1489.99
+      },
+      {
+        "date": "2026-12-23",
+        "price": 1374.99
       }
     ]
   },
@@ -1307,6 +1315,14 @@
     "url": "https://boosted6auto.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-cf-tip",
     "source_key": "boosted-6-autowerks::mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-cf-tip",
     "price_history": [
+      {
+        "date": "2026-12-23",
+        "price": 1374.99
+      },
+      {
+        "date": "2026-12-23",
+        "price": 1489.99
+      },
       {
         "date": "2026-12-23",
         "price": 1374.99

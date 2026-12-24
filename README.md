@@ -16,6 +16,8 @@
 | :--- | :---: | :--- | :--- | :--- | ---: | :--- |
 | 2026-12-23 | ⬇️ PRICE DROP | Exhaust | [MBRP 23-24 Nissan Z 3.0L Armor Pro T304 Stainless Steel 3in Cat-Back Dual Rear Exit w/ 5in OD Tips](https://boosted6auto.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | Boosted 6 Autowerks | **$1,374.99** ~~$1,489.99~~ | PRICE DROP -$115.00 (was $1,489.99) • 25% OFF |
 | 2026-12-23 | ⬇️ PRICE DROP | Exhaust | [MBRP 3-Inch Cat-Back, Street Profile, Dual Rear Exit Exhaust, S44083CF \| 2023-2027 Nissan Z](https://www.blackopsautoworks.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | Black Ops Auto Works | **$1,374.99** ~~$1,489.99~~ | PRICE DROP -$115.00 (was $1,489.99) • 25% OFF |
+| 2026-12-23 | ⬇️ PRICE DROP | Exhaust | [MBRP 23-24 Nissan Z 3.0L Armor Pro T304 Stainless Steel 3in Cat-Back Dual Rear Exit w/ 5in OD Tips](https://boosted6auto.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | Boosted 6 Autowerks | **$1,374.99** ~~$1,489.99~~ | PRICE DROP -$115.00 (was $1,489.99) • 25% OFF |
+| 2026-12-23 | ⬇️ PRICE DROP | Exhaust | [MBRP 3-Inch Cat-Back, Street Profile, Dual Rear Exit Exhaust, S44083CF \| 2023-2027 Nissan Z](https://www.blackopsautoworks.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | Black Ops Auto Works | **$1,374.99** ~~$1,489.99~~ | PRICE DROP -$115.00 (was $1,489.99) • 25% OFF |
 | 2026-12-23 | 🔥 ACTIVE SALE | Cooling & Fueling | [B6A Nissan Z CANBUS Flex Fuel Kit + Fuel Filter (RZ34)](https://boosted6auto.com/products/nissan-z-flex-fuel-kit) | Boosted 6 Autowerks | **$120.00** ~~$399.00~~ | 70% OFF (-$279.00) |
 | 2026-12-23 | 🔥 ACTIVE SALE | Carbon Fiber | [B6A Carbon Fiber "OG Duckbill" Spoiler (RZ34)](https://boosted6auto.com/products/nissanzduckbill) | Boosted 6 Autowerks | **$199.00** ~~$599.00~~ | 67% OFF (-$400.00) |
 | 2026-12-23 | 🆕 NEW + SALE | Carbon Fiber | [Nissan Z Carbon Fiber AC Switch Cover - Nissan 2023+ Z RZ34](https://boosted6auto.com/products/nissan-z-carbon-fiber-ac-switch-cover-nissan-2023-z-rz34) | Boosted 6 Autowerks | **$149.00** ~~$399.00~~ | 63% OFF (-$250.00) • New Discovery |
@@ -24,8 +26,6 @@
 | 2026-12-23 | 🆕 NEW + SALE | Carbon Fiber | [Nissan Z RZ34 Carbon Fiber Interior Trim Piece Cover Set (Manual)](https://boosted6auto.com/products/nissan-z-rz34-carbon-fiber-interior-trim-piece-cover-set-manual) | Boosted 6 Autowerks | **$775.00** ~~$1,399.00~~ | 45% OFF (-$624.00) • New Discovery |
 | 2026-12-23 | 🔥 ACTIVE SALE | Carbon Fiber | [Nissan Z RZ34 Carbon Fiber Interior Trim Piece Cover Set (Auto)](https://boosted6auto.com/products/b6a-rz34-interior-trim-piece-covers) | Boosted 6 Autowerks | **$775.00** ~~$1,399.00~~ | 45% OFF (-$624.00) |
 | 2026-12-23 | 🆕 NEW + SALE | Carbon Fiber | [B6A 2023+ Nissan Z Carbon Fiber Radiator Cover Air Guide (Dry Carbon)](https://boosted6auto.com/products/z1-2023-nissan-z-carbon-fiber-radiator-cover-air-guide-dry-carbon) | Boosted 6 Autowerks | **$449.00** ~~$799.00~~ | 44% OFF (-$350.00) • New Discovery |
-| 2026-12-23 | 🆕 NEW + SALE | Carbon Fiber | [Nissan Z Carbon Fiber Gauge Cluster Cover Nissan 2023+ Z RZ34](https://boosted6auto.com/products/nissan-z-carbon-fiber-gauge-cluster-cover-nissan-2023-z-rz34) | Boosted 6 Autowerks | **$225.00** ~~$399.00~~ | 44% OFF (-$174.00) • New Discovery |
-| 2026-12-23 | 🔥 ACTIVE SALE | Exhaust | [B6A Nissan Z Axleback Helmholtz Exhaust (RZ34)](https://boosted6auto.com/products/b6a-nissan-z-helmholtz-axleback-exhaust-rz34) | Boosted 6 Autowerks | **$524.99** ~~$899.00~~ | 42% OFF (-$374.01) |
 
 _[View full history in CHANGES.md →](CHANGES.md)_
 
@@ -385,16 +385,16 @@ _[View full history in CHANGES.md →](CHANGES.md)_
 
 | Vendor | Feed Type | Default Category | Status | Items Checked |
 | :--- | :--- | :--- | :--- | :---: |
-| Boosted 6 Autowerks | `shopify_json` | Exhaust | 📌 Baseline Seeded (Awaiting Live Run) | 51 |
-| Boosted 6 Autowerks | `shopify_json` | Auto-Detect | 📌 Baseline Seeded (Awaiting Live Run) | 51 |
-| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | 📌 Baseline Seeded (Awaiting Live Run) | 51 |
-| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | 📌 Baseline Seeded (Awaiting Live Run) | 51 |
-| Royal Performance | `shopify_json` | Auto-Detect | 📌 Baseline Seeded (Awaiting Live Run) | 36 |
-| SOHO Motorsports | `shopify_json` | Auto-Detect | 📌 Baseline Seeded (Awaiting Live Run) | 2 |
-| REMARK USA | `shopify_json` | Exhaust | 📌 Baseline Seeded (Awaiting Live Run) | 4 |
-| Kustom Interior | `shopify_json` | Interior | 📌 Baseline Seeded (Awaiting Live Run) | 4 |
-| Black Ops Auto Works | `shopify_json` | Auto-Detect | 📌 Baseline Seeded (Awaiting Live Run) | 72 |
-| Redline360 | `json_ld_watch` | Auto-Detect | 📌 Baseline Seeded (Awaiting Live Run) | 19 |
-| Z1 Motorsports | `json_ld_watch` | Auto-Detect | 📌 Baseline Seeded (Awaiting Live Run) | 13 |
+| Boosted 6 Autowerks | `shopify_json` | Exhaust | ✅ OK (2026-12-23) | 15 |
+| Boosted 6 Autowerks | `shopify_json` | Auto-Detect | ✅ OK (2026-12-23) | 11 |
+| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-23) | 5 |
+| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-23) | 23 |
+| Royal Performance | `shopify_json` | Auto-Detect | ✅ OK (2026-12-23) | 36 |
+| SOHO Motorsports | `shopify_json` | Auto-Detect | ✅ OK (2026-12-23) | 2 |
+| REMARK USA | `shopify_json` | Exhaust | ✅ OK (2026-12-23) | 4 |
+| Kustom Interior | `shopify_json` | Interior | ✅ OK (2026-12-23) | 4 |
+| Black Ops Auto Works | `shopify_json` | Auto-Detect | ✅ OK (2026-12-23) | 74 |
+| Redline360 | `json_ld_watch` | Auto-Detect | ✅ OK (1/1 live) | 1 |
+| Z1 Motorsports | `json_ld_watch` | Auto-Detect | 📌 Kept saved prices | 5 |
 
 </details>
