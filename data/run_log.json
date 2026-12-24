@@ -9,5 +9,16 @@
     "active_sales": 48,
     "price_drops": 0,
     "errors": []
+  },
+  {
+    "timestamp_pt": "2026-12-23 06:10 PM PST",
+    "date_pt": "2026-12-23",
+    "trigger": "manual",
+    "products_total": 365,
+    "products_scanned": 313,
+    "new_products": 285,
+    "active_sales": 199,
+    "price_drops": 1,
+    "errors": []
   }
 ]
