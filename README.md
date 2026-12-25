@@ -2,11 +2,11 @@
 
 > Automated daily **8:00 AM Pacific** webcheck for **2025 Nissan Z Performance (RZ34 • 9-Speed Automatic)** aftermarket parts — categorized by type (including **Carbon Fiber** and **3" Cat-Back Exhausts only**), filtered to exclude intakes, downpipes, non-3"/non-catback exhausts, and 6MT-only parts, with **sales, discounts, and price drops called out**.
 
-**Last Updated:** `2026-12-24 12:32 PM PST` · [📜 Full Change Log](CHANGES.md) · [📊 Download CSV](data/catalog.csv) · [⚙️ Tracked Vendors](sources.json)
+**Last Updated:** `2026-12-25 12:28 PM PST` · [📜 Full Change Log](CHANGES.md) · [📊 Download CSV](data/catalog.csv) · [⚙️ Tracked Vendors](sources.json)
 
 | Total Tracked Parts | 🔥 Active Sales / Discounts | 🆕 New (Last 7d) | ⬇️ Price Drops | Best Discount | Top Savings |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **180** | **85** | **61** | **2** | **70% OFF** | **$1,001.00** |
+| **180** | **85** | **61** | **1** | **70% OFF** | **$1,001.00** |
 
 **Jump to Category:** [🖤 Carbon Fiber (50 · 🔥33)](#-carbon-fiber) · [🔊 Exhaust (3" Cat-Back) (9 · 🔥6)](#-exhaust-3-cat-back) · [🏎️ Exterior & Aero (35 · 🔥13)](#-exterior--aero) · [✨ Visual & Lighting (8 · 🔥1)](#-visual--lighting) · [🪑 Interior (7 · 🔥2)](#-interior) · [🛞 Suspension & Brakes (22 · 🔥9)](#-suspension--brakes) · [❄️ Cooling & Fueling (39 · 🔥16)](#-cooling--fueling) · [⚡ Tuning & Drivetrain (10 · 🔥5)](#-tuning--drivetrain)
 
@@ -14,6 +14,8 @@
 
 | Date | Event | Category | Product | Vendor | Price | Details |
 | :--- | :---: | :--- | :--- | :--- | ---: | :--- |
+| 2026-12-25 | ⬇️ PRICE DROP | Exhaust (3" Cat-Back) | [MBRP 23-24 Nissan Z 3.0L Armor Pro T304 Stainless Steel 3in Cat-Back Dual Rear Exit w/ 5in OD Tips](https://boosted6auto.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | Boosted 6 Autowerks | **$1,374.99** ~~$1,489.99~~ | PRICE DROP -$115.00 (was $1,489.99) • 25% OFF |
+| 2026-12-25 | ⬇️ PRICE DROP | Exhaust (3" Cat-Back) | [MBRP 3-Inch Cat-Back, Street Profile, Dual Rear Exit Exhaust, S44083CF \| 2023-2027 Nissan Z](https://www.blackopsautoworks.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | Black Ops Auto Works | **$1,374.99** ~~$1,489.99~~ | PRICE DROP -$115.00 (was $1,489.99) • 25% OFF |
 | 2026-12-24 | ⬇️ PRICE DROP | Exhaust (3" Cat-Back) | [MBRP 23-24 Nissan Z 3.0L Armor Pro T304 Stainless Steel 3in Cat-Back Dual Rear Exit w/ 5in OD Tips](https://boosted6auto.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | Boosted 6 Autowerks | **$1,374.99** ~~$1,489.99~~ | PRICE DROP -$115.00 (was $1,489.99) • 25% OFF |
 | 2026-12-24 | ⬇️ PRICE DROP | Cooling & Fueling | [Mishimoto 2023+ Nissan Z Heat Exchanger](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-heat-exchanger) | Black Ops Auto Works | **$649.95** ~~$699.95~~ | PRICE DROP -$50.00 (was $699.95) • 9% OFF |
 | 2026-12-24 | ⬇️ PRICE DROP | Exhaust (3" Cat-Back) | [MBRP 3-Inch Cat-Back, Street Profile, Dual Rear Exit Exhaust, S44083CF \| 2023-2027 Nissan Z](https://www.blackopsautoworks.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | Black Ops Auto Works | **$1,374.99** ~~$1,489.99~~ | PRICE DROP -$115.00 (was $1,489.99) • 25% OFF |
@@ -24,8 +26,6 @@
 | 2026-12-23 | ⬇️ PRICE DROP | Exhaust (3" Cat-Back) | [MBRP 23-24 Nissan Z 3.0L Armor Pro T304 Stainless Steel 3in Cat-Back Dual Rear Exit w/ 5in OD Tips](https://boosted6auto.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | Boosted 6 Autowerks | **$1,374.99** ~~$1,489.99~~ | PRICE DROP -$115.00 (was $1,489.99) • 25% OFF |
 | 2026-12-23 | ⬇️ PRICE DROP | Exhaust (3" Cat-Back) | [MBRP 3-Inch Cat-Back, Street Profile, Dual Rear Exit Exhaust, S44083CF \| 2023-2027 Nissan Z](https://www.blackopsautoworks.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | Black Ops Auto Works | **$1,374.99** ~~$1,489.99~~ | PRICE DROP -$115.00 (was $1,489.99) • 25% OFF |
 | 2026-12-23 | 🔥 ACTIVE SALE | Cooling & Fueling | [B6A Nissan Z CANBUS Flex Fuel Kit + Fuel Filter (RZ34)](https://boosted6auto.com/products/nissan-z-flex-fuel-kit) | Boosted 6 Autowerks | **$120.00** ~~$399.00~~ | 70% OFF (-$279.00) |
-| 2026-12-23 | 🔥 ACTIVE SALE | Carbon Fiber | [B6A Carbon Fiber "OG Duckbill" Spoiler (RZ34)](https://boosted6auto.com/products/nissanzduckbill) | Boosted 6 Autowerks | **$199.00** ~~$599.00~~ | 67% OFF (-$400.00) |
-| 2026-12-23 | 🆕 NEW + SALE | Carbon Fiber | [Nissan Z Carbon Fiber AC Switch Cover - Nissan 2023+ Z RZ34](https://boosted6auto.com/products/nissan-z-carbon-fiber-ac-switch-cover-nissan-2023-z-rz34) | Boosted 6 Autowerks | **$149.00** ~~$399.00~~ | 63% OFF (-$250.00) • New Discovery |
 
 _[View full history in CHANGES.md →](CHANGES.md)_
 
@@ -131,7 +131,6 @@ _[View full history in CHANGES.md →](CHANGES.md)_
 
 | Status | Product | Vendor | Sale Price | Regular | Savings | Callout |
 | :---: | :--- | :--- | ---: | ---: | :---: | :--- |
-| ⬇️ PRICE DROP | [Mishimoto 2023+ Nissan Z Heat Exchanger](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-heat-exchanger) | Black Ops Auto Works | **$649.95** | $715.00 | **-9%** ($65.05) | PRICE DROP -$50.00 (was $699.95) • 9% OFF |
 | 🔥 ON SALE | [B6A Nissan Z CANBUS Flex Fuel Kit + Fuel Filter (RZ34)](https://boosted6auto.com/products/nissan-z-flex-fuel-kit) | Boosted 6 Autowerks | **$120.00** | $399.00 | **-70%** ($279.00) | 70% OFF (-$279.00) |
 | 🔥 ON SALE | [B6A Nissan Z Port Injection Kit (Plug and Play) backorder](https://boosted6auto.com/products/nissan-z-port-injection-kit-plug-and-play) | Boosted 6 Autowerks | **$4,499.00** | $5,500.00 | **-18%** ($1,001.00) | 18% OFF (-$1,001.00) |
 | 🔥 ON SALE | [XDI Infiniti Q50/Q60/ Nissan Z (VR30DDTT) Injectors.](https://boosted6auto.com/products/xdi-infiniti-q50-q60-vr30-injectors) | Boosted 6 Autowerks | **$1,395.00** | $1,699.00 | **-18%** ($304.00) | 18% OFF (-$304.00) |
@@ -141,6 +140,7 @@ _[View full history in CHANGES.md →](CHANGES.md)_
 | 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Performance Aluminum Radiator](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-performance-aluminum-radiator) | Black Ops Auto Works | **$685.95** | $755.00 | **-9%** ($69.05) | 9% OFF (-$69.05) |
 | 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Baffled Oil Catch Can - PCV Side](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-baffled-oil-catch-can-pcv-side) | Black Ops Auto Works | **$229.95** | $253.00 | **-9%** ($23.05) | 9% OFF (-$23.05) |
 | 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Air-to-Water Intercooler Kit](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-air-to-water-intercooler-kit) | Black Ops Auto Works | **$1,807.95** | $1,989.00 | **-9%** ($181.05) | 9% OFF (-$181.05) |
+| 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Heat Exchanger](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-heat-exchanger) | Black Ops Auto Works | **$649.95** | $715.00 | **-9%** ($65.05) | 9% OFF (-$65.05) |
 | 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Heat Exchanger](https://boosted6auto.com/products/mishimoto-2023-nissan-z-heat-exchanger) | Boosted 6 Autowerks | **$649.95** | $715.00 | **-9%** ($65.05) | 9% OFF (-$65.05) |
 | 🔥 ON SALE | [B6A VR30DDTT Stage 1 High Pressure Fuel Pump](https://boosted6auto.com/products/b6a-vr30ddtt-high-pressure-fuel-pump) | Boosted 6 Autowerks | **$1,199.00** | $1,299.00 | **-8%** ($100.00) | 8% OFF (-$100.00) |
 | 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Air-to-Water Intercooler Kit](https://boosted6auto.com/products/mishimoto-2016-infiniti-q50-60-2023-nissan-z-3-0t-performance-air-to-water-intercooler-kit) | Boosted 6 Autowerks | **$1,807.95** | $1,937.44 | **-7%** ($129.49) | 7% OFF (-$129.49) |
@@ -327,7 +327,6 @@ _[View full history in CHANGES.md →](CHANGES.md)_
 
 | Status | Product | Brand / Vendor | Price | Regular | Discount / Callout | 9AT Fitment Notes | First Seen |
 | :---: | :--- | :--- | ---: | ---: | :--- | :--- | :---: |
-| ⬇️ PRICE DROP | [Mishimoto 2023+ Nissan Z Heat Exchanger](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-heat-exchanger) | Mishimoto (Black Ops Auto Works) | **$649.95** | ~~$715.00~~ | PRICE DROP -$50.00 (was $699.95) • 9% OFF | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
 | 🔥 ON SALE | [B6A Nissan Z CANBUS Flex Fuel Kit + Fuel Filter (RZ34)](https://boosted6auto.com/products/nissan-z-flex-fuel-kit) | Boosted 6 Autowerks | **$120.00** | ~~$399.00~~ | 70% OFF (-$279.00) | 2023-2025 RZ34 VR30DDTT | 2026-12-23 |
 | 🔥 ON SALE | [B6A Nissan Z Port Injection Kit (Plug and Play) backorder](https://boosted6auto.com/products/nissan-z-port-injection-kit-plug-and-play) | Boosted 6 Autowerks | **$4,499.00** | ~~$5,500.00~~ | 18% OFF (-$1,001.00) | 2023-2025 RZ34 (9AT & 6MT) • Backorder | 2026-12-23 |
 | 🔥 ON SALE | [XDI Infiniti Q50/Q60/ Nissan Z (VR30DDTT) Injectors.](https://boosted6auto.com/products/xdi-infiniti-q50-q60-vr30-injectors) | XDI Fuel Systems (Boosted 6 Autowerks) | **$1,395.00** | ~~$1,699.00~~ | 18% OFF (-$304.00) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
@@ -337,6 +336,7 @@ _[View full history in CHANGES.md →](CHANGES.md)_
 | 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Performance Aluminum Radiator](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-performance-aluminum-radiator) | Mishimoto (Black Ops Auto Works) | **$685.95** | ~~$755.00~~ | 9% OFF (-$69.05) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
 | 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Baffled Oil Catch Can - PCV Side](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-baffled-oil-catch-can-pcv-side) | Mishimoto (Black Ops Auto Works) | **$229.95** | ~~$253.00~~ | 9% OFF (-$23.05) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
 | 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Air-to-Water Intercooler Kit](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-air-to-water-intercooler-kit) | Mishimoto (Black Ops Auto Works) | **$1,807.95** | ~~$1,989.00~~ | 9% OFF (-$181.05) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
+| 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Heat Exchanger](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-heat-exchanger) | Mishimoto (Black Ops Auto Works) | **$649.95** | ~~$715.00~~ | 9% OFF (-$65.05) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
 | 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Heat Exchanger](https://boosted6auto.com/products/mishimoto-2023-nissan-z-heat-exchanger) | Mishimoto (Boosted 6 Autowerks) | **$649.95** | ~~$715.00~~ | 9% OFF (-$65.05) | 2023-2025 RZ34 VR30DDTT | 2026-12-23 |
 | 🔥 ON SALE | [B6A VR30DDTT Stage 1 High Pressure Fuel Pump](https://boosted6auto.com/products/b6a-vr30ddtt-high-pressure-fuel-pump) | Boosted 6 Autowerks | **$1,199.00** | ~~$1,299.00~~ | 8% OFF (-$100.00) | 2023-2025 RZ34 VR30DDTT | 2026-12-23 |
 | 🔥 ON SALE | [Mishimoto 2023+ Nissan Z Air-to-Water Intercooler Kit](https://boosted6auto.com/products/mishimoto-2016-infiniti-q50-60-2023-nissan-z-3-0t-performance-air-to-water-intercooler-kit) | Mishimoto (Boosted 6 Autowerks) | **$1,807.95** | ~~$1,937.44~~ | 7% OFF (-$129.49) | 2023-2025 RZ34 VR30DDTT | 2026-12-23 |
@@ -389,14 +389,14 @@ _[View full history in CHANGES.md →](CHANGES.md)_
 
 | Vendor | Feed Type | Default Category | Status | Items Checked |
 | :--- | :--- | :--- | :--- | :---: |
-| Boosted 6 Autowerks | `shopify_json` | Exhaust | ✅ OK (2026-12-24) | 7 |
-| Boosted 6 Autowerks | `shopify_json` | Auto-Detect | ✅ OK (2026-12-24) | 10 |
-| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-24) | 5 |
-| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-24) | 23 |
-| Royal Performance | `shopify_json` | Auto-Detect | ✅ OK (2026-12-24) | 35 |
-| SOHO Motorsports | `shopify_json` | Auto-Detect | ✅ OK (2026-12-24) | 2 |
-| Kustom Interior | `shopify_json` | Interior | ✅ OK (2026-12-24) | 4 |
-| Black Ops Auto Works | `shopify_json` | Auto-Detect | ✅ OK (2026-12-24) | 67 |
+| Boosted 6 Autowerks | `shopify_json` | Exhaust | ✅ OK (2026-12-25) | 7 |
+| Boosted 6 Autowerks | `shopify_json` | Auto-Detect | ✅ OK (2026-12-25) | 10 |
+| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-25) | 5 |
+| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-25) | 23 |
+| Royal Performance | `shopify_json` | Auto-Detect | ✅ OK (2026-12-25) | 35 |
+| SOHO Motorsports | `shopify_json` | Auto-Detect | ✅ OK (2026-12-25) | 2 |
+| Kustom Interior | `shopify_json` | Interior | ✅ OK (2026-12-25) | 4 |
+| Black Ops Auto Works | `shopify_json` | Auto-Detect | ✅ OK (2026-12-25) | 67 |
 | Redline360 | `json_ld_watch` | Auto-Detect | ✅ OK (1/1 live) | 1 |
 | Z1 Motorsports | `json_ld_watch` | Auto-Detect | 📌 Kept saved prices | 5 |
 

@@ -1,9 +1,11 @@
 # 📜 2025 Nissan Z Performance (9AT) — Deals & New Arrivals Log
 
-_Last updated: `2026-12-24 12:32 PM PST` · [← Back to Main Catalog](README.md)_
+_Last updated: `2026-12-25 12:28 PM PST` · [← Back to Main Catalog](README.md)_
 
 | Date | Event | Category | Product | Vendor | Old / Regular | New / Sale | Details |
 | :--- | :---: | :--- | :--- | :--- | ---: | ---: | :--- |
+| 2026-12-25 | ⬇️ PRICE DROP | Exhaust (3" Cat-Back) | [MBRP 23-24 Nissan Z 3.0L Armor Pro T304 Stainless Steel 3in Cat-Back Dual Rear Exit w/ 5in OD Tips](https://boosted6auto.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | Boosted 6 Autowerks | $1,489.99 | **$1,374.99** | PRICE DROP -$115.00 (was $1,489.99) • 25% OFF |
+| 2026-12-25 | ⬇️ PRICE DROP | Exhaust (3" Cat-Back) | [MBRP 3-Inch Cat-Back, Street Profile, Dual Rear Exit Exhaust, S44083CF \| 2023-2027 Nissan Z](https://www.blackopsautoworks.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | Black Ops Auto Works | $1,489.99 | **$1,374.99** | PRICE DROP -$115.00 (was $1,489.99) • 25% OFF |
 | 2026-12-24 | ⬇️ PRICE DROP | Exhaust (3" Cat-Back) | [MBRP 23-24 Nissan Z 3.0L Armor Pro T304 Stainless Steel 3in Cat-Back Dual Rear Exit w/ 5in OD Tips](https://boosted6auto.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | Boosted 6 Autowerks | $1,489.99 | **$1,374.99** | PRICE DROP -$115.00 (was $1,489.99) • 25% OFF |
 | 2026-12-24 | ⬇️ PRICE DROP | Cooling & Fueling | [Mishimoto 2023+ Nissan Z Heat Exchanger](https://www.blackopsautoworks.com/products/mishimoto-2023-nissan-z-heat-exchanger) | Black Ops Auto Works | $699.95 | **$649.95** | PRICE DROP -$50.00 (was $699.95) • 9% OFF |
 | 2026-12-24 | ⬇️ PRICE DROP | Exhaust (3" Cat-Back) | [MBRP 3-Inch Cat-Back, Street Profile, Dual Rear Exit Exhaust, S44083CF \| 2023-2027 Nissan Z](https://www.blackopsautoworks.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | Black Ops Auto Works | $1,489.99 | **$1,374.99** | PRICE DROP -$115.00 (was $1,489.99) • 25% OFF |
