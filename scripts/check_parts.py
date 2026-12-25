@@ -37,6 +37,8 @@ CHANGES_FILE = DATA_DIR / "changes.json"
 RUN_LOG_FILE = DATA_DIR / "run_log.json"
 README_FILE = ROOT / "README.md"
 CHANGES_MD_FILE = ROOT / "CHANGES.md"
+VERSION_FILE = ROOT / "VERSION"
+CHANGELOG_FILE = ROOT / "CHANGELOG.md"
 
 PT_TZ = ZoneInfo("America/Los_Angeles")
 NEW_BADGE_DAYS = 7
@@ -160,7 +162,32 @@ def slugify(text: str) -> str:
 
 
 def normalize_key(vendor: str, name: str) -> str:
-    return f"{slugify(vendor)}::{slugify(name)[:60]}"
+    return f"{slugify(vendor)}::{slugify(name)}"
+
+
+def get_version() -> str:
+    if VERSION_FILE.exists():
+        raw = VERSION_FILE.read_text(encoding="utf-8").strip()
+        if raw:
+            return raw if raw.startswith("v") else f"v{raw}"
+    return "v1.0.0"
+
+
+def get_recent_release_notes(max_versions: int = 3) -> list[str]:
+    """Extract the top N versioned release sections from CHANGELOG.md for embedding in README.md."""
+    if not CHANGELOG_FILE.exists():
+        return []
+    text = CHANGELOG_FILE.read_text(encoding="utf-8")
+    sections = re.split(r"(?m)^(?=## \[v)", text)
+    releases = [s.strip() for s in sections if s.strip().startswith("## [v")]
+    out: list[str] = []
+    for sec in releases[:max_versions]:
+        # Remove trailing horizontal rules and demote headings by one level so they nest cleanly in README
+        cleaned = re.sub(r"\n---\s*$", "", sec).strip()
+        cleaned = re.sub(r"(?m)^### ", "#### ", cleaned)
+        cleaned = re.sub(r"(?m)^## ", "### ", cleaned)
+        out.append(cleaned)
+    return out
 
 
 def md_escape(text: str) -> str:
@@ -511,8 +538,9 @@ def render_readme(
     max_pct = max((discount_metrics(it)[1] for it in items), default=0.0)
     max_amt = max((discount_metrics(it)[0] for it in items), default=0.0)
 
+    version = get_version()
     lines: list[str] = []
-    lines.append("# 🏎️ 2025 Nissan Z Performance (9AT) — Daily Parts & Deals Tracker")
+    lines.append(f"# 🏎️ 2025 Nissan Z Performance (9AT) — Daily Parts & Deals Tracker (`{version}`)")
     lines.append("")
     lines.append(
         "> Automated daily **8:00 AM Pacific** webcheck for **2025 Nissan Z Performance (RZ34 • 9-Speed Automatic)** "
@@ -520,8 +548,10 @@ def render_readme(
     )
     lines.append("")
     lines.append(
+        f"**Version:** [`{version}`](CHANGELOG.md) · "
         f"**Last Updated:** `{timestamp_pt}` · "
-        f"[📜 Full Change Log](CHANGES.md) · "
+        f"[🏷️ Release Notes](CHANGELOG.md) · "
+        f"[📜 Deals & Price Log](CHANGES.md) · "
         f"[📊 Download CSV](data/catalog.csv) · "
         f"[⚙️ Tracked Vendors](sources.json)"
     )
@@ -646,6 +676,19 @@ def render_readme(
             )
         lines.append("")
 
+    # Tracker Updates & Release Notes Section
+    recent_notes = get_recent_release_notes(max_versions=3)
+    if recent_notes:
+        lines.append("---")
+        lines.append("")
+        lines.append(f"## 🏷️ Updates & Release Notes (`{version}`)")
+        lines.append("")
+        lines.append(f"_Showing the latest {len(recent_notes)} releases. [View complete version history in CHANGELOG.md →](CHANGELOG.md)_")
+        lines.append("")
+        for note in recent_notes:
+            lines.append(note)
+            lines.append("")
+
     # Vendor Check Status Footer
     lines.append("---")
     lines.append("")
@@ -666,10 +709,11 @@ def render_readme(
 
 
 def render_changes_md(changes: list[dict[str, Any]], timestamp_pt: str) -> str:
+    version = get_version()
     lines = [
-        "# 📜 2025 Nissan Z Performance (9AT) — Deals & New Arrivals Log",
+        f"# 📜 2025 Nissan Z Performance (9AT) — Deals & New Arrivals Log (`{version}`)",
         "",
-        f"_Last updated: `{timestamp_pt}` · [← Back to Main Catalog](README.md)_",
+        f"_Tracker Version: [`{version}`](CHANGELOG.md) · Last updated: `{timestamp_pt}` · [← Back to Main Catalog](README.md) · [🏷️ Release Notes](CHANGELOG.md)_",
         "",
     ]
     if not changes:
@@ -802,7 +846,14 @@ def main() -> int:
                         category = resolve_category(default_cat, title, ptype, tags)
                         fitment = build_fitment_note(title, tags)
 
-                        existing = by_key.get(skey.lower()) or by_norm.get(nkey)
+                        existing = by_key.get(skey.lower())
+                        if existing is None:
+                            cand = by_norm.get(nkey)
+                            if cand is not None and (
+                                "/products/" not in cand.get("url", "")
+                                or cand.get("url") == prod_url
+                            ):
+                                existing = cand
 
                         if existing is None:
                             is_sale = cmp_price > cur_price + 0.5
