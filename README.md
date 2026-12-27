@@ -2,11 +2,11 @@
 
 > Automated daily **8:00 AM Pacific** webcheck for **2025 Nissan Z Performance (RZ34 • 9-Speed Automatic)** aftermarket parts — categorized by type (including **Carbon Fiber** and **3" Cat-Back Exhausts only**), filtered to exclude intakes, downpipes, non-3"/non-catback exhausts, and 6MT-only parts, with **sales, discounts, and price drops called out**.
 
-**Version:** [`v1.4.0`](CHANGELOG.md) · **Last Updated:** `2026-12-26 11:21 AM PST` · [🏷️ Release Notes](CHANGELOG.md) · [📜 Deals & Price Log](CHANGES.md) · [📊 Download CSV](data/catalog.csv) · [⚙️ Tracked Vendors](sources.json)
+**Version:** [`v1.4.0`](CHANGELOG.md) · **Last Updated:** `2026-12-27 11:34 AM PST` · [🏷️ Release Notes](CHANGELOG.md) · [📜 Deals & Price Log](CHANGES.md) · [📊 Download CSV](data/catalog.csv) · [⚙️ Tracked Vendors](sources.json)
 
 | Total Tracked Parts | 🔥 Active Sales / Discounts | 🆕 New (Last 7d) | ⬇️ Price Drops | Best Discount | Top Savings |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **185** | **90** | **66** | **0** | **70% OFF** | **$1,001.00** |
+| **185** | **90** | **61** | **0** | **70% OFF** | **$1,001.00** |
 
 **Jump to Category:** [🖤 Carbon Fiber (50 · 🔥33)](#-carbon-fiber) · [🔊 Exhaust (3" Cat-Back) (13 · 🔥10)](#-exhaust-3-cat-back) · [🏎️ Exterior & Aero (35 · 🔥13)](#-exterior--aero) · [✨ Visual & Lighting (8 · 🔥1)](#-visual--lighting) · [🪑 Interior (7 · 🔥2)](#-interior) · [🛞 Suspension & Brakes (23 · 🔥10)](#-suspension--brakes) · [❄️ Cooling & Fueling (39 · 🔥16)](#-cooling--fueling) · [⚡ Tuning & Drivetrain (10 · 🔥5)](#-tuning--drivetrain)
 
@@ -77,13 +77,13 @@ _[View full history in CHANGES.md →](CHANGES.md)_
 | :---: | :--- | :--- | ---: | ---: | :---: | :--- |
 | 🔥 ON SALE | [B6A 2023+ Nissan Z (RZ34) 3" Dual Exhaust System](https://boosted6auto.com/products/b6a-2023-nissan-z-rz34-3-dual-exhaust) | Boosted 6 Autowerks | **$1,367.88** | $1,899.00 | **-28%** ($531.12) | 28% OFF (-$531.12) |
 | 🔥 ON SALE | [MBRP 23-24 Nissan Z 3.0L Armor Pro T304 Stainless Steel 3in Cat-Back Dual Rear Exit w/ 5in OD Tips](https://boosted6auto.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-cf-tip) | Boosted 6 Autowerks | **$1,489.99** | $1,840.58 | **-19%** ($350.59) | 19% OFF (-$350.59) |
-| 🆕 NEW + SALE | [MBRP 3-Inch Cat-Back, Street Profile, Dual Rear Exit Exhaust, S44083CF \| 2023-2027 Nissan Z](https://www.blackopsautoworks.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-cf-tip) | Black Ops Auto Works | **$1,489.99** | $1,840.58 | **-19%** ($350.59) | 19% OFF (-$350.59) • New Discovery |
-| 🆕 NEW + SALE | [MBRP 23-24 Nissan Z 3.0L Armor Pro T304 Stainless Steel 3in Cat-Back Dual Rear Exit w/ 5in OD Tips](https://boosted6auto.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | Boosted 6 Autowerks | **$1,374.99** | $1,698.52 | **-19%** ($323.53) | 19% OFF (-$323.53) • New Discovery |
+| 🔥 ON SALE | [MBRP 3-Inch Cat-Back, Street Profile, Dual Rear Exit Exhaust, S44083CF \| 2023-2027 Nissan Z](https://www.blackopsautoworks.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-cf-tip) | Black Ops Auto Works | **$1,489.99** | $1,840.58 | **-19%** ($350.59) | 19% OFF (-$350.59) |
+| 🔥 ON SALE | [MBRP 23-24 Nissan Z 3.0L Armor Pro T304 Stainless Steel 3in Cat-Back Dual Rear Exit w/ 5in OD Tips](https://boosted6auto.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | Boosted 6 Autowerks | **$1,374.99** | $1,698.52 | **-19%** ($323.53) | 19% OFF (-$323.53) |
 | 🔥 ON SALE | [MBRP 3-Inch Cat-Back, Street Profile, Dual Rear Exit Exhaust, S44083CF \| 2023-2027 Nissan Z](https://www.blackopsautoworks.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | Black Ops Auto Works | **$1,374.99** | $1,698.52 | **-19%** ($323.53) | 19% OFF (-$323.53) |
 | 🔥 ON SALE | [ISR Performance GT Single Exhaust - Nissan Z RZ34](https://www.blackopsautoworks.com/products/isr-performance-gt-single-exhaust-nissan-z-rz34) | Black Ops Auto Works | **$522.50** | $550.00 | **-5%** ($27.50) | 5% OFF (-$27.50) |
-| 🆕 NEW + SALE | [AWE Tuning 2023 Nissan Z RZ34 RWD Touring Edition Cat-Back Exhaust System w/ Diamond Black Tips](https://boosted6auto.com/products/awe-2023-nissan-z-rz34-rwd-touring-edition-catback-exhaust-system-w-diamond-black-tips) | Boosted 6 Autowerks | **$1,695.00** | $1,784.21 | **-5%** ($89.21) | 5% OFF (-$89.21) • New Discovery |
+| 🔥 ON SALE | [AWE Tuning 2023 Nissan Z RZ34 RWD Touring Edition Cat-Back Exhaust System w/ Diamond Black Tips](https://boosted6auto.com/products/awe-2023-nissan-z-rz34-rwd-touring-edition-catback-exhaust-system-w-diamond-black-tips) | Boosted 6 Autowerks | **$1,695.00** | $1,784.21 | **-5%** ($89.21) | 5% OFF (-$89.21) |
 | 🔥 ON SALE | [AWE Tuning 2023 Nissan Z RZ34 RWD Touring Edition Cat-Back Exhaust System w/ Diamond Black Tips](https://boosted6auto.com/products/awe-2023-nissan-z-rz34-rwd-touring-edition-catback-exhaust-system-w-chrome-silver-tips) | Boosted 6 Autowerks | **$1,695.00** | $1,784.21 | **-5%** ($89.21) | 5% OFF (-$89.21) |
-| 🆕 NEW + SALE | [AWE Tuning 2023 Nissan Z RZ34 RWD Track Edition Cat-Back Exhaust System w/ Diamond Black Tips](https://boosted6auto.com/products/awe-2023-nissan-z-rz34-rwd-track-edition-catback-exhaust-system-w-diamond-black-tips) | Boosted 6 Autowerks | **$1,395.00** | $1,468.42 | **-5%** ($73.42) | 5% OFF (-$73.42) • New Discovery |
+| 🔥 ON SALE | [AWE Tuning 2023 Nissan Z RZ34 RWD Track Edition Cat-Back Exhaust System w/ Diamond Black Tips](https://boosted6auto.com/products/awe-2023-nissan-z-rz34-rwd-track-edition-catback-exhaust-system-w-diamond-black-tips) | Boosted 6 Autowerks | **$1,395.00** | $1,468.42 | **-5%** ($73.42) | 5% OFF (-$73.42) |
 | 🔥 ON SALE | [AWE Tuning 2023 Nissan Z RZ34 RWD Track Edition Cat-Back Exhaust System w/ Diamond Black Tips](https://boosted6auto.com/products/awe-2023-nissan-z-rz34-rwd-track-edition-catback-exhaust-system-w-chrome-silver-tips) | Boosted 6 Autowerks | **$1,395.00** | $1,468.42 | **-5%** ($73.42) | 5% OFF (-$73.42) |
 
 ### 🏎️ Exterior & Aero Deals (13)
@@ -121,7 +121,7 @@ _[View full history in CHANGES.md →](CHANGES.md)_
 
 | Status | Product | Vendor | Sale Price | Regular | Savings | Callout |
 | :---: | :--- | :--- | ---: | ---: | :---: | :--- |
-| 🆕 NEW + SALE | [DBA 2023+ Nissan Z (Z34) RP Performance Front Brake Pads](https://www.blackopsautoworks.com/products/dba-2023-nissan-z-z34-rp-performance-front-brake-pads-1) | Black Ops Auto Works | **$261.16** | $308.64 | **-15%** ($47.48) | 15% OFF (-$47.48) • New Discovery |
+| 🔥 ON SALE | [DBA 2023+ Nissan Z (Z34) RP Performance Front Brake Pads](https://www.blackopsautoworks.com/products/dba-2023-nissan-z-z34-rp-performance-front-brake-pads-1) | Black Ops Auto Works | **$261.16** | $308.64 | **-15%** ($47.48) | 15% OFF (-$47.48) |
 | 🔥 ON SALE | [DBA 2023+ Nissan Z (Z34) RP Performance Front Brake Pads](https://www.blackopsautoworks.com/products/dba-2023-nissan-z-z34-rp-performance-front-brake-pads) | Black Ops Auto Works | **$261.16** | $308.64 | **-15%** ($47.48) | 15% OFF (-$47.48) |
 | 🔥 ON SALE | [H&R Sport Lowering Springs for 2023-2026 Nissan Z](https://www.blackopsautoworks.com/products/h-r-2023-nissan-z-3-0l-rz34-2wd-sport-springs) | Black Ops Auto Works | **$483.65** | $569.00 | **-15%** ($85.35) | 15% OFF (-$85.35) |
 | 🔥 ON SALE | [Godspeed Camber Kit Rear Upper Arms w/ Spherical Bearings](https://shop.redline360.com/collections/all/nissan-z-parts) | Redline360 | **$297.50** | $350.00 | **-15%** ($52.50) | 15% OFF (-$52.50) |
@@ -226,14 +226,14 @@ _[View full history in CHANGES.md →](CHANGES.md)_
 
 | Status | Product | Brand / Vendor | Price | Regular | Discount / Callout | 9AT Fitment Notes | First Seen |
 | :---: | :--- | :--- | ---: | ---: | :--- | :--- | :---: |
-| 🆕 NEW + SALE | [MBRP 23-24 Nissan Z 3.0L Armor Pro T304 Stainless Steel 3in Cat-Back Dual Rear Exit w/ 5in OD Tips](https://boosted6auto.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | MBRP (Boosted 6 Autowerks) | **$1,374.99** | ~~$1,698.52~~ | 19% OFF (-$323.53) • New Discovery | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-26 |
-| 🆕 NEW + SALE | [MBRP 3-Inch Cat-Back, Street Profile, Dual Rear Exit Exhaust, S44083CF \| 2023-2027 Nissan Z](https://www.blackopsautoworks.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-cf-tip) | MBRP (Black Ops Auto Works) | **$1,489.99** | ~~$1,840.58~~ | 19% OFF (-$350.59) • New Discovery | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-26 |
-| 🆕 NEW + SALE | [AWE Tuning 2023 Nissan Z RZ34 RWD Touring Edition Cat-Back Exhaust System w/ Diamond Black Tips](https://boosted6auto.com/products/awe-2023-nissan-z-rz34-rwd-touring-edition-catback-exhaust-system-w-diamond-black-tips) | AWE Tuning (Boosted 6 Autowerks) | **$1,695.00** | ~~$1,784.21~~ | 5% OFF (-$89.21) • New Discovery | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-26 |
-| 🆕 NEW + SALE | [AWE Tuning 2023 Nissan Z RZ34 RWD Track Edition Cat-Back Exhaust System w/ Diamond Black Tips](https://boosted6auto.com/products/awe-2023-nissan-z-rz34-rwd-track-edition-catback-exhaust-system-w-diamond-black-tips) | AWE Tuning (Boosted 6 Autowerks) | **$1,395.00** | ~~$1,468.42~~ | 5% OFF (-$73.42) • New Discovery | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-26 |
 | 🔥 ON SALE | [B6A 2023+ Nissan Z (RZ34) 3" Dual Exhaust System](https://boosted6auto.com/products/b6a-2023-nissan-z-rz34-3-dual-exhaust) | Boosted 6 Autowerks | **$1,367.88** | ~~$1,899.00~~ | 28% OFF (-$531.12) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
+| 🔥 ON SALE | [MBRP 23-24 Nissan Z 3.0L Armor Pro T304 Stainless Steel 3in Cat-Back Dual Rear Exit w/ 5in OD Tips](https://boosted6auto.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | MBRP (Boosted 6 Autowerks) | **$1,374.99** | ~~$1,698.52~~ | 19% OFF (-$323.53) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-26 |
 | 🔥 ON SALE | [MBRP 23-24 Nissan Z 3.0L Armor Pro T304 Stainless Steel 3in Cat-Back Dual Rear Exit w/ 5in OD Tips](https://boosted6auto.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-cf-tip) | MBRP (Boosted 6 Autowerks) | **$1,489.99** | ~~$1,840.58~~ | 19% OFF (-$350.59) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
+| 🔥 ON SALE | [MBRP 3-Inch Cat-Back, Street Profile, Dual Rear Exit Exhaust, S44083CF \| 2023-2027 Nissan Z](https://www.blackopsautoworks.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-cf-tip) | MBRP (Black Ops Auto Works) | **$1,489.99** | ~~$1,840.58~~ | 19% OFF (-$350.59) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-26 |
 | 🔥 ON SALE | [MBRP 3-Inch Cat-Back, Street Profile, Dual Rear Exit Exhaust, S44083CF \| 2023-2027 Nissan Z](https://www.blackopsautoworks.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | MBRP (Black Ops Auto Works) | **$1,374.99** | ~~$1,698.52~~ | 19% OFF (-$323.53) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
+| 🔥 ON SALE | [AWE Tuning 2023 Nissan Z RZ34 RWD Touring Edition Cat-Back Exhaust System w/ Diamond Black Tips](https://boosted6auto.com/products/awe-2023-nissan-z-rz34-rwd-touring-edition-catback-exhaust-system-w-diamond-black-tips) | AWE Tuning (Boosted 6 Autowerks) | **$1,695.00** | ~~$1,784.21~~ | 5% OFF (-$89.21) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-26 |
 | 🔥 ON SALE | [AWE Tuning 2023 Nissan Z RZ34 RWD Touring Edition Cat-Back Exhaust System w/ Diamond Black Tips](https://boosted6auto.com/products/awe-2023-nissan-z-rz34-rwd-touring-edition-catback-exhaust-system-w-chrome-silver-tips) | AWE Tuning (Boosted 6 Autowerks) | **$1,695.00** | ~~$1,784.21~~ | 5% OFF (-$89.21) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
+| 🔥 ON SALE | [AWE Tuning 2023 Nissan Z RZ34 RWD Track Edition Cat-Back Exhaust System w/ Diamond Black Tips](https://boosted6auto.com/products/awe-2023-nissan-z-rz34-rwd-track-edition-catback-exhaust-system-w-diamond-black-tips) | AWE Tuning (Boosted 6 Autowerks) | **$1,395.00** | ~~$1,468.42~~ | 5% OFF (-$73.42) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-26 |
 | 🔥 ON SALE | [AWE Tuning 2023 Nissan Z RZ34 RWD Track Edition Cat-Back Exhaust System w/ Diamond Black Tips](https://boosted6auto.com/products/awe-2023-nissan-z-rz34-rwd-track-edition-catback-exhaust-system-w-chrome-silver-tips) | AWE Tuning (Boosted 6 Autowerks) | **$1,395.00** | ~~$1,468.42~~ | 5% OFF (-$73.42) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
 | 🔥 ON SALE | [ISR Performance GT Single Exhaust - Nissan Z RZ34](https://www.blackopsautoworks.com/products/isr-performance-gt-single-exhaust-nissan-z-rz34) | ISR Performance (Black Ops Auto Works) | **$522.50** | ~~$550.00~~ | 5% OFF (-$27.50) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
 | 🆕 NEW | [2023-2025 Valvetronic Designs SHUTO™ Valved Exhaust for Nissan Z (RZ34)](https://royalperformanceusa.com/products/2023-2025-valvetronic-designs-shuto™-valved-exhaust-for-nissan-z-rz34) | Valvetronic Designs (Royal Performance) | $2,499.99 | $2,499.99 | Added 2026-12-23 | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
@@ -309,7 +309,7 @@ _[View full history in CHANGES.md →](CHANGES.md)_
 
 | Status | Product | Brand / Vendor | Price | Regular | Discount / Callout | 9AT Fitment Notes | First Seen |
 | :---: | :--- | :--- | ---: | ---: | :--- | :--- | :---: |
-| 🆕 NEW + SALE | [DBA 2023+ Nissan Z (Z34) RP Performance Front Brake Pads](https://www.blackopsautoworks.com/products/dba-2023-nissan-z-z34-rp-performance-front-brake-pads-1) | DBA (Black Ops Auto Works) | **$261.16** | ~~$308.64~~ | 15% OFF (-$47.48) • New Discovery | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-26 |
+| 🔥 ON SALE | [DBA 2023+ Nissan Z (Z34) RP Performance Front Brake Pads](https://www.blackopsautoworks.com/products/dba-2023-nissan-z-z34-rp-performance-front-brake-pads-1) | DBA (Black Ops Auto Works) | **$261.16** | ~~$308.64~~ | 15% OFF (-$47.48) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-26 |
 | 🔥 ON SALE | [DBA 2023+ Nissan Z (Z34) RP Performance Front Brake Pads](https://www.blackopsautoworks.com/products/dba-2023-nissan-z-z34-rp-performance-front-brake-pads) | DBA (Black Ops Auto Works) | **$261.16** | ~~$308.64~~ | 15% OFF (-$47.48) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
 | 🔥 ON SALE | [Godspeed Camber Kit Front Upper Arms (Pair)](https://shop.redline360.com/collections/all/nissan-z-parts) | Godspeed Project (Redline360) | **$238.00** | ~~$280.00~~ | 15% OFF (-$42.00) | 2023-2025 RZ34 All Models | 2026-12-23 |
 | 🔥 ON SALE | [Godspeed Camber Kit Rear Upper Arms w/ Spherical Bearings](https://shop.redline360.com/collections/all/nissan-z-parts) | Godspeed Project (Redline360) | **$297.50** | ~~$350.00~~ | 15% OFF (-$52.50) | 2023-2025 RZ34 | 2026-12-23 |
@@ -430,14 +430,14 @@ _Showing the latest 3 releases. [View complete version history in CHANGELOG.md �
 
 | Vendor | Feed Type | Default Category | Status | Items Checked |
 | :--- | :--- | :--- | :--- | :---: |
-| Boosted 6 Autowerks | `shopify_json` | Exhaust | ✅ OK (2026-12-26) | 7 |
-| Boosted 6 Autowerks | `shopify_json` | Auto-Detect | ✅ OK (2026-12-26) | 10 |
-| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-26) | 5 |
-| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-26) | 23 |
-| Royal Performance | `shopify_json` | Auto-Detect | ✅ OK (2026-12-26) | 35 |
-| SOHO Motorsports | `shopify_json` | Auto-Detect | ✅ OK (2026-12-26) | 2 |
-| Kustom Interior | `shopify_json` | Interior | ✅ OK (2026-12-26) | 4 |
-| Black Ops Auto Works | `shopify_json` | Auto-Detect | ✅ OK (2026-12-26) | 67 |
+| Boosted 6 Autowerks | `shopify_json` | Exhaust | ✅ OK (2026-12-27) | 7 |
+| Boosted 6 Autowerks | `shopify_json` | Auto-Detect | ✅ OK (2026-12-27) | 10 |
+| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-27) | 5 |
+| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-27) | 23 |
+| Royal Performance | `shopify_json` | Auto-Detect | ✅ OK (2026-12-27) | 35 |
+| SOHO Motorsports | `shopify_json` | Auto-Detect | ✅ OK (2026-12-27) | 2 |
+| Kustom Interior | `shopify_json` | Interior | ✅ OK (2026-12-27) | 4 |
+| Black Ops Auto Works | `shopify_json` | Auto-Detect | ✅ OK (2026-12-27) | 67 |
 | Redline360 | `json_ld_watch` | Auto-Detect | ✅ OK (1/1 live) | 1 |
 | Z1 Motorsports | `json_ld_watch` | Auto-Detect | 📌 Kept saved prices | 5 |
 
