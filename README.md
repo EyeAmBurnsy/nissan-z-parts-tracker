@@ -2,7 +2,7 @@
 
 > Automated daily **8:00 AM Pacific** webcheck for **2025 Nissan Z Performance (RZ34 • 9-Speed Automatic)** aftermarket parts — categorized by type (including **Carbon Fiber** and **3" Cat-Back Exhausts only**), filtered to exclude intakes, downpipes, non-3"/non-catback exhausts, and 6MT-only parts, with **sales, discounts, and price drops called out**.
 
-**Version:** [`v1.4.0`](CHANGELOG.md) · **Last Updated:** `2026-12-28 04:08 PM PST` · [🏷️ Release Notes](CHANGELOG.md) · [📜 Deals & Price Log](CHANGES.md) · [📊 Download CSV](data/catalog.csv) · [⚙️ Tracked Vendors](sources.json)
+**Version:** [`v1.4.0`](CHANGELOG.md) · **Last Updated:** `2026-12-29 01:47 PM PST` · [🏷️ Release Notes](CHANGELOG.md) · [📜 Deals & Price Log](CHANGES.md) · [📊 Download CSV](data/catalog.csv) · [⚙️ Tracked Vendors](sources.json)
 
 | Total Tracked Parts | 🔥 Active Sales / Discounts | 🆕 New (Last 7d) | ⬇️ Price Drops | Best Discount | Top Savings |
 | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -108,7 +108,7 @@ _[View full history in CHANGES.md →](CHANGES.md)_
 
 | Status | Product | Vendor | Sale Price | Regular | Savings | Callout |
 | :---: | :--- | :--- | ---: | ---: | :---: | :--- |
-| 🔥 ON SALE | [AlphaRex 880494 NOVA Alpha-Black LED Projector Headlights for 2023-2026 Nissan Z](https://www.blackopsautoworks.com/products/alpharex-23-24-nissan-z-nova-series-led-projector-headlights-alpha-blk-w-activation-light-seq-sig-880494) | Black Ops Auto Works | **$1,485.00** | $1,815.00 | **-18%** ($330.00) | 18% OFF (-$330.00) |
+| 🔥 ON SALE | [AlphaRex 880494 NOVA Alpha-Black LED Projector Headlights for 2023-2026 Nissan Z](https://www.blackopsautoworks.com/products/alpharex-23-24-nissan-z-nova-series-led-projector-headlights-alpha-blk-w-activation-light-seq-sig-880494) | Black Ops Auto Works | **$1,650.00** | $1,815.00 | **-9%** ($165.00) | 9% OFF (-$165.00) |
 
 ### 🪑 Interior Deals (2)
 
@@ -284,12 +284,12 @@ _[View full history in CHANGES.md →](CHANGES.md)_
 
 | Status | Product | Brand / Vendor | Price | Regular | Discount / Callout | 9AT Fitment Notes | First Seen |
 | :---: | :--- | :--- | ---: | ---: | :--- | :--- | :---: |
-| 🔥 ON SALE | [AlphaRex 880494 NOVA Alpha-Black LED Projector Headlights for 2023-2026 Nissan Z](https://www.blackopsautoworks.com/products/alpharex-23-24-nissan-z-nova-series-led-projector-headlights-alpha-blk-w-activation-light-seq-sig-880494) | AlphaRex (Black Ops Auto Works) | **$1,485.00** | ~~$1,815.00~~ | 18% OFF (-$330.00) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
-| 🆕 NEW | [AlphaRex 691010 NOVA Black Clear Twin-Loop LED Tail Lights for 2023-2026 Nissan Z](https://www.blackopsautoworks.com/products/alpharex-23-25-nissan-z-nova-series-twin-loop-style-prismatic-led-tail-lights-black) | AlphaRex (Black Ops Auto Works) | $805.50 | $805.50 | Added 2026-12-23 | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
-| 🆕 NEW | [AlphaRex 691012 NOVA Quad-Loop LED Tail Lights for 2023-2026 Nissan Z, Black Clear](https://www.blackopsautoworks.com/products/alpharex-23-25-nissan-z-nova-series-quad-loop-style-prismatic-led-tail-lights-black) | AlphaRex (Black Ops Auto Works) | $805.50 | $805.50 | Added 2026-12-23 | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
-| 🆕 NEW | [AlphaRex 691020 NOVA Twin-Loop LED Tail Lights for 2023-2026 Nissan Z, Black Smoke](https://www.blackopsautoworks.com/products/alpharex-23-25-nissan-z-nova-series-twin-loop-style-prismatic-led-tail-lights-alpha-black) | AlphaRex (Black Ops Auto Works) | $805.50 | $805.50 | Added 2026-12-23 | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
-| 🆕 NEW | [AlphaRex 691022 NOVA Quad-Loop LED Tail Lights for 2023-2026 Nissan Z, Black Smoke](https://www.blackopsautoworks.com/products/alpharex-23-25-nissan-z-nova-series-quad-loop-style-prismatic-led-tail-lights-alpha-black) | AlphaRex (Black Ops Auto Works) | $805.50 | $805.50 | Added 2026-12-23 | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
-| 🆕 NEW | [AlphaRex 880493 NOVA Black LED Projector Headlights for 2023-2026 Nissan Z](https://www.blackopsautoworks.com/products/alpharex-23-24-nissan-z-nova-series-led-projector-headlights-black-w-activation-light-seq-sig) | AlphaRex (Black Ops Auto Works) | $1,485.00 | $1,485.00 | Added 2026-12-23 | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
+| 🔥 ON SALE | [AlphaRex 880494 NOVA Alpha-Black LED Projector Headlights for 2023-2026 Nissan Z](https://www.blackopsautoworks.com/products/alpharex-23-24-nissan-z-nova-series-led-projector-headlights-alpha-blk-w-activation-light-seq-sig-880494) | AlphaRex (Black Ops Auto Works) | **$1,650.00** | ~~$1,815.00~~ | 9% OFF (-$165.00) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
+| 🆕 NEW | [AlphaRex 691010 NOVA Black Clear Twin-Loop LED Tail Lights for 2023-2026 Nissan Z](https://www.blackopsautoworks.com/products/alpharex-23-25-nissan-z-nova-series-twin-loop-style-prismatic-led-tail-lights-black) | AlphaRex (Black Ops Auto Works) | $895.00 | $895.00 | Added 2026-12-23 | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
+| 🆕 NEW | [AlphaRex 691012 NOVA Quad-Loop LED Tail Lights for 2023-2026 Nissan Z, Black Clear](https://www.blackopsautoworks.com/products/alpharex-23-25-nissan-z-nova-series-quad-loop-style-prismatic-led-tail-lights-black) | AlphaRex (Black Ops Auto Works) | $895.00 | $895.00 | Added 2026-12-23 | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
+| 🆕 NEW | [AlphaRex 691020 NOVA Twin-Loop LED Tail Lights for 2023-2026 Nissan Z, Black Smoke](https://www.blackopsautoworks.com/products/alpharex-23-25-nissan-z-nova-series-twin-loop-style-prismatic-led-tail-lights-alpha-black) | AlphaRex (Black Ops Auto Works) | $895.00 | $895.00 | Added 2026-12-23 | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
+| 🆕 NEW | [AlphaRex 691022 NOVA Quad-Loop LED Tail Lights for 2023-2026 Nissan Z, Black Smoke](https://www.blackopsautoworks.com/products/alpharex-23-25-nissan-z-nova-series-quad-loop-style-prismatic-led-tail-lights-alpha-black) | AlphaRex (Black Ops Auto Works) | $895.00 | $895.00 | Added 2026-12-23 | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
+| 🆕 NEW | [AlphaRex 880493 NOVA Black LED Projector Headlights for 2023-2026 Nissan Z](https://www.blackopsautoworks.com/products/alpharex-23-24-nissan-z-nova-series-led-projector-headlights-black-w-activation-light-seq-sig) | AlphaRex (Black Ops Auto Works) | $1,650.00 | $1,650.00 | Added 2026-12-23 | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
 | In Stock | [AlphaRex NOVA-Series LED Projector Headlights (Sequential)](https://shop.redline360.com/collections/all/nissan-z-parts) | AlphaRex (Redline360) | $1,650.00 | $1,650.00 | — | 2023-2025 RZ34 (Black / Alpha-Black) | 2026-12-23 |
 | In Stock | [Fast Turn Fittings Titanium Engine Bay Hardware Kit (Stage 1)](https://shop.redline360.com/collections/all/nissan-z-parts) | Fast Turn Fittings (Redline360) | $284.99 | $284.99 | — | 2023-2026 RZ34 (7 Anodized Colors) | 2026-12-23 |
 
@@ -430,14 +430,14 @@ _Showing the latest 3 releases. [View complete version history in CHANGELOG.md �
 
 | Vendor | Feed Type | Default Category | Status | Items Checked |
 | :--- | :--- | :--- | :--- | :---: |
-| Boosted 6 Autowerks | `shopify_json` | Exhaust | ✅ OK (2026-12-28) | 7 |
-| Boosted 6 Autowerks | `shopify_json` | Auto-Detect | ✅ OK (2026-12-28) | 10 |
-| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-28) | 5 |
-| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-28) | 23 |
-| Royal Performance | `shopify_json` | Auto-Detect | ✅ OK (2026-12-28) | 35 |
-| SOHO Motorsports | `shopify_json` | Auto-Detect | ✅ OK (2026-12-28) | 2 |
-| Kustom Interior | `shopify_json` | Interior | ✅ OK (2026-12-28) | 4 |
-| Black Ops Auto Works | `shopify_json` | Auto-Detect | ✅ OK (2026-12-28) | 67 |
+| Boosted 6 Autowerks | `shopify_json` | Exhaust | ✅ OK (2026-12-29) | 7 |
+| Boosted 6 Autowerks | `shopify_json` | Auto-Detect | ✅ OK (2026-12-29) | 10 |
+| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-29) | 5 |
+| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-29) | 23 |
+| Royal Performance | `shopify_json` | Auto-Detect | ✅ OK (2026-12-29) | 35 |
+| SOHO Motorsports | `shopify_json` | Auto-Detect | ✅ OK (2026-12-29) | 2 |
+| Kustom Interior | `shopify_json` | Interior | ✅ OK (2026-12-29) | 4 |
+| Black Ops Auto Works | `shopify_json` | Auto-Detect | ✅ OK (2026-12-29) | 67 |
 | Redline360 | `json_ld_watch` | Auto-Detect | ✅ OK (1/1 live) | 1 |
 | Z1 Motorsports | `json_ld_watch` | Auto-Detect | 📌 Kept saved prices | 5 |
 
