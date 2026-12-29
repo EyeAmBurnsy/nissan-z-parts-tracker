@@ -163,5 +163,16 @@
     "active_sales": 90,
     "price_drops": 0,
     "errors": []
+  },
+  {
+    "timestamp_pt": "2026-12-28 04:08 PM PST",
+    "date_pt": "2026-12-28",
+    "trigger": "scheduled",
+    "products_total": 185,
+    "products_scanned": 154,
+    "new_products": 0,
+    "active_sales": 90,
+    "price_drops": 0,
+    "errors": []
   }
 ]

@@ -2,7 +2,7 @@
 
 > Automated daily **8:00 AM Pacific** webcheck for **2025 Nissan Z Performance (RZ34 • 9-Speed Automatic)** aftermarket parts — categorized by type (including **Carbon Fiber** and **3" Cat-Back Exhausts only**), filtered to exclude intakes, downpipes, non-3"/non-catback exhausts, and 6MT-only parts, with **sales, discounts, and price drops called out**.
 
-**Version:** [`v1.4.0`](CHANGELOG.md) · **Last Updated:** `2026-12-27 11:34 AM PST` · [🏷️ Release Notes](CHANGELOG.md) · [📜 Deals & Price Log](CHANGES.md) · [📊 Download CSV](data/catalog.csv) · [⚙️ Tracked Vendors](sources.json)
+**Version:** [`v1.4.0`](CHANGELOG.md) · **Last Updated:** `2026-12-28 04:08 PM PST` · [🏷️ Release Notes](CHANGELOG.md) · [📜 Deals & Price Log](CHANGES.md) · [📊 Download CSV](data/catalog.csv) · [⚙️ Tracked Vendors](sources.json)
 
 | Total Tracked Parts | 🔥 Active Sales / Discounts | 🆕 New (Last 7d) | ⬇️ Price Drops | Best Discount | Top Savings |
 | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -430,14 +430,14 @@ _Showing the latest 3 releases. [View complete version history in CHANGELOG.md �
 
 | Vendor | Feed Type | Default Category | Status | Items Checked |
 | :--- | :--- | :--- | :--- | :---: |
-| Boosted 6 Autowerks | `shopify_json` | Exhaust | ✅ OK (2026-12-27) | 7 |
-| Boosted 6 Autowerks | `shopify_json` | Auto-Detect | ✅ OK (2026-12-27) | 10 |
-| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-27) | 5 |
-| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-27) | 23 |
-| Royal Performance | `shopify_json` | Auto-Detect | ✅ OK (2026-12-27) | 35 |
-| SOHO Motorsports | `shopify_json` | Auto-Detect | ✅ OK (2026-12-27) | 2 |
-| Kustom Interior | `shopify_json` | Interior | ✅ OK (2026-12-27) | 4 |
-| Black Ops Auto Works | `shopify_json` | Auto-Detect | ✅ OK (2026-12-27) | 67 |
+| Boosted 6 Autowerks | `shopify_json` | Exhaust | ✅ OK (2026-12-28) | 7 |
+| Boosted 6 Autowerks | `shopify_json` | Auto-Detect | ✅ OK (2026-12-28) | 10 |
+| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-28) | 5 |
+| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-28) | 23 |
+| Royal Performance | `shopify_json` | Auto-Detect | ✅ OK (2026-12-28) | 35 |
+| SOHO Motorsports | `shopify_json` | Auto-Detect | ✅ OK (2026-12-28) | 2 |
+| Kustom Interior | `shopify_json` | Interior | ✅ OK (2026-12-28) | 4 |
+| Black Ops Auto Works | `shopify_json` | Auto-Detect | ✅ OK (2026-12-28) | 67 |
 | Redline360 | `json_ld_watch` | Auto-Detect | ✅ OK (1/1 live) | 1 |
 | Z1 Motorsports | `json_ld_watch` | Auto-Detect | 📌 Kept saved prices | 5 |
 
