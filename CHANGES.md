@@ -1,9 +1,11 @@
 # 📜 2025 Nissan Z Performance (9AT) — Deals & New Arrivals Log (`v1.4.0`)
 
-_Tracker Version: [`v1.4.0`](CHANGELOG.md) · Last updated: `2026-12-29 01:47 PM PST` · [← Back to Main Catalog](README.md) · [🏷️ Release Notes](CHANGELOG.md)_
+_Tracker Version: [`v1.4.0`](CHANGELOG.md) · Last updated: `2026-12-30 03:27 PM PST` · [← Back to Main Catalog](README.md) · [🏷️ Release Notes](CHANGELOG.md)_
 
 | Date | Event | Category | Product | Vendor | Old / Regular | New / Sale | Details |
 | :--- | :---: | :--- | :--- | :--- | ---: | ---: | :--- |
+| 2026-12-30 | 🔥 NEW SALE | Carbon Fiber | [Nissan Z Carbon Fiber Mirror Caps RZ34](https://boosted6auto.com/products/rz34mirrorcaps) | Boosted 6 Autowerks | $399.00 | **$150.00** | 62% OFF (-$249.00) |
+| 2026-12-30 | 🆕 NEW ARRIVAL | Exterior & Aero | [Universal Air 2023-2024 Nissan Z RZ34 Solution Series Air Suspension Kit](https://www.blackopsautoworks.com/products/universal-air-2023-2024-nissan-z-rz34-solution-series-air-suspension-kit) | Black Ops Auto Works | $2,705.08 | **$2,705.08** | New Discovery (2026-12-30) |
 | 2026-12-26 | 🆕 NEW + SALE | Exhaust (3" Cat-Back) | [MBRP 23-24 Nissan Z 3.0L Armor Pro T304 Stainless Steel 3in Cat-Back Dual Rear Exit w/ 5in OD Tips](https://boosted6auto.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | Boosted 6 Autowerks | $1,698.52 | **$1,374.99** | 19% OFF (-$323.53) • New Discovery |
 | 2026-12-26 | 🆕 NEW + SALE | Exhaust (3" Cat-Back) | [AWE Tuning 2023 Nissan Z RZ34 RWD Track Edition Cat-Back Exhaust System w/ Diamond Black Tips](https://boosted6auto.com/products/awe-2023-nissan-z-rz34-rwd-track-edition-catback-exhaust-system-w-diamond-black-tips) | Boosted 6 Autowerks | $1,468.42 | **$1,395.00** | 5% OFF (-$73.42) • New Discovery |
 | 2026-12-26 | 🆕 NEW + SALE | Exhaust (3" Cat-Back) | [AWE Tuning 2023 Nissan Z RZ34 RWD Touring Edition Cat-Back Exhaust System w/ Diamond Black Tips](https://boosted6auto.com/products/awe-2023-nissan-z-rz34-rwd-touring-edition-catback-exhaust-system-w-diamond-black-tips) | Boosted 6 Autowerks | $1,784.21 | **$1,695.00** | 5% OFF (-$89.21) • New Discovery |

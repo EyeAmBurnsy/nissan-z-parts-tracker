@@ -2,18 +2,20 @@
 
 > Automated daily **8:00 AM Pacific** webcheck for **2025 Nissan Z Performance (RZ34 • 9-Speed Automatic)** aftermarket parts — categorized by type (including **Carbon Fiber** and **3" Cat-Back Exhausts only**), filtered to exclude intakes, downpipes, non-3"/non-catback exhausts, and 6MT-only parts, with **sales, discounts, and price drops called out**.
 
-**Version:** [`v1.4.0`](CHANGELOG.md) · **Last Updated:** `2026-12-29 01:47 PM PST` · [🏷️ Release Notes](CHANGELOG.md) · [📜 Deals & Price Log](CHANGES.md) · [📊 Download CSV](data/catalog.csv) · [⚙️ Tracked Vendors](sources.json)
+**Version:** [`v1.4.0`](CHANGELOG.md) · **Last Updated:** `2026-12-30 03:27 PM PST` · [🏷️ Release Notes](CHANGELOG.md) · [📜 Deals & Price Log](CHANGES.md) · [📊 Download CSV](data/catalog.csv) · [⚙️ Tracked Vendors](sources.json)
 
 | Total Tracked Parts | 🔥 Active Sales / Discounts | 🆕 New (Last 7d) | ⬇️ Price Drops | Best Discount | Top Savings |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **185** | **90** | **61** | **0** | **70% OFF** | **$1,001.00** |
+| **186** | **91** | **62** | **0** | **70% OFF** | **$1,001.00** |
 
-**Jump to Category:** [🖤 Carbon Fiber (50 · 🔥33)](#-carbon-fiber) · [🔊 Exhaust (3" Cat-Back) (13 · 🔥10)](#-exhaust-3-cat-back) · [🏎️ Exterior & Aero (35 · 🔥13)](#-exterior--aero) · [✨ Visual & Lighting (8 · 🔥1)](#-visual--lighting) · [🪑 Interior (7 · 🔥2)](#-interior) · [🛞 Suspension & Brakes (23 · 🔥10)](#-suspension--brakes) · [❄️ Cooling & Fueling (39 · 🔥16)](#-cooling--fueling) · [⚡ Tuning & Drivetrain (10 · 🔥5)](#-tuning--drivetrain)
+**Jump to Category:** [🖤 Carbon Fiber (50 · 🔥34)](#-carbon-fiber) · [🔊 Exhaust (3" Cat-Back) (13 · 🔥10)](#-exhaust-3-cat-back) · [🏎️ Exterior & Aero (36 · 🔥13)](#-exterior--aero) · [✨ Visual & Lighting (8 · 🔥1)](#-visual--lighting) · [🪑 Interior (7 · 🔥2)](#-interior) · [🛞 Suspension & Brakes (23 · 🔥10)](#-suspension--brakes) · [❄️ Cooling & Fueling (39 · 🔥16)](#-cooling--fueling) · [⚡ Tuning & Drivetrain (10 · 🔥5)](#-tuning--drivetrain)
 
 ## 🚨 Latest New Arrivals, Sales & Price Drops
 
 | Date | Event | Category | Product | Vendor | Price | Details |
 | :--- | :---: | :--- | :--- | :--- | ---: | :--- |
+| 2026-12-30 | 🔥 NEW SALE | Carbon Fiber | [Nissan Z Carbon Fiber Mirror Caps RZ34](https://boosted6auto.com/products/rz34mirrorcaps) | Boosted 6 Autowerks | **$150.00** ~~$399.00~~ | 62% OFF (-$249.00) |
+| 2026-12-30 | 🆕 NEW ARRIVAL | Exterior & Aero | [Universal Air 2023-2024 Nissan Z RZ34 Solution Series Air Suspension Kit](https://www.blackopsautoworks.com/products/universal-air-2023-2024-nissan-z-rz34-solution-series-air-suspension-kit) | Black Ops Auto Works | $2,705.08 | New Discovery (2026-12-30) |
 | 2026-12-26 | 🆕 NEW + SALE | Exhaust (3" Cat-Back) | [MBRP 23-24 Nissan Z 3.0L Armor Pro T304 Stainless Steel 3in Cat-Back Dual Rear Exit w/ 5in OD Tips](https://boosted6auto.com/products/mbrp-23-24-nissan-z-3-0l-armor-pro-t304-stainless-steel-3in-cat-back-dual-rear-exit-w-5in-od-tips) | Boosted 6 Autowerks | **$1,374.99** ~~$1,698.52~~ | 19% OFF (-$323.53) • New Discovery |
 | 2026-12-26 | 🆕 NEW + SALE | Exhaust (3" Cat-Back) | [AWE Tuning 2023 Nissan Z RZ34 RWD Track Edition Cat-Back Exhaust System w/ Diamond Black Tips](https://boosted6auto.com/products/awe-2023-nissan-z-rz34-rwd-track-edition-catback-exhaust-system-w-diamond-black-tips) | Boosted 6 Autowerks | **$1,395.00** ~~$1,468.42~~ | 5% OFF (-$73.42) • New Discovery |
 | 2026-12-26 | 🆕 NEW + SALE | Exhaust (3" Cat-Back) | [AWE Tuning 2023 Nissan Z RZ34 RWD Touring Edition Cat-Back Exhaust System w/ Diamond Black Tips](https://boosted6auto.com/products/awe-2023-nissan-z-rz34-rwd-touring-edition-catback-exhaust-system-w-diamond-black-tips) | Boosted 6 Autowerks | **$1,695.00** ~~$1,784.21~~ | 5% OFF (-$89.21) • New Discovery |
@@ -24,21 +26,20 @@
 | 2026-12-23 | 🔥 ACTIVE SALE | Carbon Fiber | [B6A Carbon Fiber "OG Duckbill" Spoiler (RZ34)](https://boosted6auto.com/products/nissanzduckbill) | Boosted 6 Autowerks | **$199.00** ~~$599.00~~ | 67% OFF (-$400.00) |
 | 2026-12-23 | 🆕 NEW + SALE | Carbon Fiber | [Nissan Z Carbon Fiber AC Switch Cover - Nissan 2023+ Z RZ34](https://boosted6auto.com/products/nissan-z-carbon-fiber-ac-switch-cover-nissan-2023-z-rz34) | Boosted 6 Autowerks | **$149.00** ~~$399.00~~ | 63% OFF (-$250.00) • New Discovery |
 | 2026-12-23 | 🆕 NEW + SALE | Exterior & Aero | [B6A Nissan Z Grill Garnish](https://boosted6auto.com/products/b6a-nissan-z-grill-garnish) | Boosted 6 Autowerks | **$275.00** ~~$599.00~~ | 54% OFF (-$324.00) • New Discovery |
-| 2026-12-23 | 🔥 ACTIVE SALE | Carbon Fiber | [Nissan Z RZ34 Carbon Fiber Interior Trim Piece Cover Set (Auto)](https://boosted6auto.com/products/b6a-rz34-interior-trim-piece-covers) | Boosted 6 Autowerks | **$775.00** ~~$1,399.00~~ | 45% OFF (-$624.00) |
-| 2026-12-23 | 🆕 NEW + SALE | Carbon Fiber | [B6A 2023+ Nissan Z Carbon Fiber Radiator Cover Air Guide (Dry Carbon)](https://boosted6auto.com/products/z1-2023-nissan-z-carbon-fiber-radiator-cover-air-guide-dry-carbon) | Boosted 6 Autowerks | **$449.00** ~~$799.00~~ | 44% OFF (-$350.00) • New Discovery |
 
 _[View full history in CHANGES.md →](CHANGES.md)_
 
 ## 🔥 Active Sales, Discounts & Price Drops
 
-**Jump to Deals:** [🖤 Carbon Fiber (33)](#-carbon-fiber-deals-33) · [🔊 Exhaust (3" Cat-Back) (10)](#-exhaust-3-cat-back-deals-10) · [🏎️ Exterior & Aero (13)](#-exterior--aero-deals-13) · [✨ Visual & Lighting (1)](#-visual--lighting-deals-1) · [🪑 Interior (2)](#-interior-deals-2) · [🛞 Suspension & Brakes (10)](#-suspension--brakes-deals-10) · [❄️ Cooling & Fueling (16)](#-cooling--fueling-deals-16) · [⚡ Tuning & Drivetrain (5)](#-tuning--drivetrain-deals-5)
+**Jump to Deals:** [🖤 Carbon Fiber (34)](#-carbon-fiber-deals-34) · [🔊 Exhaust (3" Cat-Back) (10)](#-exhaust-3-cat-back-deals-10) · [🏎️ Exterior & Aero (13)](#-exterior--aero-deals-13) · [✨ Visual & Lighting (1)](#-visual--lighting-deals-1) · [🪑 Interior (2)](#-interior-deals-2) · [🛞 Suspension & Brakes (10)](#-suspension--brakes-deals-10) · [❄️ Cooling & Fueling (16)](#-cooling--fueling-deals-16) · [⚡ Tuning & Drivetrain (5)](#-tuning--drivetrain-deals-5)
 
-### 🖤 Carbon Fiber Deals (33)
+### 🖤 Carbon Fiber Deals (34)
 
 | Status | Product | Vendor | Sale Price | Regular | Savings | Callout |
 | :---: | :--- | :--- | ---: | ---: | :---: | :--- |
 | 🔥 ON SALE | [B6A Carbon Fiber "OG Duckbill" Spoiler (RZ34)](https://boosted6auto.com/products/nissanzduckbill) | Boosted 6 Autowerks | **$199.00** | $599.00 | **-67%** ($400.00) | 67% OFF (-$400.00) |
 | 🔥 ON SALE | [Nissan Z Carbon Fiber AC Switch Cover - Nissan 2023+ Z RZ34](https://boosted6auto.com/products/nissan-z-carbon-fiber-ac-switch-cover-nissan-2023-z-rz34) | Boosted 6 Autowerks | **$149.00** | $399.00 | **-63%** ($250.00) | 63% OFF (-$250.00) |
+| 🔥 ON SALE | [Nissan Z Carbon Fiber Mirror Caps RZ34](https://boosted6auto.com/products/rz34mirrorcaps) | Boosted 6 Autowerks | **$150.00** | $399.00 | **-62%** ($249.00) | 62% OFF (-$249.00) |
 | 🔥 ON SALE | [Nissan Z RZ34 Carbon Fiber Interior Trim Piece Cover Set (Auto)](https://boosted6auto.com/products/b6a-rz34-interior-trim-piece-covers) | Boosted 6 Autowerks | **$775.00** | $1,399.00 | **-45%** ($624.00) | 45% OFF (-$624.00) |
 | 🔥 ON SALE | [B6A 2023+ Nissan Z Carbon Fiber Radiator Cover Air Guide (Dry Carbon)](https://boosted6auto.com/products/z1-2023-nissan-z-carbon-fiber-radiator-cover-air-guide-dry-carbon) | Boosted 6 Autowerks | **$449.00** | $799.00 | **-44%** ($350.00) | 44% OFF (-$350.00) |
 | 🔥 ON SALE | [Nissan Z Carbon Fiber Gauge Cluster Cover Nissan 2023+ Z RZ34](https://boosted6auto.com/products/nissan-z-carbon-fiber-gauge-cluster-cover-nissan-2023-z-rz34) | Boosted 6 Autowerks | **$225.00** | $399.00 | **-44%** ($174.00) | 44% OFF (-$174.00) |
@@ -173,6 +174,7 @@ _[View full history in CHANGES.md →](CHANGES.md)_
 | :---: | :--- | :--- | ---: | ---: | :--- | :--- | :---: |
 | 🔥 ON SALE | [B6A Carbon Fiber "OG Duckbill" Spoiler (RZ34)](https://boosted6auto.com/products/nissanzduckbill) | Boosted 6 Autowerks | **$199.00** | ~~$599.00~~ | 67% OFF (-$400.00) | 2023-2025 RZ34 | 2026-12-23 |
 | 🔥 ON SALE | [Nissan Z Carbon Fiber AC Switch Cover - Nissan 2023+ Z RZ34](https://boosted6auto.com/products/nissan-z-carbon-fiber-ac-switch-cover-nissan-2023-z-rz34) | Boosted 6 Autowerks | **$149.00** | ~~$399.00~~ | 63% OFF (-$250.00) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
+| 🔥 ON SALE | [Nissan Z Carbon Fiber Mirror Caps RZ34](https://boosted6auto.com/products/rz34mirrorcaps) | Boosted 6 Autowerks | **$150.00** | ~~$399.00~~ | 62% OFF (-$249.00) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
 | 🔥 ON SALE | [Nissan Z RZ34 Carbon Fiber Interior Trim Piece Cover Set (Auto)](https://boosted6auto.com/products/b6a-rz34-interior-trim-piece-covers) | Boosted 6 Autowerks | **$775.00** | ~~$1,399.00~~ | 45% OFF (-$624.00) | 2023-2025 RZ34 • 9AT Automatic Specific! | 2026-12-23 |
 | 🔥 ON SALE | [B6A 2023+ Nissan Z Carbon Fiber Radiator Cover Air Guide (Dry Carbon)](https://boosted6auto.com/products/z1-2023-nissan-z-carbon-fiber-radiator-cover-air-guide-dry-carbon) | Boosted 6 Autowerks | **$449.00** | ~~$799.00~~ | 44% OFF (-$350.00) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
 | 🔥 ON SALE | [Nissan Z Carbon Fiber Gauge Cluster Cover Nissan 2023+ Z RZ34](https://boosted6auto.com/products/nissan-z-carbon-fiber-gauge-cluster-cover-nissan-2023-z-rz34) | Boosted 6 Autowerks | **$225.00** | ~~$399.00~~ | 44% OFF (-$174.00) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
@@ -211,7 +213,6 @@ _[View full history in CHANGES.md →](CHANGES.md)_
 | 🆕 NEW | [HKS 2023 Nissan Z Dry Carbon Radiator Cover](https://www.blackopsautoworks.com/products/hks-2023-nissan-z-dry-carbon-radiator-cover) | HKS (Black Ops Auto Works) | $550.00 | $550.00 | Added 2026-12-23 | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
 | 🆕 NEW | [HKS Dry Carbon Engine Cover for Nissan Z RZ34 \| 70026-AN001](https://www.blackopsautoworks.com/products/hks-2023-nissan-z-dry-carbon-engine-cover) | HKS (Black Ops Auto Works) | $1,320.00 | $1,320.00 | Added 2026-12-23 | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
 | 🆕 NEW | [Nissan Z Carbon Fiber Steering Wheel](https://kustominterior.com/products/nissan-z-carbon-fiber-steering-wheel) | Kustom Interior | $599.99 | $599.99 | Added 2026-12-23 | 2023-2025 RZ34 (9AT Paddle Compatible) | 2026-12-23 |
-| Backorder / Sold Out | [Nissan Z Carbon Fiber Mirror Caps RZ34](https://boosted6auto.com/products/rz34mirrorcaps) | Boosted 6 Autowerks | **$150.00** | ~~$399.00~~ | 62% OFF (-$249.00) • Backorder | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
 | Backorder / Sold Out | [Seibon 2023 Nissan Z DL-Style Carbon Fiber Front Lip](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-dl-style-carbon-fiber-front-lip) | Seibon (Black Ops Auto Works) | **$900.00** | ~~$1,000.00~~ | 10% OFF (-$100.00) • Backorder | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
 | Backorder / Sold Out | [Seibon 2023+ Nissan Z MB-Style Carbon Fiber Front Lip](https://www.blackopsautoworks.com/products/seibon-2023-nissan-z-mb-style-carbon-fiber-front-lip) | Seibon (Black Ops Auto Works) | **$1,035.00** | ~~$1,150.00~~ | 10% OFF (-$115.00) • Backorder | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
 | In Stock | [HKS Carbon Engine Bay Dress-Up Kit (Engine/Fuse/Radiator/Inlet)](https://shop.redline360.com/products/hks-carbon-covers-nissan-z-rz34-2022-2025-engine-fuse-box-radiator) | HKS (Redline360) | $1,320.00 | $1,320.00 | — | 2022-2025 RZ34 (3K Twill Dry Carbon) | 2026-12-23 |
@@ -278,6 +279,7 @@ _[View full history in CHANGES.md →](CHANGES.md)_
 | 🆕 NEW | [2023-2026 Nissan Z Zonari VR5 Rear Diffuser](https://royalperformanceusa.com/products/2023-2026-nissan-z-zonari-vr5-rear-diffuser) | Vicrez (Royal Performance) | $292.66 | $292.66 | Added 2026-12-23 | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
 | 🆕 NEW | [2023-Up Nissan Z Mirror Covers](https://royalperformanceusa.com/products/2023-up-nissan-z-mirror-covers) | Extreme Online Store (Royal Performance) | $169.98 | $169.98 | Added 2026-12-23 | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
 | 🆕 NEW | [SOHO Motorsports Single Exit (Nissan Z)](https://sohomotorsports.com/products/soho-single-exit-nissan-z) | SOHO Motorsports | $1,649.99 | $1,649.99 | Added 2026-12-23 | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
+| 🆕 NEW | [Universal Air 2023-2024 Nissan Z RZ34 Solution Series Air Suspension Kit](https://www.blackopsautoworks.com/products/universal-air-2023-2024-nissan-z-rz34-solution-series-air-suspension-kit) | Universal Air (Black Ops Auto Works) | $2,705.08 | $2,705.08 | New Discovery (2026-12-30) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-30 |
 | Backorder / Sold Out | [JE Pistons Nissan VR30DDTT 86mm Bore 10.2:1 CR -3cc Dish - Set of 6](https://www.blackopsautoworks.com/products/je-pistons-nissan-vr30ddtt-86mm-bore-10-2-1-cr-3cc-dish-set-of-6) | JE Pistons (Black Ops Auto Works) | $1,349.99 | $1,349.99 | Out of Stock / Backorder | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
 
 ### ✨ Visual & Lighting
@@ -430,14 +432,14 @@ _Showing the latest 3 releases. [View complete version history in CHANGELOG.md �
 
 | Vendor | Feed Type | Default Category | Status | Items Checked |
 | :--- | :--- | :--- | :--- | :---: |
-| Boosted 6 Autowerks | `shopify_json` | Exhaust | ✅ OK (2026-12-29) | 7 |
-| Boosted 6 Autowerks | `shopify_json` | Auto-Detect | ✅ OK (2026-12-29) | 10 |
-| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-29) | 5 |
-| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-29) | 23 |
-| Royal Performance | `shopify_json` | Auto-Detect | ✅ OK (2026-12-29) | 35 |
-| SOHO Motorsports | `shopify_json` | Auto-Detect | ✅ OK (2026-12-29) | 2 |
-| Kustom Interior | `shopify_json` | Interior | ✅ OK (2026-12-29) | 4 |
-| Black Ops Auto Works | `shopify_json` | Auto-Detect | ✅ OK (2026-12-29) | 67 |
+| Boosted 6 Autowerks | `shopify_json` | Exhaust | ✅ OK (2026-12-30) | 7 |
+| Boosted 6 Autowerks | `shopify_json` | Auto-Detect | ✅ OK (2026-12-30) | 10 |
+| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-30) | 5 |
+| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-30) | 23 |
+| Royal Performance | `shopify_json` | Auto-Detect | ✅ OK (2026-12-30) | 35 |
+| SOHO Motorsports | `shopify_json` | Auto-Detect | ✅ OK (2026-12-30) | 2 |
+| Kustom Interior | `shopify_json` | Interior | ✅ OK (2026-12-30) | 4 |
+| Black Ops Auto Works | `shopify_json` | Auto-Detect | ✅ OK (2026-12-30) | 68 |
 | Redline360 | `json_ld_watch` | Auto-Detect | ✅ OK (1/1 live) | 1 |
 | Z1 Motorsports | `json_ld_watch` | Auto-Detect | 📌 Kept saved prices | 5 |
 

@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-30",
+    "event_type": "🔥 NEW SALE",
+    "category": "Carbon Fiber",
+    "name": "Nissan Z Carbon Fiber Mirror Caps RZ34",
+    "vendor": "Boosted 6 Autowerks",
+    "old_price": 399.0,
+    "new_price": 150.0,
+    "details": "62% OFF (-$249.00)",
+    "url": "https://boosted6auto.com/products/rz34mirrorcaps"
+  },
+  {
+    "date": "2026-12-30",
+    "event_type": "🆕 NEW ARRIVAL",
+    "category": "Exterior & Aero",
+    "name": "Universal Air 2023-2024 Nissan Z RZ34 Solution Series Air Suspension Kit",
+    "vendor": "Black Ops Auto Works",
+    "old_price": 2705.08,
+    "new_price": 2705.08,
+    "details": "New Discovery (2026-12-30)",
+    "url": "https://www.blackopsautoworks.com/products/universal-air-2023-2024-nissan-z-rz34-solution-series-air-suspension-kit"
+  },
+  {
     "date": "2026-12-26",
     "event_type": "🆕 NEW + SALE",
     "category": "Exhaust (3\" Cat-Back)",
