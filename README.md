@@ -2,7 +2,7 @@
 
 > Automated daily **8:00 AM Pacific** webcheck for **2025 Nissan Z Performance (RZ34 • 9-Speed Automatic)** aftermarket parts — categorized by type (including **Carbon Fiber** and **3" Cat-Back Exhausts only**), filtered to exclude intakes, downpipes, non-3"/non-catback exhausts, and 6MT-only parts, with **sales, discounts, and price drops called out**.
 
-**Version:** [`v1.4.0`](CHANGELOG.md) · **Last Updated:** `2026-12-31 01:17 PM PST` · [🏷️ Release Notes](CHANGELOG.md) · [📜 Deals & Price Log](CHANGES.md) · [📊 Download CSV](data/catalog.csv) · [⚙️ Tracked Vendors](sources.json)
+**Version:** [`v1.4.0`](CHANGELOG.md) · **Last Updated:** `2027-01-01 01:39 PM PST` · [🏷️ Release Notes](CHANGELOG.md) · [📜 Deals & Price Log](CHANGES.md) · [📊 Download CSV](data/catalog.csv) · [⚙️ Tracked Vendors](sources.json)
 
 | Total Tracked Parts | 🔥 Active Sales / Discounts | 🆕 New (Last 7d) | ⬇️ Price Drops | Best Discount | Top Savings |
 | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -127,9 +127,9 @@ _[View full history in CHANGES.md →](CHANGES.md)_
 | 🔥 ON SALE | [H&R Sport Lowering Springs for 2023-2026 Nissan Z](https://www.blackopsautoworks.com/products/h-r-2023-nissan-z-3-0l-rz34-2wd-sport-springs) | Black Ops Auto Works | **$483.65** | $569.00 | **-15%** ($85.35) | 15% OFF (-$85.35) |
 | 🔥 ON SALE | [Godspeed Camber Kit Rear Upper Arms w/ Spherical Bearings](https://shop.redline360.com/collections/all/nissan-z-parts) | Redline360 | **$297.50** | $350.00 | **-15%** ($52.50) | 15% OFF (-$52.50) |
 | 🔥 ON SALE | [Godspeed Camber Kit Front Upper Arms (Pair)](https://shop.redline360.com/collections/all/nissan-z-parts) | Redline360 | **$238.00** | $280.00 | **-15%** ($42.00) | 15% OFF (-$42.00) |
-| 🔥 ON SALE | [Eibach 23-24 Nissan Z 3.0L / 6 Cyl. Twin Turbo RWD RZ34 - Pro-Kit -(Set of 4)](https://www.blackopsautoworks.com/products/eibach-23-24-nissan-z-3-0l-6-cyl-twin-turbo-rwd-rz34-pro-kit-set-of-4) | Black Ops Auto Works | **$395.00** | $438.89 | **-10%** ($43.89) | 10% OFF (-$43.89) |
 | 🔥 ON SALE | [Godspeed MAXX Coilovers (True Rear or OEM Style)](https://shop.redline360.com/collections/all/nissan-z-parts) | Redline360 | **$891.00** | $990.00 | **-10%** ($99.00) | 10% OFF (-$99.00) |
 | 🔥 ON SALE | [Godspeed MonoRS Coilovers True Rear (RZ34)](https://shop.redline360.com/collections/all/nissan-z-parts) | Redline360 | **$765.00** | $850.00 | **-10%** ($85.00) | 10% OFF (-$85.00) |
+| 🔥 ON SALE | [Eibach 23-24 Nissan Z 3.0L / 6 Cyl. Twin Turbo RWD RZ34 - Pro-Kit -(Set of 4)](https://www.blackopsautoworks.com/products/eibach-23-24-nissan-z-3-0l-6-cyl-twin-turbo-rwd-rz34-pro-kit-set-of-4) | Black Ops Auto Works | **$400.95** | $445.50 | **-10%** ($44.55) | 10% OFF (-$44.55) |
 | 🔥 ON SALE | [Silver's NEOMAX Coilovers Nissan Z (RZ34) True Rear 2023+](https://www.blackopsautoworks.com/products/silvers-neomax-coilover-kit-nissan-z-2023) | Black Ops Auto Works | **$1,398.00** | $1,399.00 | **-0%** ($1.00) | 0% OFF (-$1.00) |
 | 🔥 ON SALE | [Z1 2023+ Nissan Z 2-Piece Akebono Front & Rear Rotor Kit](https://www.z1motorsports.com/performance-parts-c-6.html?m=NEWZ) | Z1 Motorsports | **$1,299.98** | $1,299.98 | On Sale | Marked SALE on Z1 |
 
@@ -315,7 +315,7 @@ _[View full history in CHANGES.md →](CHANGES.md)_
 | 🔥 ON SALE | [Godspeed Camber Kit Front Upper Arms (Pair)](https://shop.redline360.com/collections/all/nissan-z-parts) | Godspeed Project (Redline360) | **$238.00** | ~~$280.00~~ | 15% OFF (-$42.00) | 2023-2025 RZ34 All Models | 2026-12-23 |
 | 🔥 ON SALE | [Godspeed Camber Kit Rear Upper Arms w/ Spherical Bearings](https://shop.redline360.com/collections/all/nissan-z-parts) | Godspeed Project (Redline360) | **$297.50** | ~~$350.00~~ | 15% OFF (-$52.50) | 2023-2025 RZ34 | 2026-12-23 |
 | 🔥 ON SALE | [H&R Sport Lowering Springs for 2023-2026 Nissan Z](https://www.blackopsautoworks.com/products/h-r-2023-nissan-z-3-0l-rz34-2wd-sport-springs) | H&R (Black Ops Auto Works) | **$483.65** | ~~$569.00~~ | 15% OFF (-$85.35) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
-| 🔥 ON SALE | [Eibach 23-24 Nissan Z 3.0L / 6 Cyl. Twin Turbo RWD RZ34 - Pro-Kit -(Set of 4)](https://www.blackopsautoworks.com/products/eibach-23-24-nissan-z-3-0l-6-cyl-twin-turbo-rwd-rz34-pro-kit-set-of-4) | Eibach (Black Ops Auto Works) | **$395.00** | ~~$438.89~~ | 10% OFF (-$43.89) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
+| 🔥 ON SALE | [Eibach 23-24 Nissan Z 3.0L / 6 Cyl. Twin Turbo RWD RZ34 - Pro-Kit -(Set of 4)](https://www.blackopsautoworks.com/products/eibach-23-24-nissan-z-3-0l-6-cyl-twin-turbo-rwd-rz34-pro-kit-set-of-4) | Eibach (Black Ops Auto Works) | **$400.95** | ~~$445.50~~ | 10% OFF (-$44.55) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
 | 🔥 ON SALE | [Godspeed MAXX Coilovers (True Rear or OEM Style)](https://shop.redline360.com/collections/all/nissan-z-parts) | Godspeed Project (Redline360) | **$891.00** | ~~$990.00~~ | 10% OFF (-$99.00) | 2023-2025 RZ34 All Trims | 2026-12-23 |
 | 🔥 ON SALE | [Godspeed MonoRS Coilovers True Rear (RZ34)](https://shop.redline360.com/collections/all/nissan-z-parts) | Godspeed Project (Redline360) | **$765.00** | ~~$850.00~~ | 10% OFF (-$85.00) | 2023-2025 RZ34 All Trims | 2026-12-23 |
 | 🔥 ON SALE | [Silver's NEOMAX Coilovers Nissan Z (RZ34) True Rear 2023+](https://www.blackopsautoworks.com/products/silvers-neomax-coilover-kit-nissan-z-2023) | Silver's NEOMAX Coilovers (Black Ops Auto Works) | **$1,398.00** | ~~$1,399.00~~ | 0% OFF (-$1.00) | 2023-2025 RZ34 (9AT & 6MT) | 2026-12-23 |
@@ -431,14 +431,14 @@ _Showing the latest 3 releases. [View complete version history in CHANGELOG.md �
 
 | Vendor | Feed Type | Default Category | Status | Items Checked |
 | :--- | :--- | :--- | :--- | :---: |
-| Boosted 6 Autowerks | `shopify_json` | Exhaust | ✅ OK (2026-12-31) | 7 |
-| Boosted 6 Autowerks | `shopify_json` | Auto-Detect | ✅ OK (2026-12-31) | 10 |
-| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-31) | 5 |
-| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2026-12-31) | 23 |
-| Royal Performance | `shopify_json` | Auto-Detect | ✅ OK (2026-12-31) | 35 |
-| SOHO Motorsports | `shopify_json` | Auto-Detect | ✅ OK (2026-12-31) | 2 |
-| Kustom Interior | `shopify_json` | Interior | ✅ OK (2026-12-31) | 4 |
-| Black Ops Auto Works | `shopify_json` | Auto-Detect | ✅ OK (2026-12-31) | 68 |
+| Boosted 6 Autowerks | `shopify_json` | Exhaust | ✅ OK (2027-01-01) | 7 |
+| Boosted 6 Autowerks | `shopify_json` | Auto-Detect | ✅ OK (2027-01-01) | 10 |
+| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2027-01-01) | 5 |
+| Boosted 6 Autowerks | `shopify_json` | Cooling & Fueling | ✅ OK (2027-01-01) | 23 |
+| Royal Performance | `shopify_json` | Auto-Detect | ✅ OK (2027-01-01) | 35 |
+| SOHO Motorsports | `shopify_json` | Auto-Detect | ✅ OK (2027-01-01) | 2 |
+| Kustom Interior | `shopify_json` | Interior | ✅ OK (2027-01-01) | 4 |
+| Black Ops Auto Works | `shopify_json` | Auto-Detect | ✅ OK (2027-01-01) | 68 |
 | Redline360 | `json_ld_watch` | Auto-Detect | ✅ OK (1/1 live) | 1 |
 | Z1 Motorsports | `json_ld_watch` | Auto-Detect | 📌 Kept saved prices | 5 |
 

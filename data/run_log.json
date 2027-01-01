@@ -207,5 +207,16 @@
     "active_sales": 90,
     "price_drops": 0,
     "errors": []
+  },
+  {
+    "timestamp_pt": "2027-01-01 01:39 PM PST",
+    "date_pt": "2027-01-01",
+    "trigger": "scheduled",
+    "products_total": 186,
+    "products_scanned": 155,
+    "new_products": 0,
+    "active_sales": 90,
+    "price_drops": 0,
+    "errors": []
   }
 ]
